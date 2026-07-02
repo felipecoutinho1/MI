@@ -1,0 +1,54 @@
+TEMPLATE PARA ALIMENTAR UMA DOENÇA NO doencas.js
+
+chaveDaDoenca: {
+  nome: "Nome da doença",
+  grupo: "Grupo/tema",
+  agenteCurto: "Sigla/agente curto",
+  agente: "Agente etiológico completo.",
+  transmissao: "Formas de infecção/transmissão.",
+  orgaos: "Células e órgãos afetados, incluindo complicações.",
+  diagnostico: "Como fazer o diagnóstico.",
+  laboratorio: "Alterações laboratoriais.",
+  complicacoes: "Complicações principais.",
+
+  sintomas: [
+    {nome:"sintoma/achado muito sugestivo", peso:5},
+    {nome:"exposição epidemiológica importante", peso:5},
+    {nome:"achado laboratorial importante", peso:4},
+    {nome:"achado histológico importante", peso:4},
+    {nome:"sintoma sugestivo", peso:3},
+    {nome:"sintoma inespecífico", peso:1}
+  ],
+
+  resumo: {
+    "Identificação": "",
+    "Agente etiológico": "",
+    "Formas de infecção": "",
+    "Patogênese": "",
+    "Órgãos e células afetados": "",
+    "Manifestações clínicas": "",
+    "Diagnóstico": "",
+    "Achados histológicos": ["", ""],
+    "Lâminas clássicas": "",
+    "Alterações laboratoriais": ["", ""],
+    "Complicações": "",
+    "Imunologia": "",
+    "Evasão imune": "",
+    "Vigilância, prevenção e controle": "",
+    "Tratamento": ""
+  },
+
+  diferenciais: [
+    ["Diferencial 1", "Como diferenciar."],
+    ["Diferencial 2", "Como diferenciar."]
+  ],
+
+  tags: ["#tag1", "#tag2"]
+}
+
+PESOS:
+5 = muito característico/praticamente define suspeita
+4 = achado forte
+3 = sugestivo
+2 = inespecífico útil
+1 = muito inespecífico

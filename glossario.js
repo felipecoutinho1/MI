@@ -1,0 +1,2450 @@
+const GLOSSARIO = [
+  {
+    "termo": "fômite",
+    "variacoes": [
+      "fômites"
+    ],
+    "significado": "Objetos ou superfícies contaminados, como maçanetas, talheres e celulares."
+  },
+  {
+    "termo": "HAV",
+    "variacoes": [
+      "Hepatitis A Virus",
+      "vírus da hepatite A"
+    ],
+    "significado": "Hepatitis A Virus."
+  },
+  {
+    "termo": "HBV",
+    "variacoes": [
+      "Hepatitis B Virus",
+      "vírus da hepatite B"
+    ],
+    "significado": "Hepatitis B Virus."
+  },
+  {
+    "termo": "HCV",
+    "variacoes": [
+      "Hepatitis C Virus",
+      "vírus da hepatite C"
+    ],
+    "significado": "Hepatitis C Virus."
+  },
+  {
+    "termo": "HDV",
+    "variacoes": [
+      "Hepatitis D Virus",
+      "vírus da hepatite D"
+    ],
+    "significado": "Hepatitis D Virus."
+  },
+  {
+    "termo": "HEV",
+    "variacoes": [
+      "Hepatitis E Virus",
+      "vírus da hepatite E"
+    ],
+    "significado": "Hepatitis E Virus."
+  },
+  {
+    "termo": "não envelopado",
+    "variacoes": [
+      "não envelopada",
+      "não envelopados",
+      "não envelopadas"
+    ],
+    "significado": "Torna resistente a calor, frio, condições ácidas do trato digestivo e relativa resistência à desinfecção."
+  },
+  {
+    "termo": "transaminases hepáticas",
+    "variacoes": [
+      "transaminase hepática"
+    ],
+    "significado": "ALT e AST."
+  },
+  {
+    "termo": "balonização hepatocitária",
+    "variacoes": [
+      "balonizações hepatocitárias"
+    ],
+    "significado": "Hepatócitos aumentados, com citoplasma pálido e rarefeito, aspecto claro/esbranquiçado, devido ao edema celular."
+  },
+  {
+    "termo": "corpos apoptóticos de Councilman",
+    "variacoes": [
+      "corpo apoptótico de Councilman",
+      "corpos de Councilman",
+      "corpo de Councilman"
+    ],
+    "significado": "Pequenos hepatócitos arredondados, intensamente eosinofílicos, róseo-avermelhados, correspondendo a células apoptóticas."
+  },
+  {
+    "termo": "necrose focal lobular",
+    "variacoes": [
+      "necroses focais lobulares"
+    ],
+    "significado": "Pequenos focos de hepatócitos necróticos, mais eosinofílicos (rosa intenso) e com núcleos picnóticos ou ausentes, cercados por infiltrado inflamatório arroxeado."
+  },
+  {
+    "termo": "infiltrado inflamatório lobular",
+    "variacoes": [
+      "infiltrados inflamatórios lobulares"
+    ],
+    "significado": "Agregados de linfócitos com núcleos arroxeados, basofílicos, distribuídos pelo lóbulo hepático."
+  },
+  {
+    "termo": "colestase",
+    "variacoes": [
+      "colestases"
+    ],
+    "significado": "Pigmento biliar amarelo-esverdeado ou acastanhado acumulado em canalículos e hepatócitos."
+  },
+  {
+    "termo": "necrose em ponte",
+    "variacoes": [
+      "necroses em ponte"
+    ],
+    "significado": "Áreas extensas de necrose eosinofílica, rósea, conectando espaços-porta e/ou veias centrolobulares."
+  },
+  {
+    "termo": "ALT > AST",
+    "variacoes": [
+      "ALT maior que AST"
+    ],
+    "significado": "Padrão típico de lesão hepatocelular aguda; a ALT é mais específica do fígado e costuma subir mais que a AST."
+  },
+  {
+    "termo": "Transaminases frequentemente >500–1000 U/L",
+    "variacoes": [
+      "Transaminases frequentemente >500-1000 U/L",
+      "Transaminases >500–1000 U/L",
+      "Transaminases >500-1000 U/L"
+    ],
+    "significado": "Refletem intensa lesão e necrose dos hepatócitos durante a fase aguda da infecção."
+  },
+  {
+    "termo": "hiperbilirrubinemia conjugada",
+    "variacoes": [
+      "hiperbilirrubinemias conjugadas"
+    ],
+    "significado": "O fígado conjuga a bilirrubina, mas a inflamação prejudica sua excreção para a bile, levando ao acúmulo no sangue e icterícia."
+  },
+  {
+    "termo": "fosfatase alcalina elevada",
+    "variacoes": [
+      "fosfatases alcalinas elevadas"
+    ],
+    "significado": "Ocorre por colestase intra-hepática causada pela inflamação, geralmente com elevação menor que a das transaminases."
+  },
+  {
+    "termo": "Anti-HAV IgM positivo",
+    "variacoes": [
+      "Anti-HAV IgM positiva",
+      "IgM anti-HAV positivo",
+      "IgM anti-HAV positiva"
+    ],
+    "significado": "Marcador de infecção aguda ou recente por vírus da hepatite A; surge no início dos sintomas e confirma o diagnóstico."
+  },
+  {
+    "termo": "hepatite fulminante",
+    "variacoes": [
+      "hepatites fulminantes"
+    ],
+    "significado": "Forma grave de hepatite aguda caracterizada por necrose hepática maciça e desenvolvimento rápido de insuficiência hepática, com coagulopatia e encefalopatia hepática em dias ou semanas após o início dos sintomas."
+  },
+  {
+    "termo": "TLR",
+    "variacoes": [
+      "TLRs",
+      "Toll-like receptor",
+      "Toll-like receptors"
+    ],
+    "significado": "Sensores de RNA viral."
+  },
+  {
+    "termo": "helicases citoplasmáticas",
+    "variacoes": [
+      "helicase citoplasmática"
+    ],
+    "significado": "Sensores de RNA viral."
+  },
+  {
+    "termo": "IFN-α",
+    "variacoes": [
+      "IFN-alfa",
+      "interferon alfa"
+    ],
+    "significado": "Reduzem a replicação viral."
+  },
+  {
+    "termo": "IFN-β",
+    "variacoes": [
+      "IFN-beta",
+      "interferon beta"
+    ],
+    "significado": "Reduzem a replicação viral."
+  },
+  {
+    "termo": "APCs",
+    "variacoes": [
+      "APC",
+      "células apresentadoras de antígeno",
+      "célula apresentadora de antígeno"
+    ],
+    "significado": "Células apresentadoras de antígeno."
+  },
+  {
+    "termo": "CD4+",
+    "variacoes": [
+      "linfócito CD4+",
+      "linfócitos CD4+",
+      "célula CD4+",
+      "células CD4+"
+    ],
+    "significado": "Coordenadores da resposta imune."
+  },
+  {
+    "termo": "CD8+",
+    "variacoes": [
+      "linfócito CD8+",
+      "linfócitos CD8+",
+      "célula CD8+",
+      "células CD8+"
+    ],
+    "significado": "Linfócitos citotóxicos que destroem hepatócitos infectados."
+  },
+  {
+    "termo": "NK",
+    "variacoes": [
+      "célula NK",
+      "células NK",
+      "linfócito NK",
+      "linfócitos NK"
+    ],
+    "significado": "Linfócitos da imunidade inata capazes de destruir células infectadas sem sensibilização prévia."
+  },
+  {
+    "termo": "IFN-γ",
+    "variacoes": [
+      "IFN-gama",
+      "interferon gama"
+    ],
+    "significado": "Principal citocina antiviral."
+  },
+  {
+    "termo": "IgM",
+    "variacoes": [
+      "imunoglobulina M"
+    ],
+    "significado": "Fase aguda."
+  },
+  {
+    "termo": "IgG",
+    "variacoes": [
+      "imunoglobulina G"
+    ],
+    "significado": "Memória/imunidade."
+  },
+  {
+    "termo": "STING",
+    "variacoes": [
+      "proteína STING"
+    ],
+    "significado": "Sensor intracelular de DNA viral."
+  },
+  {
+    "termo": "HBsAg",
+    "variacoes": [
+      "antígeno de superfície do HBV",
+      "antígenos de superfície do HBV"
+    ],
+    "significado": "Proteína do envelope viral responsável pela ligação e entrada nos hepatócitos; principal marcador de infecção ativa e alvo dos anticorpos anti-HBs induzidos pela vacinação."
+  },
+  {
+    "termo": "HBcAg",
+    "variacoes": [
+      "antígeno do core do HBV",
+      "antígenos do core do HBV"
+    ],
+    "significado": "Proteína que forma o capsídeo viral, protegendo o genoma do HBV; induz a produção dos anticorpos anti-HBc — a lise de hepatócitos infectados expõe HBcAg ao sistema imune."
+  },
+  {
+    "termo": "HBeAg",
+    "variacoes": [
+      "antígeno pré-core do HBV",
+      "antígenos pré-core do HBV"
+    ],
+    "significado": "Proteína derivada da região pré-core, secretada pelos hepatócitos infectados; marcador de intensa replicação viral e alta infectividade."
+  },
+  {
+    "termo": "polimerase viral",
+    "variacoes": [
+      "polimerases virais"
+    ],
+    "significado": "Enzima responsável pela replicação do genoma viral, com atividade de transcriptase reversa que converte o RNA pré-genômico em DNA."
+  },
+  {
+    "termo": "Proteína X",
+    "variacoes": [
+      "Proteínas X",
+      "HBx",
+      "proteína HBx",
+      "proteínas HBx"
+    ],
+    "significado": "Proteína regulatória que modula a expressão gênica viral e celular, favorece a replicação do HBV e está associada ao carcinoma hepatocelular."
+  },
+  {
+    "termo": "cccDNA",
+    "variacoes": [
+      "ccc-DNA",
+      "covalently closed circular DNA"
+    ],
+    "significado": "Covalently closed circular DNA, forma estável do DNA do HBV que permanece no núcleo dos hepatócitos e funciona como um minicromossomo viral."
+  },
+  {
+    "termo": "ORFs",
+    "variacoes": [
+      "ORF",
+      "Open Reading Frames",
+      "Open Reading Frame"
+    ],
+    "significado": "Open Reading Frames, regiões codificadoras do genoma que podem ser lidas para produzir proteínas."
+  },
+  {
+    "termo": "transmissão vertical",
+    "variacoes": [
+      "transmissões verticais"
+    ],
+    "significado": "Transmissão de uma infecção da mãe para o filho durante a gestação, parto ou amamentação."
+  },
+  {
+    "termo": "Anti-HBc IgM",
+    "variacoes": [
+      "Anti-HBc IgM positivo",
+      "Anti-HBc IgM positiva",
+      "IgM anti-HBc",
+      "IgM anti-HBc positivo",
+      "IgM anti-HBc positiva"
+    ],
+    "significado": "Anticorpo contra o antígeno do núcleo do HBV e marcador de infecção aguda ou recente."
+  },
+  {
+    "termo": "HBV-DNA",
+    "variacoes": [
+      "HBV DNA",
+      "DNA do HBV"
+    ],
+    "significado": "Material genético e marcador direto da presença e replicação do vírus da hepatite B, utilizado para avaliar carga viral, monitorar a atividade viral e a resposta ao tratamento."
+  },
+  {
+    "termo": "icterícia",
+    "variacoes": [
+      "icterícias"
+    ],
+    "significado": "Coloração amarelada da pele, mucosas e escleras causada pelo aumento da bilirrubina."
+  },
+  {
+    "termo": "colúria",
+    "variacoes": [
+      "colúrias"
+    ],
+    "significado": "Urina escura devido à eliminação de bilirrubina conjugada."
+  },
+  {
+    "termo": "acolia fecal",
+    "variacoes": [
+      "acolias fecais"
+    ],
+    "significado": "Fezes esbranquiçadas pela ausência ou redução de pigmentos biliares no intestino."
+  },
+  {
+    "termo": "ALT",
+    "variacoes": [
+      "TGP",
+      "ALT (TGP)",
+      "alanina aminotransferase"
+    ],
+    "significado": "Enzima presente principalmente nos hepatócitos cuja elevação sugere lesão hepática."
+  },
+  {
+    "termo": "AST",
+    "variacoes": [
+      "TGO",
+      "AST (TGO)",
+      "aspartato aminotransferase"
+    ],
+    "significado": "Enzima presente no fígado, músculo e outros tecidos cuja elevação indica lesão celular."
+  },
+  {
+    "termo": "hepatócito em vidro fosco",
+    "variacoes": [
+      "hepatócitos em vidro fosco"
+    ],
+    "significado": "Hepatócitos aumentados com citoplasma homogêneo, finamente granular e pálido eosinofílico (rosa-claro e opaco), devido ao acúmulo de HBsAg; o aspecto lembra vidro fosco."
+  },
+  {
+    "termo": "cirrose",
+    "variacoes": [
+      "cirroses"
+    ],
+    "significado": "Fibrose hepática avançada com formação de nódulos regenerativos e distorção da arquitetura do fígado."
+  },
+  {
+    "termo": "carcinoma hepatocelular",
+    "variacoes": [
+      "carcinomas hepatocelulares"
+    ],
+    "significado": "Tumor maligno originado dos hepatócitos."
+  },
+  {
+    "termo": "artralgia",
+    "variacoes": [
+      "artralgias"
+    ],
+    "significado": "Dor nas articulações sem sinais obrigatórios de inflamação."
+  },
+  {
+    "termo": "rash",
+    "variacoes": [
+      "rashes"
+    ],
+    "significado": "Erupção cutânea caracterizada pelo aparecimento de manchas, pápulas ou outras lesões na pele."
+  },
+  {
+    "termo": "Anti-HBc IgG",
+    "variacoes": [
+      "Anti-HBc IgG positivo",
+      "Anti-HBc IgG positiva",
+      "IgG anti-HBc",
+      "IgG anti-HBc positivo",
+      "IgG anti-HBc positiva"
+    ],
+    "significado": "Marcador de contato prévio com o HBV, persistindo por toda a vida após infecção natural."
+  },
+  {
+    "termo": "Anti-HBs",
+    "variacoes": [
+      "anticorpo anti-HBs",
+      "anticorpos anti-HBs"
+    ],
+    "significado": "Anticorpo neutralizante contra o HBsAg que indica imunidade por cura da infecção ou vacinação."
+  },
+  {
+    "termo": "inflamação portal",
+    "variacoes": [
+      "inflamações portais"
+    ],
+    "significado": "Acúmulo de células inflamatórias mononucleares (principalmente linfócitos) nos espaços-porta, formando agregados de núcleos basofílicos arroxeados que expandem a região portal."
+  },
+  {
+    "termo": "transaminase",
+    "variacoes": [
+      "transaminases"
+    ],
+    "significado": "Enzimas intracelulares (principalmente ALT e AST) liberadas no sangue durante a lesão dos hepatócitos, servindo como marcadores de dano hepático."
+  },
+  {
+    "termo": "Tenofovir",
+    "variacoes": [],
+    "significado": "Antiviral análogo de nucleotídeo que bloqueia a transcriptase reversa/DNA polimerase do HBV, interrompendo a replicação viral."
+  },
+  {
+    "termo": "Entecavir",
+    "variacoes": [],
+    "significado": "Antiviral análogo de nucleosídeo que inibe a DNA polimerase do HBV, impedindo a formação de novo DNA viral."
+  },
+  {
+    "termo": "envelopado",
+    "variacoes": [
+      "envelopada",
+      "envelopados",
+      "envelopadas"
+    ],
+    "significado": "Mais sensível a detergentes, álcool, calor e ressecamento do que vírus não envelopados."
+  },
+  {
+    "termo": "Anti-HCV",
+    "variacoes": [
+      "Anti-HCV positivo",
+      "Anti-HCV positiva",
+      "anticorpo anti-HCV",
+      "anticorpos anti-HCV"
+    ],
+    "significado": "Anticorpo contra o vírus da hepatite C que indica exposição prévia ou infecção atual, mas não diferencia infecção ativa de infecção resolvida."
+  },
+  {
+    "termo": "HCV-RNA",
+    "variacoes": [
+      "HCV RNA",
+      "RNA do HCV"
+    ],
+    "significado": "Material genético do vírus da hepatite C detectado por PCR, utilizado para confirmar infecção ativa e avaliar a carga viral."
+  },
+  {
+    "termo": "parenteral",
+    "variacoes": [
+      "parenterais",
+      "transmissão parenteral",
+      "transmissões parenterais"
+    ],
+    "significado": "Transmissão que ocorre pela entrada direta de sangue ou outros fluidos contaminados na circulação, como por agulhas, transfusões, procedimentos invasivos ou compartilhamento de seringas."
+  },
+  {
+    "termo": "plaquetopenia",
+    "variacoes": [
+      "plaquetopenias",
+      "trombocitopenia",
+      "trombocitopenias"
+    ],
+    "significado": "Redução do número de plaquetas no sangue, aumentando o risco de sangramentos e podendo ocorrer por destruição, consumo, sequestro esplênico ou diminuição da produção medular."
+  },
+  {
+    "termo": "hipertensão portal",
+    "variacoes": [
+      "hipertensões portais"
+    ],
+    "significado": "Aumento da pressão no sistema venoso porta, geralmente causado por obstrução ao fluxo sanguíneo hepático, podendo levar a esplenomegalia, ascite e varizes esofágicas."
+  },
+  {
+    "termo": "INR",
+    "variacoes": [
+      "International Normalized Ratio",
+      "INR (International Normalized Ratio)"
+    ],
+    "significado": "International Normalized Ratio: medida padronizada do tempo de protrombina (TP) que avalia a via extrínseca da coagulação, sendo utilizada para monitorar anticoagulação e a função de síntese hepática."
+  },
+  {
+    "termo": "carcinógeno tipo 1",
+    "variacoes": [
+      "carcinógenos tipo 1"
+    ],
+    "significado": "Comprovadamente capaz de causar câncer em humanos, com evidências suficientes de causalidade."
+  },
+  {
+    "termo": "PD-L1",
+    "variacoes": [
+      "PDL1",
+      "PD L1"
+    ],
+    "significado": "Molécula que inibe linfócitos T."
+  },
+  {
+    "termo": "TIM-3",
+    "variacoes": [
+      "TIM3",
+      "TIM 3"
+    ],
+    "significado": "Receptor associado à exaustão linfocitária."
+  },
+  {
+    "termo": "Treg",
+    "variacoes": [
+      "Tregs",
+      "célula Treg",
+      "células Treg",
+      "célula T reguladora",
+      "células T reguladoras"
+    ],
+    "significado": "Linfócitos reguladores que reduzem a resposta imune."
+  },
+  {
+    "termo": "RNA polimerase II",
+    "variacoes": [
+      "RNA polimerases II",
+      "RNA-polimerase II",
+      "RNA-polimerases II"
+    ],
+    "significado": "Enzima celular que produz RNA mensageiro a partir do DNA e que é explorada pelo HDV para replicar seu RNA viral."
+  },
+  {
+    "termo": "S-HDAg",
+    "variacoes": [
+      "S HDAg",
+      "Small Hepatitis Delta Antigen"
+    ],
+    "significado": "Small Hepatitis Delta Antigen, antígeno menor do HDV responsável por estimular e manter a replicação do RNA viral dentro da célula infectada."
+  },
+  {
+    "termo": "L-HDAg",
+    "variacoes": [
+      "L HDAg",
+      "Large Hepatitis Delta Antigen"
+    ],
+    "significado": "Large Hepatitis Delta Antigen, antígeno maior do HDV, produzido por edição do RNA viral, responsável pela montagem das partículas virais e interação com o HBsAg para formação do envelope."
+  },
+  {
+    "termo": "superinfecção",
+    "variacoes": [
+      "superinfecções",
+      "superinfecção por HDV",
+      "superinfecções por HDV"
+    ],
+    "significado": "Infecção pelo HDV em um indivíduo portador crônico do HBV (HBsAg positivo), geralmente mais grave que a coinfecção."
+  },
+  {
+    "termo": "coinfecção",
+    "variacoes": [
+      "coinfecções",
+      "coinfecção HBV-HDV",
+      "coinfecções HBV-HDV"
+    ],
+    "significado": "HBV e HDV infectam o indivíduo ao mesmo tempo, geralmente mais leve que a superinfecção."
+  },
+  {
+    "termo": "Anti-HDV",
+    "variacoes": [
+      "Anti-HDV positivo",
+      "Anti-HDV positiva",
+      "anticorpo anti-HDV",
+      "anticorpos anti-HDV"
+    ],
+    "significado": "Presença de anticorpos contra o HDV, indicando contato atual ou prévio com o vírus da hepatite D."
+  },
+  {
+    "termo": "Anti-HDV IgM",
+    "variacoes": [
+      "Anti-HDV IgM positivo",
+      "Anti-HDV IgM positiva",
+      "IgM anti-HDV",
+      "IgM anti-HDV positivo",
+      "IgM anti-HDV positiva"
+    ],
+    "significado": "Marcador de infecção aguda ou recente pelo HDV, podendo estar presente na coinfecção ou durante reativação da doença."
+  },
+  {
+    "termo": "Anti-HDV IgG",
+    "variacoes": [
+      "Anti-HDV IgG positivo",
+      "Anti-HDV IgG positiva",
+      "IgG anti-HDV",
+      "IgG anti-HDV positivo",
+      "IgG anti-HDV positiva"
+    ],
+    "significado": "Marcador de exposição prévia ou infecção crônica pelo HDV, persistindo após a fase aguda."
+  },
+  {
+    "termo": "HDV-RNA",
+    "variacoes": [
+      "HDV RNA",
+      "RNA do HDV"
+    ],
+    "significado": "Detecção do material genético do HDV, indicando infecção ativa e replicação viral em curso."
+  },
+  {
+    "termo": "RT-PCR",
+    "variacoes": [
+      "RT PCR",
+      "RT–PCR",
+      "Reverse Transcription Polymerase Chain Reaction"
+    ],
+    "significado": "Reverse Transcription Polymerase Chain Reaction, técnica molecular que converte RNA em DNA complementar (cDNA) e depois o amplifica, permitindo detectar e quantificar vírus de RNA."
+  },
+  {
+    "termo": "bicistrônico",
+    "variacoes": [
+      "bicistrônica",
+      "bicistrônicos",
+      "bicistrônicas"
+    ],
+    "significado": "Possui dois sítios de iniciação da tradução."
+  },
+  {
+    "termo": "ORF1",
+    "variacoes": [
+      "ORF 1"
+    ],
+    "significado": "Codifica proteínas da replicação viral do HEV."
+  },
+  {
+    "termo": "ORF2",
+    "variacoes": [
+      "ORF 2"
+    ],
+    "significado": "Codifica a proteína do capsídeo do HEV."
+  },
+  {
+    "termo": "ORF3",
+    "variacoes": [
+      "ORF 3"
+    ],
+    "significado": "Codifica proteína reguladora envolvida na montagem e liberação viral do HEV."
+  },
+  {
+    "termo": "Anti-HEV IgM",
+    "variacoes": [
+      "Anti-HEV IgM positivo",
+      "Anti-HEV IgM positiva",
+      "IgM anti-HEV",
+      "IgM anti-HEV positivo",
+      "IgM anti-HEV positiva"
+    ],
+    "significado": "Anticorpo contra o HEV que indica infecção aguda ou recente pela hepatite E."
+  },
+  {
+    "termo": "HEV-RNA",
+    "variacoes": [
+      "HEV RNA",
+      "RNA do HEV"
+    ],
+    "significado": "Detecção do material genético do HEV, indicando infecção ativa e replicação viral em curso."
+  },
+  {
+    "termo": "surto hídrico",
+    "variacoes": [
+      "surtos hídricos"
+    ],
+    "significado": "Múltiplos casos de contaminação de fontes de água por agentes infecciosos."
+  },
+  {
+    "termo": "Anti-HEV IgG",
+    "variacoes": [
+      "Anti-HEV IgG positivo",
+      "Anti-HEV IgG positiva",
+      "IgG anti-HEV",
+      "IgG anti-HEV positivo",
+      "IgG anti-HEV positiva"
+    ],
+    "significado": "Anticorpo contra o HEV que surge após a fase aguda, indicando exposição prévia e contribuindo para a imunidade contra reinfecções pelo mesmo genótipo viral."
+  },
+  {
+    "termo": "Gram-positiva",
+    "variacoes": [
+      "Gram-positivo",
+      "Gram-positivas",
+      "Gram-positivos",
+      "Gram positiva",
+      "Gram positivo",
+      "Gram positivas",
+      "Gram positivos"
+    ],
+    "significado": "Bactéria com parede rica em peptidoglicano que se cora em roxo na coloração de Gram."
+  },
+  {
+    "termo": "Gram-negativa",
+    "variacoes": [
+      "Gram-negativo",
+      "Gram-negativas",
+      "Gram-negativos",
+      "Gram negativa",
+      "Gram negativo",
+      "Gram negativas",
+      "Gram negativos"
+    ],
+    "significado": "Bactéria com membrana externa contendo LPS e fina camada de peptidoglicano que se cora em rosa na coloração de Gram."
+  },
+  {
+    "termo": "peptidoglicano",
+    "variacoes": [
+      "peptidoglicanos"
+    ],
+    "significado": "Confere forma e resistência à bactéria."
+  },
+  {
+    "termo": "LPS",
+    "variacoes": [
+      "lipopolissacarídeo",
+      "lipopolissacarídeos"
+    ],
+    "significado": "Induz inflamação e contribui para a patogenicidade."
+  },
+  {
+    "termo": "adesina",
+    "variacoes": [
+      "adesinas"
+    ],
+    "significado": "Permite aderência aos tecidos do hospedeiro."
+  },
+  {
+    "termo": "porina",
+    "variacoes": [
+      "porinas"
+    ],
+    "significado": "Controla a passagem de moléculas pela membrana."
+  },
+  {
+    "termo": "hialuronidase",
+    "variacoes": [
+      "hialuronidases"
+    ],
+    "significado": "Facilita a disseminação pelos tecidos."
+  },
+  {
+    "termo": "fosfolipase A",
+    "variacoes": [
+      "fosfolipases A"
+    ],
+    "significado": "Lesa membranas celulares."
+  },
+  {
+    "termo": "hemolisina",
+    "variacoes": [
+      "hemolisinas"
+    ],
+    "significado": "Destrói células e causa dano tecidual."
+  },
+  {
+    "termo": "Treponema",
+    "variacoes": [
+      "treponemas"
+    ],
+    "significado": "Gênero de espiroquetas helicoidais e móveis que inclui o Treponema pallidum, bactéria causadora da sífilis."
+  },
+  {
+    "termo": "leptospiremia",
+    "variacoes": [
+      "leptospiremias"
+    ],
+    "significado": "Fase inicial da leptospirose em que as leptospiras circulam na corrente sanguínea e se disseminam para múltiplos órgãos (principalmente rins, fígado, pulmões e músculos), geralmente associada a febre, cefaleia e mialgia."
+  },
+  {
+    "termo": "VE-caderina",
+    "variacoes": [
+      "VE-caderinas",
+      "VE caderina",
+      "VE caderinas"
+    ],
+    "significado": "Vascular Endothelial Cadherin, proteína de adesão presente nas junções entre células endoteliais, responsável por manter a integridade da parede vascular e controlar a permeabilidade dos vasos sanguíneos."
+  },
+  {
+    "termo": "caderina",
+    "variacoes": [
+      "caderinas"
+    ],
+    "significado": "Família de proteínas de adesão celular dependentes de cálcio que promovem a união entre células vizinhas e ajudam a manter a arquitetura dos tecidos."
+  },
+  {
+    "termo": "Síndrome de Weil",
+    "variacoes": [
+      "síndromes de Weil"
+    ],
+    "significado": "Forma ictérica grave da leptospirose, caracterizada por icterícia intensa (geralmente com bilirrubina desproporcionalmente elevada), insuficiência renal aguda, fenômenos hemorrágicos e risco de choque, insuficiência respiratória e óbito."
+  },
+  {
+    "termo": "sufusão conjuntival",
+    "variacoes": [
+      "sufusões conjuntivais"
+    ],
+    "significado": "Vermelhidão da conjuntiva causada por congestão vascular, sem secreção purulenta, considerada um achado clássico da leptospirose."
+  },
+  {
+    "termo": "creatinina elevada",
+    "variacoes": [
+      "creatininas elevadas",
+      "creatinina aumentada",
+      "creatininas aumentadas"
+    ],
+    "significado": "Aumento da creatinina sanguínea indicando redução da função renal ou lesão renal aguda."
+  },
+  {
+    "termo": "CPK elevada",
+    "variacoes": [
+      "CPK elevado",
+      "CPK aumentada",
+      "CPK aumentado"
+    ],
+    "significado": "Aumento da creatinofosfoquinase no sangue indicando lesão muscular, frequentemente associada a miosite ou rabdomiólise."
+  },
+  {
+    "termo": "icterícia rubínica",
+    "variacoes": [
+      "icterícias rubínicas"
+    ],
+    "significado": "Icterícia de coloração alaranjada-avermelhada intensa, característica da leptospirose grave, resultante de hiperbilirrubinemia acentuada."
+  },
+  {
+    "termo": "hemoptise",
+    "variacoes": [
+      "hemoptises"
+    ],
+    "significado": "Eliminação de sangue proveniente das vias respiratórias por meio da tosse."
+  },
+  {
+    "termo": "escarro hemoptoico",
+    "variacoes": [
+      "escarros hemoptoicos"
+    ],
+    "significado": "Escarro contendo sangue ou estrias sanguinolentas proveniente do trato respiratório."
+  },
+  {
+    "termo": "meningite asséptica",
+    "variacoes": [
+      "meningites assépticas"
+    ],
+    "significado": "Inflamação das meninges com líquor inflamatório, porém sem crescimento de bactérias em culturas convencionais."
+  },
+  {
+    "termo": "rabdomiólise",
+    "variacoes": [
+      "rabdomiólises"
+    ],
+    "significado": "Destruição de fibras musculares com liberação de conteúdo intracelular, como CPK e mioglobina, para a circulação."
+  },
+  {
+    "termo": "mioglobinúria",
+    "variacoes": [
+      "mioglobinúrias"
+    ],
+    "significado": "Presença de mioglobina na urina, geralmente decorrente de rabdomiólise, podendo conferir coloração escura à urina."
+  },
+  {
+    "termo": "dissociação pulso-temperatura",
+    "variacoes": [
+      "dissociações pulso-temperatura",
+      "dissociação pulso temperatura",
+      "dissociações pulso temperatura"
+    ],
+    "significado": "Situação em que a frequência cardíaca está menos elevada do que o esperado para o grau de febre apresentado pelo paciente."
+  },
+  {
+    "termo": "oligúria",
+    "variacoes": [
+      "oligúrias"
+    ],
+    "significado": "Redução do volume urinário, geralmente definida como diurese inferior a 400–500 mL por dia em adultos."
+  },
+  {
+    "termo": "CK-MB",
+    "variacoes": [
+      "CK MB",
+      "CKMB"
+    ],
+    "significado": "Isoenzima da creatinoquinase encontrada principalmente no músculo cardíaco, utilizada como marcador de lesão miocárdica."
+  },
+  {
+    "termo": "DHL",
+    "variacoes": [
+      "LDH",
+      "lactato desidrogenase"
+    ],
+    "significado": "LDH – lactato desidrogenase, enzima presente em diversos tecidos que se eleva em situações de lesão celular, hemólise, necrose e inflamação."
+  },
+  {
+    "termo": "amilase",
+    "variacoes": [
+      "amilases"
+    ],
+    "significado": "Enzima produzida principalmente pelo pâncreas e glândulas salivares, responsável pela digestão de carboidratos."
+  },
+  {
+    "termo": "fosfatase alcalina",
+    "variacoes": [
+      "fosfatases alcalinas"
+    ],
+    "significado": "Enzima presente principalmente nas vias biliares, fígado e ossos, cuja elevação sugere colestase ou aumento da atividade osteoblástica."
+  },
+  {
+    "termo": "Gama-GT",
+    "variacoes": [
+      "Gama GT",
+      "GGT",
+      "γ-GT",
+      "gama-glutamil transferase"
+    ],
+    "significado": "Enzima presente nos hepatócitos e ductos biliares, utilizada como marcador de colestase e consumo crônico de álcool."
+  },
+  {
+    "termo": "TP",
+    "variacoes": [
+      "Tempo de Protrombina"
+    ],
+    "significado": "Tempo de Protrombina, exame que avalia a via extrínseca e comum da coagulação, sendo útil para avaliar função hepática e distúrbios de coagulação."
+  },
+  {
+    "termo": "TTPA",
+    "variacoes": [
+      "Tempo de Tromboplastina Parcial Ativada"
+    ],
+    "significado": "Tempo de Tromboplastina Parcial Ativada, exame que avalia a via intrínseca e comum da coagulação."
+  },
+  {
+    "termo": "LCR",
+    "variacoes": [
+      "Líquido Cefalorraquidiano"
+    ],
+    "significado": "Líquido Cefalorraquidiano, líquido que circula ao redor do cérebro e da medula espinhal, utilizado na investigação de infecções, inflamações e doenças neurológicas."
+  },
+  {
+    "termo": "linfócito B",
+    "variacoes": [
+      "linfócitos B",
+      "célula B",
+      "células B"
+    ],
+    "significado": "Célula da imunidade adaptativa responsável pela produção de anticorpos, apresentação de antígenos e formação da memória imunológica."
+  },
+  {
+    "termo": "IgM anti-Leptospira",
+    "variacoes": [
+      "anti-Leptospira IgM",
+      "IgM para Leptospira"
+    ],
+    "significado": "Anticorpo produzido nos estágios iniciais da leptospirose, utilizado como marcador de infecção aguda ou recente pela Leptospira."
+  },
+  {
+    "termo": "opsonização",
+    "variacoes": [
+      "opsonizações"
+    ],
+    "significado": "Processo pelo qual anticorpos (principalmente IgG) ou proteínas do complemento revestem um microrganismo, facilitando seu reconhecimento e fagocitose por macrófagos e neutrófilos."
+  },
+  {
+    "termo": "sistema complemento",
+    "variacoes": [
+      "sistemas complemento"
+    ],
+    "significado": "Conjunto de proteínas da imunidade inata que auxilia na eliminação de microrganismos por opsonização, recrutamento de células inflamatórias e lise direta de patógenos."
+  },
+  {
+    "termo": "neutrófilo",
+    "variacoes": [
+      "neutrófilos"
+    ],
+    "significado": "Leucócito da imunidade inata especializado em fagocitar e destruir bactérias, sendo uma das primeiras células recrutadas para locais de infecção."
+  },
+  {
+    "termo": "macrófago",
+    "variacoes": [
+      "macrófagos"
+    ],
+    "significado": "Célula fagocítica que elimina microrganismos, remove detritos celulares, produz citocinas inflamatórias e apresenta antígenos aos linfócitos."
+  },
+  {
+    "termo": "célula dendrítica",
+    "variacoes": [
+      "células dendríticas"
+    ],
+    "significado": "Célula apresentadora de antígeno que captura microrganismos nos tecidos e ativa linfócitos T, conectando a imunidade inata à adaptativa."
+  },
+  {
+    "termo": "resposta humoral",
+    "variacoes": [
+      "respostas humorais"
+    ],
+    "significado": "Componente da imunidade adaptativa mediado por linfócitos B e anticorpos circulantes, responsável por neutralizar microrganismos e facilitar sua eliminação."
+  },
+  {
+    "termo": "doxiciclina",
+    "variacoes": [],
+    "significado": "Antibiótico da classe das tetraciclinas que se liga à subunidade 30S do ribossomo bacteriano, inibindo a síntese de proteínas e impedindo a multiplicação bacteriana."
+  },
+  {
+    "termo": "tetraciclina",
+    "variacoes": [],
+    "significado": "Antibiótico que bloqueia a ligação do tRNA à subunidade 30S do ribossomo bacteriano, inibindo a síntese proteica."
+  },
+  {
+    "termo": "ampicilina",
+    "variacoes": [],
+    "significado": "Antibiótico β-lactâmico que bloqueia a formação do peptidoglicano da parede celular bacteriana, causando morte bacteriana."
+  },
+  {
+    "termo": "tetraciclinas",
+    "variacoes": [],
+    "significado": "Classe de antibióticos que inibe a síntese proteica ao atuar na subunidade 30S do ribossomo."
+  },
+  {
+    "termo": "sorovar-específica",
+    "variacoes": [
+      "sorovar-específico",
+      "sorovar-específicas",
+      "sorovar-específicos",
+      "sorovar específica",
+      "sorovar específico",
+      "sorovar específicas",
+      "sorovar específicos"
+    ],
+    "significado": "Característica de uma resposta imune ou vacina que protege principalmente contra um determinado sorovar (variante antigênica) de um microrganismo, oferecendo pouca proteção contra outros sorovares."
+  },
+  {
+    "termo": "reticulócito",
+    "variacoes": [
+      "reticulócitos"
+    ],
+    "significado": "Hemácia jovem."
+  },
+  {
+    "termo": "receptor Duffy",
+    "variacoes": [
+      "receptores Duffy",
+      "antígeno Duffy",
+      "antígenos Duffy"
+    ],
+    "significado": "Antígeno presente na superfície dos reticulócitos, do qual o Plasmodium vivax precisa para entrar na célula; indivíduos sem esse receptor apresentam resistência natural à infecção por P. vivax."
+  },
+  {
+    "termo": "gliding",
+    "variacoes": [
+      "movimento gliding"
+    ],
+    "significado": "Deslizamento."
+  },
+  {
+    "termo": "esquizogonia",
+    "variacoes": [
+      "esquizogonias"
+    ],
+    "significado": "Multiplicação assexuada do Plasmodium."
+  },
+  {
+    "termo": "merozoíto",
+    "variacoes": [
+      "merozoítos"
+    ],
+    "significado": "Forma do Plasmodium liberada após a multiplicação."
+  },
+  {
+    "termo": "hipnozoíto",
+    "variacoes": [
+      "hipnozoítos"
+    ],
+    "significado": "Forma dormente do Plasmodium."
+  },
+  {
+    "termo": "trofozoíto",
+    "variacoes": [
+      "trofozoítos"
+    ],
+    "significado": "Forma ativa do Plasmodium dentro da hemácia, responsável por crescimento, metabolismo e digestão da hemoglobina."
+  },
+  {
+    "termo": "esquizonte",
+    "variacoes": [
+      "esquizontes"
+    ],
+    "significado": "Forma de multiplicação do Plasmodium que contém vários merozoítos em desenvolvimento e que, ao romper a célula hospedeira, libera novos parasitas."
+  },
+  {
+    "termo": "hemozoína",
+    "variacoes": [
+      "hemozoínas"
+    ],
+    "significado": "Pigmento marrom-escuro resultante da digestão da hemoglobina."
+  },
+  {
+    "termo": "PfEMP1",
+    "variacoes": [
+      "Plasmodium falciparum Erythrocyte Membrane Protein 1"
+    ],
+    "significado": "Plasmodium falciparum Erythrocyte Membrane Protein 1, proteína expressa na superfície das hemácias infectadas, que promove adesão ao endotélio vascular, permitindo escape da depuração esplênica e contribuindo para as formas graves da malária."
+  },
+  {
+    "termo": "gametócito",
+    "variacoes": [
+      "gametócitos"
+    ],
+    "significado": "Forma sexuada circulante que não se multiplica no ser humano."
+  },
+  {
+    "termo": "febre terçã",
+    "variacoes": [
+      "febres terçãs"
+    ],
+    "significado": "Febre que ocorre a cada 48 horas."
+  },
+  {
+    "termo": "febre quartã",
+    "variacoes": [
+      "febres quartãs"
+    ],
+    "significado": "Febre que ocorre a cada 72 horas."
+  },
+  {
+    "termo": "esporozoíto",
+    "variacoes": [
+      "esporozoítos"
+    ],
+    "significado": "Forma infectante do Plasmodium inoculada pelo mosquito Anopheles durante a picada, responsável por invadir os hepatócitos e iniciar a fase hepática da malária."
+  },
+  {
+    "termo": "oocineto",
+    "variacoes": [
+      "oocinetos"
+    ],
+    "significado": "Forma móvel do Plasmodium originada após a fecundação no intestino do mosquito, capaz de atravessar o epitélio intestinal e dar origem ao oocisto."
+  },
+  {
+    "termo": "oocisto",
+    "variacoes": [
+      "oocistos"
+    ],
+    "significado": "Estrutura cística formada na parede intestinal do mosquito após a fixação do oocineto, onde ocorre a multiplicação do Plasmodium e a produção de milhares de esporozoítos."
+  },
+  {
+    "termo": "acesso palúdico",
+    "variacoes": [
+      "acessos palúdicos"
+    ],
+    "significado": "Crise febril da malária, causada pela ruptura sincronizada das hemácias parasitadas, com liberação de merozoítos, hemozoína e citocinas inflamatórias."
+  },
+  {
+    "termo": "sudorese profusa",
+    "variacoes": [
+      "sudoreses profusas"
+    ],
+    "significado": "Transpiração intensa e abundante na fase final do acesso palúdico, contribuindo para a queda da temperatura corporal."
+  },
+  {
+    "termo": "grânulo de Schüffner",
+    "variacoes": [
+      "grânulos de Schüffner",
+      "granulação de Schüffner",
+      "granulações de Schüffner"
+    ],
+    "significado": "Pequena granulação róseo-avermelhada observada no citoplasma de hemácias infectadas por P. vivax e P. ovale, resultante de modificações induzidas pelo parasita na membrana eritrocitária."
+  },
+  {
+    "termo": "reticulocitose",
+    "variacoes": [
+      "reticulocitoses"
+    ],
+    "significado": "Aumento do número de reticulócitos no sangue, geralmente indicando resposta compensatória à anemia ou hemólise."
+  },
+  {
+    "termo": "célula de Kupffer",
+    "variacoes": [
+      "células de Kupffer"
+    ],
+    "significado": "Macrófago residente dos sinusoides hepáticos."
+  },
+  {
+    "termo": "MHC",
+    "variacoes": [
+      "Complexo Principal de Histocompatibilidade"
+    ],
+    "significado": "Molécula de apresentação de antígeno, ausente nas hemácias."
+  },
+  {
+    "termo": "TNF",
+    "variacoes": [
+      "fator de necrose tumoral"
+    ],
+    "significado": "Citocina inflamatória associada à febre e à inibição da eritropoiese."
+  },
+  {
+    "termo": "IL-10",
+    "variacoes": [
+      "IL 10",
+      "interleucina 10"
+    ],
+    "significado": "Citocina anti-inflamatória reguladora."
+  },
+  {
+    "termo": "glicofosfatidilinositol",
+    "variacoes": [
+      "glicofosfatidilinositóis",
+      "GPI"
+    ],
+    "significado": "Molécula lipídica que funciona como uma âncora, fixando determinadas proteínas à superfície externa da membrana celular."
+  },
+  {
+    "termo": "ICAM",
+    "variacoes": [
+      "molécula de adesão intercelular"
+    ],
+    "significado": "Molécula endotelial de adesão."
+  },
+  {
+    "termo": "DEET",
+    "variacoes": [
+      "N,N-dietil-meta-toluamida"
+    ],
+    "significado": "Composto utilizado em repelentes que bloqueia ou confunde a percepção olfatória dos insetos, diminuindo sua capacidade de localizar seres humanos."
+  },
+  {
+    "termo": "cloroquina",
+    "variacoes": [],
+    "significado": "Antimalárico que se acumula no vacúolo digestivo do Plasmodium e impede a conversão do heme tóxico em hemozoína, levando à morte do parasita; atua nas formas sanguíneas."
+  },
+  {
+    "termo": "primaquina",
+    "variacoes": [],
+    "significado": "Antimalárico que gera estresse oxidativo no parasita, sendo o principal medicamento para eliminar hipnozoítos hepáticos de P. vivax e P. ovale, prevenindo recaídas."
+  },
+  {
+    "termo": "artemisinina",
+    "variacoes": [
+      "artemisininas"
+    ],
+    "significado": "Composto derivado da Artemisia annua que, ao entrar em contato com o ferro da hemoglobina, gera radicais livres altamente tóxicos que destroem rapidamente o Plasmodium."
+  },
+  {
+    "termo": "artesunato",
+    "variacoes": [
+      "artesunatos"
+    ],
+    "significado": "Derivado semissintético da artemisinina, com o mesmo mecanismo de geração de radicais livres, porém mais solúvel e utilizado principalmente no tratamento da malária grave."
+  },
+  {
+    "termo": "quinino",
+    "variacoes": [
+      "quininos"
+    ],
+    "significado": "Alcaloide extraído da casca da Cinchona que inibe a conversão do heme tóxico em hemozoína dentro do parasita, causando acúmulo de heme e morte do Plasmodium; pode causar hipoglicemia por estimular a secreção de insulina."
+  },
+  {
+    "termo": "dioico",
+    "variacoes": [
+      "dioica",
+      "dioicos",
+      "dioicas"
+    ],
+    "significado": "Possui sexos separados."
+  },
+  {
+    "termo": "trematódeo",
+    "variacoes": [
+      "trematódeos"
+    ],
+    "significado": "Verme platelminto de corpo achatado em forma de folha, pertencente à classe Trematoda, que geralmente possui ventosas para fixação nos tecidos do hospedeiro."
+  },
+  {
+    "termo": "hematófago",
+    "variacoes": [
+      "hematófaga",
+      "hematófagos",
+      "hematófagas"
+    ],
+    "significado": "Organismo que se alimenta de sangue de outros animais para obter nutrientes."
+  },
+  {
+    "termo": "glicocálix",
+    "variacoes": [
+      "glicocálices"
+    ],
+    "significado": "Camada de glicoproteínas e carboidratos que reveste a superfície celular, participando da proteção, adesão e evasão imune."
+  },
+  {
+    "termo": "cercária",
+    "variacoes": [
+      "cercárias"
+    ],
+    "significado": "Forma larvária livre do Schistosoma liberada pelo caramujo, capaz de penetrar ativamente pela pele humana."
+  },
+  {
+    "termo": "esquistossômulo",
+    "variacoes": [
+      "esquistossômulos"
+    ],
+    "significado": "Forma jovem do Schistosoma originada após a penetração da cercária na pele, que migra pela circulação até o sistema porta."
+  },
+  {
+    "termo": "granuloma periovular",
+    "variacoes": [
+      "granulomas periovulares"
+    ],
+    "significado": "Agregado inflamatório formado ao redor dos ovos do Schistosoma retidos nos tecidos."
+  },
+  {
+    "termo": "fibrose periportal",
+    "variacoes": [
+      "fibroses periportais"
+    ],
+    "significado": "Deposição de colágeno ao redor dos espaços-porta hepáticos em resposta à inflamação crônica pelos ovos."
+  },
+  {
+    "termo": "miracídio",
+    "variacoes": [
+      "miracídios"
+    ],
+    "significado": "Forma larvária ciliada que eclode do ovo na água e infecta o caramujo hospedeiro intermediário."
+  },
+  {
+    "termo": "Febre de Katayama",
+    "variacoes": [
+      "febres de Katayama"
+    ],
+    "significado": "Síndrome aguda da esquistossomose caracterizada por febre, eosinofilia e reação inflamatória sistêmica durante o início da oviposição."
+  },
+  {
+    "termo": "espícula",
+    "variacoes": [
+      "espículas"
+    ],
+    "significado": "Projeção pontiaguda presente em estruturas biológicas, como a espícula lateral característica do ovo de Schistosoma mansoni."
+  },
+  {
+    "termo": "dermatite cercariana",
+    "variacoes": [
+      "dermatites cercarianas"
+    ],
+    "significado": "Reação inflamatória cutânea causada pela penetração das cercárias na pele."
+  },
+  {
+    "termo": "fibrose periportal em cachimbo de barro",
+    "variacoes": [
+      "fibroses periportais em cachimbo de barro"
+    ],
+    "significado": "Espessamento fibroso dos espaços-porta hepáticos, preservando a arquitetura lobular e produzindo aspecto macroscópico semelhante a um cachimbo de barro."
+  },
+  {
+    "termo": "pancitopenia",
+    "variacoes": [
+      "pancitopenias"
+    ],
+    "significado": "Redução simultânea de hemácias, leucócitos e plaquetas no sangue."
+  },
+  {
+    "termo": "Método Kato-Katz",
+    "variacoes": [
+      "método de Kato-Katz",
+      "Kato-Katz",
+      "Kato Katz"
+    ],
+    "significado": "Técnica microscópica padronizada para detectar e quantificar ovos de helmintos nas fezes."
+  },
+  {
+    "termo": "eosinofilia",
+    "variacoes": [
+      "eosinofilias"
+    ],
+    "significado": "Aumento do número de eosinófilos no sangue, frequentemente associado a helmintíases e alergias."
+  },
+  {
+    "termo": "leucocitose",
+    "variacoes": [
+      "leucocitoses"
+    ],
+    "significado": "Aumento do número total de leucócitos circulantes."
+  },
+  {
+    "termo": "hipergamaglobulinemia",
+    "variacoes": [
+      "hipergamaglobulinemias"
+    ],
+    "significado": "Aumento das imunoglobulinas séricas devido à estimulação crônica do sistema imune."
+  },
+  {
+    "termo": "leucopenia",
+    "variacoes": [
+      "leucopenias"
+    ],
+    "significado": "Redução do número total de leucócitos no sangue."
+  },
+  {
+    "termo": "fibrose periportal de Symmers",
+    "variacoes": [
+      "fibroses periportais de Symmers",
+      "fibrose de Symmers",
+      "fibroses de Symmers"
+    ],
+    "significado": "Fibrose periportal característica da esquistossomose hepatoesplênica, com preservação dos lóbulos hepáticos; também chamada de fibrose em cachimbo de barro."
+  },
+  {
+    "termo": "mielite esquistossomótica",
+    "variacoes": [
+      "mielites esquistossomóticas"
+    ],
+    "significado": "Inflamação da medula espinhal causada pela deposição ectópica de ovos de Schistosoma."
+  },
+  {
+    "termo": "Th2",
+    "variacoes": [
+      "linfócito Th2",
+      "linfócitos Th2"
+    ],
+    "significado": "Subtipo de linfócito T CD4+ especializado na resposta contra helmintos e na produção de citocinas associadas à imunidade humoral."
+  },
+  {
+    "termo": "IL-4",
+    "variacoes": [
+      "IL 4",
+      "interleucina 4"
+    ],
+    "significado": "Citocina que estimula diferenciação Th2 e produção de IgE pelos linfócitos B."
+  },
+  {
+    "termo": "IL-5",
+    "variacoes": [
+      "IL 5",
+      "interleucina 5"
+    ],
+    "significado": "Citocina responsável pelo recrutamento, ativação e sobrevivência dos eosinófilos."
+  },
+  {
+    "termo": "IL-9",
+    "variacoes": [
+      "IL 9",
+      "interleucina 9"
+    ],
+    "significado": "Citocina que promove recrutamento e proliferação de mastócitos."
+  },
+  {
+    "termo": "IL-13",
+    "variacoes": [
+      "IL 13",
+      "interleucina 13"
+    ],
+    "significado": "Citocina envolvida na produção de muco e no desenvolvimento de fibrose tecidual."
+  },
+  {
+    "termo": "IgE",
+    "variacoes": [
+      "imunoglobulina E"
+    ],
+    "significado": "Imunoglobulina associada à defesa contra helmintos e às reações alérgicas."
+  },
+  {
+    "termo": "eosinófilo",
+    "variacoes": [
+      "eosinófilos"
+    ],
+    "significado": "Leucócito especializado na destruição de parasitas multicelulares e na participação em reações alérgicas."
+  },
+  {
+    "termo": "mastócito",
+    "variacoes": [
+      "mastócitos"
+    ],
+    "significado": "Célula que libera histamina e outros mediadores inflamatórios, participando de alergias e da defesa contra parasitas."
+  },
+  {
+    "termo": "macrófago M2",
+    "variacoes": [
+      "macrófagos M2",
+      "macrófago de ativação alternativa",
+      "macrófagos de ativação alternativa"
+    ],
+    "significado": "Macrófago ativado por citocinas Th2 que participa do reparo tecidual e da fibrose."
+  },
+  {
+    "termo": "arginase",
+    "variacoes": [
+      "arginases"
+    ],
+    "significado": "Enzima produzida por macrófagos M2 que converte arginina em ornitina, favorecendo a síntese de colágeno."
+  },
+  {
+    "termo": "arginina",
+    "variacoes": [
+      "argininas"
+    ],
+    "significado": "Aminoácido utilizado em diversas vias metabólicas, incluindo a produção de óxido nítrico e colágeno."
+  },
+  {
+    "termo": "prolina",
+    "variacoes": [
+      "prolinas"
+    ],
+    "significado": "Aminoácido essencial para a síntese de colágeno e formação de tecido fibroso."
+  },
+  {
+    "termo": "praziquantel",
+    "variacoes": [],
+    "significado": "Anti-helmíntico que aumenta a permeabilidade ao cálcio nos vermes, causando contração muscular, paralisia e morte do parasita."
+  },
+  {
+    "termo": "oxamniquina",
+    "variacoes": [],
+    "significado": "Anti-helmíntico utilizado contra Schistosoma mansoni que interfere no metabolismo e na síntese de ácidos nucleicos do verme, levando à sua morte."
+  },
+  {
+    "termo": "HTLV-1",
+    "variacoes": [
+      "HTLV 1",
+      "HTLV-I",
+      "Human T-cell Leukemia Virus type 1"
+    ],
+    "significado": "Human T-cell Leukemia Virus type 1, retrovírus que infecta principalmente linfócitos T CD4+ e está associado à leucemia/linfoma de células T do adulto e à paraparesia espástica tropical."
+  },
+  {
+    "termo": "STAT6-GATA3",
+    "variacoes": [
+      "STAT6–GATA3",
+      "STAT6/GATA3",
+      "via STAT6-GATA3",
+      "via STAT6–GATA3"
+    ],
+    "significado": "Via de sinalização ativada pela IL-4 que induz a diferenciação de linfócitos T CD4+ em células Th2 e amplifica a resposta contra helmintos."
+  },
+  {
+    "termo": "Th1",
+    "variacoes": [
+      "linfócito Th1",
+      "linfócitos Th1",
+      "célula Th1",
+      "células Th1"
+    ],
+    "significado": "Subtipo de linfócito T CD4+ especializado na defesa contra microrganismos intracelulares, caracterizado pela produção de IFN-γ e ativação clássica de macrófagos."
+  },
+  {
+    "termo": "Th17",
+    "variacoes": [
+      "linfócito Th17",
+      "linfócitos Th17",
+      "célula Th17",
+      "células Th17"
+    ],
+    "significado": "Subtipo de linfócito T CD4+ produtor de IL-17, importante no recrutamento de neutrófilos e na defesa contra bactérias e fungos extracelulares."
+  },
+  {
+    "termo": "IL-12",
+    "variacoes": [
+      "IL 12",
+      "interleucina 12"
+    ],
+    "significado": "Citocina produzida por células dendríticas e macrófagos que estimula a diferenciação de CD4+ em Th1 e aumenta a produção de IFN-γ."
+  },
+  {
+    "termo": "basófilo",
+    "variacoes": [
+      "basófilos"
+    ],
+    "significado": "Leucócito granular que participa de respostas alérgicas e antiparasitárias, liberando histamina e produzindo IL-4."
+  },
+  {
+    "termo": "iNOS",
+    "variacoes": [
+      "óxido nítrico sintase induzível",
+      "NOS induzível"
+    ],
+    "significado": "Óxido nítrico sintase induzível, enzima expressa principalmente por macrófagos ativados pela via Th1 que produz óxido nítrico (NO), importante para a destruição de microrganismos intracelulares."
+  },
+  {
+    "termo": "macrófago M1",
+    "variacoes": [
+      "macrófagos M1"
+    ],
+    "significado": "Macrófago ativado pela resposta inflamatória (IFN-γ e LPS), com ação microbicida e pró-inflamatória, produtor de citocinas como TNF-α, IL-1 e IL-12."
+  },
+  {
+    "termo": "Langhans",
+    "variacoes": [
+      "célula de Langhans",
+      "células de Langhans",
+      "célula gigante de Langhans",
+      "células gigantes de Langhans"
+    ],
+    "significado": "Células multinucleadas formadas pela fusão de macrófagos ativados, caracterizadas por núcleos dispostos perifericamente em ferradura ou coroa, típicas de granulomas crônicos como os da tuberculose."
+  },
+  {
+    "termo": "ácido micólico",
+    "variacoes": [
+      "ácidos micólicos",
+      "micólico",
+      "micólicos"
+    ],
+    "significado": "Lipídio de cadeia longa da parede do Mycobacterium tuberculosis que confere resistência à dessecação, aos desinfetantes e à coloração ácido-resistente."
+  },
+  {
+    "termo": "fagossomo-lisossomo",
+    "variacoes": [
+      "fagossomo lisossomo",
+      "fusão fagossomo-lisossomo",
+      "fusão fagossomo lisossomo"
+    ],
+    "significado": "Processo pelo qual o fagossomo se une ao lisossomo para destruir microrganismos fagocitados; o M. tuberculosis consegue inibi-lo."
+  },
+  {
+    "termo": "hilar",
+    "variacoes": [
+      "hilares"
+    ],
+    "significado": "Refere-se aos linfonodos localizados na região do hilo pulmonar, frequentemente acometidos na tuberculose primária."
+  },
+  {
+    "termo": "BAAR",
+    "variacoes": [
+      "bacilo álcool-ácido resistente",
+      "bacilos álcool-ácido resistentes"
+    ],
+    "significado": "Bacilos álcool-ácido resistentes identificados na microscopia de amostras clínicas."
+  },
+  {
+    "termo": "TRM-TB",
+    "variacoes": [
+      "TRM TB",
+      "teste rápido molecular para tuberculose",
+      "teste rápido molecular da tuberculose"
+    ],
+    "significado": "Teste molecular automatizado que detecta o DNA do M. tuberculosis e a resistência à rifampicina em poucas horas."
+  },
+  {
+    "termo": "cavitação",
+    "variacoes": [
+      "cavitações"
+    ],
+    "significado": "Formação de cavidades no pulmão por necrose caseosa e drenagem do material para os brônquios."
+  },
+  {
+    "termo": "Complexo de Ghon",
+    "variacoes": [
+      "complexos de Ghon"
+    ],
+    "significado": "Associação entre foco pulmonar primário e acometimento de linfonodo hilar ipsilateral."
+  },
+  {
+    "termo": "Complexo de Ranke",
+    "variacoes": [
+      "complexos de Ranke"
+    ],
+    "significado": "Complexo de Ghon calcificado, indicando infecção tuberculosa antiga cicatrizada."
+  },
+  {
+    "termo": "PPD",
+    "variacoes": [
+      "teste PPD",
+      "prova tuberculínica",
+      "teste tuberculínico"
+    ],
+    "significado": "Reação cutânea à tuberculina que indica exposição prévia ao M. tuberculosis ou vacinação BCG."
+  },
+  {
+    "termo": "IGRA",
+    "variacoes": [
+      "Interferon-Gamma Release Assay",
+      "ensaios de liberação de interferon-gama"
+    ],
+    "significado": "Teste que detecta a liberação de interferon-gama por linfócitos sensibilizados por antígenos do M. tuberculosis."
+  },
+  {
+    "termo": "VHS",
+    "variacoes": [
+      "velocidade de hemossedimentação"
+    ],
+    "significado": "Velocidade de hemossedimentação; marcador inespecífico de inflamação."
+  },
+  {
+    "termo": "PCR",
+    "variacoes": [
+      "proteína C reativa",
+      "proteína C-reativa"
+    ],
+    "significado": "Proteína C reativa, proteína de fase aguda utilizada como marcador de inflamação sistêmica."
+  },
+  {
+    "termo": "miliar",
+    "variacoes": [
+      "tuberculose miliar"
+    ],
+    "significado": "Forma disseminada da tuberculose por disseminação hematogênica, com múltiplos microfocos em diversos órgãos."
+  },
+  {
+    "termo": "TNF-α",
+    "variacoes": [
+      "TNF-alfa",
+      "TNF alfa",
+      "fator de necrose tumoral alfa"
+    ],
+    "significado": "Citocina pró-inflamatória essencial para a ativação de macrófagos e a manutenção dos granulomas tuberculosos."
+  },
+  {
+    "termo": "arabinogalactano",
+    "variacoes": [
+      "arabinogalactanos"
+    ],
+    "significado": "Polissacarídeo da parede micobacteriana que conecta o peptidoglicano aos ácidos micólicos."
+  },
+  {
+    "termo": "LAM",
+    "variacoes": [
+      "lipoarabinomanano",
+      "lipoarabinomananos"
+    ],
+    "significado": "Lipoarabinomanano, glicolipídio da parede micobacteriana que modula a resposta imune e favorece a sobrevivência intracelular."
+  },
+  {
+    "termo": "PDIM",
+    "variacoes": [
+      "dimicocerosato de ftiocerol"
+    ],
+    "significado": "Dimicocerosato de ftiocerol, lipídio de virulência da parede do M. tuberculosis que auxilia na evasão do sistema imune."
+  },
+  {
+    "termo": "BCG",
+    "variacoes": [
+      "vacina BCG",
+      "Bacillus Calmette-Guérin",
+      "bacilo de Calmette-Guérin"
+    ],
+    "significado": "Vacina composta por cepa atenuada de Mycobacterium bovis, utilizada para prevenir formas graves de tuberculose."
+  },
+  {
+    "termo": "meníngea",
+    "variacoes": [
+      "meníngeo",
+      "meníngeas",
+      "meníngeos",
+      "tuberculose meníngea"
+    ],
+    "significado": "Forma extrapulmonar grave caracterizada pela infecção das meninges pelo M. tuberculosis."
+  },
+  {
+    "termo": "RHZE",
+    "variacoes": [
+      "esquema RHZE"
+    ],
+    "significado": "Esquema terapêutico com rifampicina, isoniazida, pirazinamida e etambutol usado na fase intensiva da tuberculose."
+  },
+  {
+    "termo": "RH",
+    "variacoes": [
+      "esquema RH"
+    ],
+    "significado": "Esquema terapêutico de manutenção com rifampicina e isoniazida."
+  },
+  {
+    "termo": "rifampicina",
+    "variacoes": [
+      "rifampicinas",
+      "Rifampicinas"
+    ],
+    "significado": "Rifamicina que inibe a RNA polimerase bacteriana, sendo importante no tratamento da tuberculose e de algumas infecções estafilocócicas."
+  },
+  {
+    "termo": "RNA polimerase",
+    "variacoes": [
+      "RNA polimerases"
+    ],
+    "significado": "Enzima responsável pela síntese de RNA a partir de um molde de DNA."
+  },
+  {
+    "termo": "isoniazida",
+    "variacoes": [
+      "isoniazidas"
+    ],
+    "significado": "Antibiótico bactericida que inibe a síntese de ácidos micólicos da parede micobacteriana."
+  },
+  {
+    "termo": "pirazinamida",
+    "variacoes": [
+      "pirazinamidas"
+    ],
+    "significado": "Antibiótico que, após ativação bacteriana, atua preferencialmente sobre bacilos intracelulares em ambiente ácido."
+  },
+  {
+    "termo": "etambutol",
+    "variacoes": [
+      "etambutóis"
+    ],
+    "significado": "Antibiótico bacteriostático que inibe a arabinosil-transferase, reduzindo a síntese de arabinogalactano da parede celular."
+  },
+  {
+    "termo": "monócito",
+    "variacoes": [
+      "monócitos"
+    ],
+    "significado": "Leucócitos mononucleares circulantes que migram para os tecidos, onde se diferenciam em macrófagos e células dendríticas, atuando na fagocitose e apresentação de antígenos."
+  },
+  {
+    "termo": "linfócito",
+    "variacoes": [
+      "linfócitos"
+    ],
+    "significado": "Leucócitos responsáveis pela imunidade adaptativa, incluindo linfócitos B (produção de anticorpos), T (resposta celular) e NK (citotoxicidade contra células infectadas ou tumorais)."
+  },
+  {
+    "termo": "inibidor de TNF-α",
+    "variacoes": [
+      "inibidores de TNF-α",
+      "inibidor de TNF-alfa",
+      "inibidores de TNF-alfa",
+      "inibidor de TNF alfa",
+      "inibidores de TNF alfa",
+      "anti-TNF",
+      "anti-TNF-α",
+      "anti-TNF-alfa",
+      "infliximabe",
+      "adalimumabe",
+      "etanercepte"
+    ],
+    "significado": "Classe de imunobiológicos (ex.: infliximabe, adalimumabe e etanercepte) que bloqueiam a ação do TNF-α, reduzindo a inflamação, mas aumentando o risco de reativação da tuberculose latente pela desestruturação dos granulomas."
+  },
+  {
+    "termo": "PRR",
+    "variacoes": [
+      "Pattern Recognition Receptor",
+      "receptor de reconhecimento de padrões",
+      "receptores de reconhecimento de padrões"
+    ],
+    "significado": "Pattern Recognition Receptor, receptor do sistema imune inato que reconhece padrões moleculares de microrganismos (PAMPs) ou sinais de dano celular (DAMPs), desencadeando a resposta inflamatória."
+  },
+  {
+    "termo": "resposta piogênica",
+    "variacoes": [],
+    "significado": "Resposta inflamatória caracterizada por intenso recrutamento de neutrófilos e formação de pus."
+  },
+  {
+    "termo": "proteases",
+    "variacoes": [],
+    "significado": "Enzimas bacterianas que degradam proteínas dos tecidos, facilitando invasão e disseminação."
+  },
+  {
+    "termo": "lipases",
+    "variacoes": [],
+    "significado": "Enzimas que degradam lipídios, favorecendo a colonização da pele e tecidos ricos em gordura."
+  },
+  {
+    "termo": "nucleases",
+    "variacoes": [
+      "nuclease"
+    ],
+    "significado": "Enzimas que degradam DNA e auxiliam a bactéria a escapar das armadilhas extracelulares dos neutrófilos (NETs)."
+  },
+  {
+    "termo": "enterotoxinas",
+    "variacoes": [],
+    "significado": "Toxinas produzidas principalmente por Staphylococcus aureus que causam intoxicação alimentar por ação no trato gastrointestinal."
+  },
+  {
+    "termo": "fagos temperados",
+    "variacoes": [],
+    "significado": "Bacteriófagos capazes de integrar seu DNA ao genoma bacteriano, podendo transferir genes de virulência."
+  },
+  {
+    "termo": "oxacilina",
+    "variacoes": [
+      "oxacilinas"
+    ],
+    "significado": "Penicilina resistente à penicilinase indicada para infecções por estafilococos sensíveis."
+  },
+  {
+    "termo": "vancomicina",
+    "variacoes": [
+      "vancomicinas",
+      "Vancomicinas"
+    ],
+    "significado": "Glicopeptídeo que impede a formação da parede celular ao se ligar aos precursores do peptidoglicano."
+  },
+  {
+    "termo": "febre reumática",
+    "variacoes": [],
+    "significado": "Doença inflamatória autoimune que ocorre após faringite por Streptococcus pyogenes não tratada."
+  },
+  {
+    "termo": "glomerulonefrite",
+    "variacoes": [
+      "glomerulonefrites"
+    ],
+    "significado": "Inflamação dos glomérulos renais causada por deposição de imunocomplexos após algumas infecções estreptocócicas."
+  },
+  {
+    "termo": "catalase positivo",
+    "variacoes": [
+      "catalase positivos",
+      "catalase positiva"
+    ],
+    "significado": "Característica das bactérias do gênero Staphylococcus, capazes de degradar peróxido de hidrogênio pela enzima catalase."
+  },
+  {
+    "termo": "β-hemolítico",
+    "variacoes": [],
+    "significado": "Bactéria que promove hemólise completa ao redor das colônias em ágar sangue."
+  },
+  {
+    "termo": "bacitracina",
+    "variacoes": [
+      "bacitracinas"
+    ],
+    "significado": "Antibiótico utilizado principalmente como teste laboratorial para identificação do Streptococcus pyogenes."
+  },
+  {
+    "termo": "Camp test fenotípico",
+    "variacoes": [],
+    "significado": "Teste microbiológico utilizado para identificar Streptococcus agalactiae pela potencialização da hemólise."
+  },
+  {
+    "termo": "𝛼-hemolítico",
+    "variacoes": [],
+    "significado": "Bactéria que produz hemólise parcial, formando halo esverdeado em ágar sangue."
+  },
+  {
+    "termo": "optoquina",
+    "variacoes": [
+      "optoquinas"
+    ],
+    "significado": "Substância utilizada em laboratório para diferenciar Streptococcus pneumoniae, que é sensível a ela."
+  },
+  {
+    "termo": "Colonização",
+    "variacoes": [],
+    "significado": "Presença e multiplicação de microrganismos em um hospedeiro sem causar sinais ou sintomas de doença."
+  },
+  {
+    "termo": "TSST-1",
+    "variacoes": [],
+    "significado": "Toxina superantigênica do Staphylococcus aureus responsável pela síndrome do choque tóxico."
+  },
+  {
+    "termo": "Penicilina",
+    "variacoes": [
+      "Penicilinas"
+    ],
+    "significado": "Antibiótico β-lactâmico que inibe a síntese da parede celular bacteriana."
+  },
+  {
+    "termo": "cefalo I",
+    "variacoes": [
+      "cefalo Is"
+    ],
+    "significado": "Cefalosporinas de primeira geração com maior atividade contra bactérias gram-positivas."
+  },
+  {
+    "termo": "cefalo II",
+    "variacoes": [
+      "cefalo IIs"
+    ],
+    "significado": "Cefalosporinas de segunda geração com maior cobertura para gram-negativos em relação à primeira geração."
+  },
+  {
+    "termo": "cefalo IV",
+    "variacoes": [
+      "cefalo IVs"
+    ],
+    "significado": "Cefalosporinas de quarta geração com amplo espectro, incluindo maior atividade contra gram-negativos e Pseudomonas."
+  },
+  {
+    "termo": "carbapenêmicos",
+    "variacoes": [],
+    "significado": "β-lactâmicos de amplo espectro resistentes à maioria das β-lactamases."
+  },
+  {
+    "termo": "Lincosaminas",
+    "variacoes": [],
+    "significado": "Classe de antibióticos que inibe a síntese proteica ao atuar na subunidade 50S do ribossomo."
+  },
+  {
+    "termo": "Clindamicina",
+    "variacoes": [
+      "Clindamicinas"
+    ],
+    "significado": "Lincosamida que inibe a síntese proteica e reduz a produção de toxinas bacterianas."
+  },
+  {
+    "termo": "Sulfonamidas",
+    "variacoes": [],
+    "significado": "Classe de antibióticos que bloqueia a síntese de ácido fólico bacteriano."
+  },
+  {
+    "termo": "SMT-TMP",
+    "variacoes": [
+      "SMT-TMPs"
+    ],
+    "significado": "Associação de sulfametoxazol e trimetoprim que bloqueia duas etapas consecutivas da síntese de ácido fólico."
+  },
+  {
+    "termo": "Rifamicinas",
+    "variacoes": [],
+    "significado": "Classe de antibióticos que inibe a RNA polimerase dependente de DNA bacteriana."
+  },
+  {
+    "termo": "Quinolonas",
+    "variacoes": [],
+    "significado": "Classe de antibióticos que inibe a DNA girase e a topoisomerase IV bacterianas."
+  },
+  {
+    "termo": "Ciprofloxacina",
+    "variacoes": [
+      "Ciprofloxacinas"
+    ],
+    "significado": "Quinolona que inibe a DNA girase e a topoisomerase IV, impedindo a replicação do DNA bacteriano."
+  },
+  {
+    "termo": "Glicopeptídeos",
+    "variacoes": [],
+    "significado": "Classe de antibióticos que bloqueia a síntese da parede celular bacteriana."
+  },
+  {
+    "termo": "teicoplanina",
+    "variacoes": [
+      "teicoplaninas"
+    ],
+    "significado": "Glicopeptídeo com mecanismo semelhante ao da vancomicina, utilizado contra bactérias gram-positivas."
+  },
+  {
+    "termo": "Oxazolidinonas",
+    "variacoes": [],
+    "significado": "Classe de antibióticos que inibe o início da síntese proteica bacteriana na subunidade 50S."
+  },
+  {
+    "termo": "Linezolida",
+    "variacoes": [
+      "Linezolidas"
+    ],
+    "significado": "Oxazolidinona que bloqueia a formação do complexo de iniciação da síntese proteica."
+  },
+  {
+    "termo": "Tigeciclina",
+    "variacoes": [
+      "Tigeciclinas"
+    ],
+    "significado": "Glicilciclina derivada das tetraciclinas que inibe a síntese proteica com amplo espectro de ação."
+  },
+  {
+    "termo": "Lipopeptídeos",
+    "variacoes": [],
+    "significado": "Classe de antibióticos que despolariza a membrana plasmática bacteriana."
+  },
+  {
+    "termo": "Daptomicina",
+    "variacoes": [
+      "Daptomicinas"
+    ],
+    "significado": "Lipopeptídeo que provoca despolarização da membrana celular, levando à morte de bactérias gram-positivas."
+  },
+  {
+    "termo": "Sinal de Pastia",
+    "variacoes": [
+      "Sinal de Pastias"
+    ],
+    "significado": "Linhas avermelhadas intensas nas dobras cutâneas, típicas da escarlatina."
+  },
+  {
+    "termo": "Sinal de Filatov",
+    "variacoes": [
+      "Sinal de Filatovs"
+    ],
+    "significado": "Palidez ao redor da boca contrastando com o exantema facial na escarlatina."
+  },
+  {
+    "termo": "Enantema",
+    "variacoes": [
+      "Enantemas"
+    ],
+    "significado": "Erupção ou lesão localizada em mucosas, especialmente da cavidade oral e faringe."
+  },
+  {
+    "termo": "coagulase positivo",
+    "variacoes": [
+      "coagulase positiva",
+      "coagulase positivos",
+      "coagulase positivas"
+    ],
+    "significado": "Característica de bactérias capazes de produzir coagulase, enzima que coagula o plasma, típica do Staphylococcus aureus."
+  },
+  {
+    "termo": "coagulase negativo",
+    "variacoes": [
+      "coagulase negativa",
+      "coagulase negativos",
+      "coagulase negativas"
+    ],
+    "significado": "Característica dos estafilococos que não produzem coagulase, geralmente menos virulentos que Staphylococcus aureus."
+  },
+  {
+    "termo": "estafiloxantina",
+    "variacoes": [],
+    "significado": "Pigmento carotenoide dourado do Staphylococcus aureus que protege a bactéria contra o estresse oxidativo."
+  },
+  {
+    "termo": "DNase positivo",
+    "variacoes": [
+      "DNase positiva",
+      "DNase positivos",
+      "DNase positivas"
+    ],
+    "significado": "Característica de bactérias capazes de produzir DNase, enzima que degrada DNA e auxilia na evasão imune."
+  },
+  {
+    "termo": "Halotolerante",
+    "variacoes": [
+      "Halotolerantes",
+      "halotolerância"
+    ],
+    "significado": "Capaz de crescer em ambientes com alta concentração de sal, como a pele humana."
+  },
+  {
+    "termo": "ácido teicoico",
+    "variacoes": [
+      "ácidos teicoicos"
+    ],
+    "significado": "Polímeros da parede celular das bactérias gram-positivas que participam da adesão e da ativação da resposta imune."
+  },
+  {
+    "termo": "TLR2",
+    "variacoes": [
+      "Toll-like receptor 2"
+    ],
+    "significado": "Receptor de reconhecimento padrão do sistema imune inato que detecta componentes da parede de bactérias gram-positivas."
+  },
+  {
+    "termo": "PBPs",
+    "variacoes": [
+      "PBP",
+      "proteínas ligadoras de penicilina",
+      "proteína ligadora de penicilina"
+    ],
+    "significado": "Proteínas ligadoras de penicilina, enzimas bacterianas responsáveis pela síntese do peptidoglicano e alvo dos antibióticos β-lactâmicos."
+  },
+  {
+    "termo": "região Fc da IgG",
+    "variacoes": [
+      "região Fc",
+      "porção Fc da IgG",
+      "porção Fc de imunoglobulina",
+      "Fc da IgG"
+    ],
+    "significado": "Porção constante da imunoglobulina G responsável pela ligação a receptores de células imunes e pela ativação do complemento."
+  },
+  {
+    "termo": "fibronectina",
+    "variacoes": [],
+    "significado": "Glicoproteína da matriz extracelular à qual diversas bactérias aderem para iniciar a colonização dos tecidos."
+  },
+  {
+    "termo": "fibrinogênio",
+    "variacoes": [],
+    "significado": "Proteína plasmática precursora da fibrina que também serve como molécula de adesão para algumas bactérias."
+  },
+  {
+    "termo": "laminina",
+    "variacoes": [],
+    "significado": "Glicoproteína da membrana basal utilizada por bactérias como sítio de adesão e invasão tecidual."
+  },
+  {
+    "termo": "MSSA",
+    "variacoes": [
+      "Methicillin-Susceptible Staphylococcus aureus",
+      "Staphylococcus aureus sensível à meticilina",
+      "Staphylococcus aureus sensível à oxacilina"
+    ],
+    "significado": "Methicillin-Susceptible Staphylococcus aureus, cepas sensíveis à oxacilina e demais penicilinas resistentes à penicilinase."
+  },
+  {
+    "termo": "MRSA",
+    "variacoes": [
+      "Methicillin-Resistant Staphylococcus aureus",
+      "Staphylococcus aureus resistente à meticilina",
+      "Staphylococcus aureus resistente à oxacilina"
+    ],
+    "significado": "Methicillin-Resistant Staphylococcus aureus, cepas resistentes praticamente a todos os β-lactâmicos pela aquisição do gene mecA."
+  },
+  {
+    "termo": "receptores Fc",
+    "variacoes": [
+      "receptor Fc",
+      "receptores de Fc",
+      "receptor de Fc"
+    ],
+    "significado": "Receptores presentes em células do sistema imune que reconhecem a região Fc dos anticorpos e facilitam a fagocitose."
+  },
+  {
+    "termo": "C3b",
+    "variacoes": [],
+    "significado": "Proteína do sistema complemento que atua como opsonina, facilitando o reconhecimento e a fagocitose de microrganismos."
+  },
+  {
+    "termo": "estafiloquinase",
+    "variacoes": [
+      "staphylokinase"
+    ],
+    "significado": "Enzima que dissolve coágulos de fibrina ao ativar o plasminogênio, facilitando a disseminação da bactéria."
+  },
+  {
+    "termo": "α-toxina",
+    "variacoes": [
+      "alfa-toxina",
+      "alpha-toxina",
+      "toxina alfa"
+    ],
+    "significado": "Citotoxina do Staphylococcus aureus que forma poros na membrana das células do hospedeiro, causando lise celular."
+  },
+  {
+    "termo": "ETA",
+    "variacoes": [
+      "exotoxina esfoliativa A"
+    ],
+    "significado": "Exotoxina esfoliativa termoestável do Staphylococcus aureus que cliva a desmogleína-1 e causa síndrome da pele escaldada."
+  },
+  {
+    "termo": "ETB",
+    "variacoes": [
+      "exotoxina esfoliativa B"
+    ],
+    "significado": "Exotoxina esfoliativa termolábil do Staphylococcus aureus com ação semelhante à ETA, clivando a desmogleína-1 e podendo ser plasmidial."
+  },
+  {
+    "termo": "desmogleína-1",
+    "variacoes": [
+      "desmogleina-1",
+      "desmogleína 1",
+      "desmogleina 1"
+    ],
+    "significado": "Proteína dos desmossomos da epiderme responsável pela adesão entre queratinócitos."
+  },
+  {
+    "termo": "linfócitos T",
+    "variacoes": [
+      "linfócito T",
+      "linfocitos T",
+      "linfocito T"
+    ],
+    "significado": "Células da imunidade adaptativa responsáveis pela resposta celular e coordenação da resposta imune."
+  },
+  {
+    "termo": "MSCRAMMs",
+    "variacoes": [
+      "MSCRAMM"
+    ],
+    "significado": "Proteínas de superfície bacterianas que promovem adesão à matriz extracelular e aos tecidos do hospedeiro."
+  },
+  {
+    "termo": "IL-1β",
+    "variacoes": [
+      "IL-1beta",
+      "IL-1 beta",
+      "interleucina 1 beta",
+      "interleucina-1 beta"
+    ],
+    "significado": "Citocina pró-inflamatória que induz febre e recruta células inflamatórias para o foco da infecção."
+  },
+  {
+    "termo": "IL-6",
+    "variacoes": [
+      "interleucina 6",
+      "interleucina-6"
+    ],
+    "significado": "Citocina pró-inflamatória que estimula a resposta de fase aguda e a produção de proteínas inflamatórias pelo fígado."
+  },
+  {
+    "termo": "fibrina",
+    "variacoes": [],
+    "significado": "Proteína formada a partir do fibrinogênio que constitui a malha estrutural dos coágulos sanguíneos."
+  },
+  {
+    "termo": "coagulase",
+    "variacoes": [],
+    "significado": "Enzima produzida pelo Staphylococcus aureus que converte fibrinogênio em fibrina, formando uma barreira protetora ao redor da bactéria."
+  },
+  {
+    "termo": "PVL",
+    "variacoes": [
+      "Leucocidina de Panton-Valentine",
+      "Panton-Valentine leukocidin"
+    ],
+    "significado": "Leucocidina de Panton-Valentine, citotoxina do Staphylococcus aureus que destrói leucócitos, especialmente neutrófilos, aumentando a necrose tecidual e a gravidade da infecção."
+  },
+  {
+    "termo": "fibroblastos",
+    "variacoes": [
+      "fibroblasto"
+    ],
+    "significado": "Células do tecido conjuntivo responsáveis pela produção de colágeno e outros componentes da matriz extracelular."
+  },
+  {
+    "termo": "osteoblastos",
+    "variacoes": [
+      "osteoblasto"
+    ],
+    "significado": "Células responsáveis pela formação da matriz óssea e pela mineralização do osso."
+  },
+  {
+    "termo": "DNase",
+    "variacoes": [
+      "desoxirribonuclease"
+    ],
+    "significado": "Enzima que degrada DNA extracelular, facilitando a disseminação bacteriana e a evasão das armadilhas extracelulares dos neutrófilos (NETs)."
+  },
+  {
+    "termo": "mecA",
+    "variacoes": [
+      "gene mecA"
+    ],
+    "significado": "Gene que codifica a proteína PBP2a, conferindo resistência aos antibióticos β-lactâmicos no MRSA."
+  },
+  {
+    "termo": "PBP2a",
+    "variacoes": [
+      "PBP 2a"
+    ],
+    "significado": "Proteína ligadora de penicilina com baixa afinidade pelos β-lactâmicos, permitindo a síntese da parede celular mesmo na presença desses antibióticos."
+  },
+  {
+    "termo": "Procalcitonina elevada",
+    "variacoes": [
+      "procalcitonina"
+    ],
+    "significado": "Marcador laboratorial que sugere infecção bacteriana sistêmica e pode auxiliar no diagnóstico e acompanhamento da sepse."
+  },
+  {
+    "termo": "Proteína A",
+    "variacoes": [
+      "proteina A",
+      "SpA"
+    ],
+    "significado": "Proteína de superfície do S. aureus que se liga à região Fc da IgG, impedindo a opsonização e dificultando a fagocitose."
+  },
+  {
+    "termo": "MyD88",
+    "variacoes": [
+      "myeloid differentiation primary response 88"
+    ],
+    "significado": "Proteína adaptadora intracelular que transmite os sinais da maioria dos TLRs, iniciando a resposta inflamatória."
+  },
+  {
+    "termo": "NF-κB",
+    "variacoes": [
+      "NF-kB",
+      "nuclear factor kappa B",
+      "fator nuclear kappa B",
+      "NFκB"
+    ],
+    "significado": "Fator de transcrição que induz a expressão de citocinas pró-inflamatórias e outros mediadores da resposta imune."
+  },
+  {
+    "termo": "CXCL8",
+    "variacoes": [
+      "IL-8",
+      "interleucina 8",
+      "interleucina-8"
+    ],
+    "significado": "Quimiocina produzida durante a inflamação que recruta e ativa neutrófilos no local da infecção."
+  },
+  {
+    "termo": "síndrome da pele escaldada",
+    "variacoes": [
+      "sindrome da pele escaldada",
+      "SSSS",
+      "Staphylococcal scalded skin syndrome"
+    ],
+    "significado": "Doença causada pelas toxinas esfoliativas do S. aureus, após infecção cutânea ou de vias aéreas superiores. Há descolamento superficial da pele e formação de bolhas."
+  },
+  {
+    "termo": "síndrome do choque tóxico",
+    "variacoes": [
+      "sindrome do choque toxico",
+      "TSS",
+      "toxic shock syndrome"
+    ],
+    "significado": "Doença causada por toxinas do S. aureus, associada ao uso prolongado de absorventes internos, curativos, tampões nasais ou infecções de feridas. Há febre alta, hipotensão, exantema difuso e falência de múltiplos órgãos."
+  },
+  {
+    "termo": "cefazolina",
+    "variacoes": [],
+    "significado": "Cefalosporina de primeira geração que inibe a síntese da parede celular, sendo amplamente utilizada no tratamento de infecções por MSSA e na profilaxia cirúrgica."
+  },
+  {
+    "termo": "cefalexina",
+    "variacoes": [],
+    "significado": "Cefalosporina de primeira geração administrada por via oral que inibe a síntese da parede celular, sendo utilizada principalmente no tratamento de infecções de pele e partes moles por MSSA e estreptococos."
+  },
+  {
+    "termo": "dicloxacilina",
+    "variacoes": [],
+    "significado": "Penicilina resistente à penicilinase que inibe a síntese da parede celular, sendo indicada principalmente para infecções por MSSA."
+  },
+  {
+    "termo": "sulfametoxazol-trimetoprim",
+    "variacoes": ["SMX-TMP"],
+    "significado": "SMX-TMP, associação de sulfonamida e trimetoprim que bloqueia duas etapas da síntese de ácido fólico bacteriano, sendo uma opção para o tratamento de algumas infecções por MRSA adquirido na comunidade."
+  },
+  {
+    "termo": "cefalosporina",
+    "variacoes": ["cefalosporinas"],
+    "significado": "Classe de antibióticos β-lactâmicos que inibe a síntese da parede celular bacteriana por ligação às PBPs, sendo amplamente utilizada no tratamento de infecções por estreptococos e estafilococos sensíveis."
+  },
+  {
+    "termo": "Cepas VISA",
+    "variacoes": [],
+    "significado": "Cepas de Staphylococcus aureus com sensibilidade intermediária à vancomicina, geralmente devido ao espessamento da parede celular, o que reduz a eficácia do antibiótico."
+  },
+  {
+    "termo": "Cepas VRSA",
+    "variacoes": [],
+    "significado": "Cepas de Staphylococcus aureus altamente resistentes à vancomicina, geralmente por aquisição dos genes van, que alteram o alvo do antibiótico na parede celular."
+  },
+  {
+    "termo": "genes van",
+    "variacoes": [],
+    "significado": "Conjunto de genes de resistência (como vanA) que modificam o terminal do peptidoglicano de D-Ala-D-Ala para D-Ala-D-Lac, reduzindo drasticamente a ligação da vancomicina."
+  },
+];
