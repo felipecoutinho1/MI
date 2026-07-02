@@ -564,11 +564,13 @@ const DOENCAS = {
       }
     ],
     "resumo": {
-      "Identificação": "Os estafilococos coagulase negativos são cocos Gram-positivos catalase positivos e coagulase negativos que fazem parte da microbiota normal da pele e mucosas. Em geral, são menos virulentos que Staphylococcus aureus, mas possuem grande importância clínica por causarem infecções oportunistas relacionadas a cateteres, próteses, válvulas cardíacas artificiais e outros dispositivos médicos. O principal representante é Staphylococcus epidermidis, associado a biofilme e infecções hospitalares. Staphylococcus saprophyticus é importante causa de infecção urinária em mulheres jovens.",
+      "Identificação": [
+        "Os estafilococos coagulase negativos são cocos Gram-positivos catalase positivos e coagulase negativos que fazem parte da microbiota normal da pele e mucosas. Em geral, são menos virulentos que Staphylococcus aureus, mas possuem grande importância clínica por causarem infecções oportunistas relacionadas a cateteres, próteses, válvulas cardíacas artificiais e outros dispositivos médicos. O principal representante é Staphylococcus epidermidis, associado a biofilme e infecções hospitalares. Staphylococcus saprophyticus é importante causa de infecção urinária em mulheres jovens.",
+      ],
       "Agente etiológico": "Os principais agentes são Staphylococcus epidermidis, Staphylococcus saprophyticus, Staphylococcus haemolyticus, Staphylococcus lugdunensis e outras espécies de estafilococos coagulase negativos. S. epidermidis está ligado a infecções de dispositivos e biofilme. S. saprophyticus está ligado principalmente à cistite não complicada em mulheres jovens. S. lugdunensis, embora coagulase negativo, pode produzir infecções mais agressivas, semelhantes às causadas por S. aureus.",
       "Características microbiológicas": [
         "Cocos Gram-positivos.",
-        "Disposição em cachos.",
+        "Disposição em cachos de uva.",
         "Catalase positivos.",
         "Coagulase negativos.",
         "Anaeróbios facultativos.",
