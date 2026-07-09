@@ -2424,12 +2424,16 @@ const GLOSSARIO = [
   },
   {
     "termo": "sulfametoxazol-trimetoprim",
-    "variacoes": ["SMX-TMP"],
+    "variacoes": [
+      "SMX-TMP"
+    ],
     "significado": "SMX-TMP, associação de sulfonamida e trimetoprim que bloqueia duas etapas da síntese de ácido fólico bacteriano, sendo uma opção para o tratamento de algumas infecções por MRSA adquirido na comunidade."
   },
   {
     "termo": "cefalosporina",
-    "variacoes": ["cefalosporinas"],
+    "variacoes": [
+      "cefalosporinas"
+    ],
     "significado": "Classe de antibióticos β-lactâmicos que inibe a síntese da parede celular bacteriana por ligação às PBPs, sendo amplamente utilizada no tratamento de infecções por estreptococos e estafilococos sensíveis."
   },
   {
@@ -2447,4 +2451,1077 @@ const GLOSSARIO = [
     "variacoes": [],
     "significado": "Conjunto de genes de resistência (como vanA) que modificam o terminal do peptidoglicano de D-Ala-D-Ala para D-Ala-D-Lac, reduzindo drasticamente a ligação da vancomicina."
   },
+  {
+    "termo": "novobiocina sensível",
+    "variacoes": [
+      "novobiocina sensivel",
+      "novobiocina sensíveis",
+      "novobiocina sensiveis",
+      "sensível à novobiocina",
+      "sensivel a novobiocina",
+      "sensíveis à novobiocina",
+      "sensiveis a novobiocina"
+    ],
+    "significado": "Característica de bactérias cujo crescimento é inibido pela novobiocina, utilizada para identificar Staphylococcus epidermidis em laboratório."
+  },
+  {
+    "termo": "novobiocina resistente",
+    "variacoes": [
+      "novobiocina resistentes",
+      "resistente à novobiocina",
+      "resistente a novobiocina",
+      "resistentes à novobiocina",
+      "resistentes a novobiocina"
+    ],
+    "significado": "Característica de bactérias que conseguem crescer na presença de novobiocina, utilizada para identificar Staphylococcus saprophyticus em laboratório."
+  },
+  {
+    "termo": "Polissacarídeo intercelular adesivo",
+    "variacoes": [
+      "PIA",
+      "polissacarideo intercelular adesivo"
+    ],
+    "significado": "Polissacarídeo produzido por alguns estafilococos que promove adesão entre bactérias e formação de biofilmes."
+  },
+  {
+    "termo": "Piúria",
+    "variacoes": [
+      "piuria"
+    ],
+    "significado": "Presença aumentada de leucócitos na urina, geralmente indicando inflamação ou infecção do trato urinário."
+  },
+  {
+    "termo": "stewardship antimicrobiano",
+    "variacoes": [
+      "programa de stewardship antimicrobiano",
+      "stewardship de antimicrobianos"
+    ],
+    "significado": "Conjunto de estratégias para promover o uso racional de antimicrobianos, reduzindo resistência bacteriana, efeitos adversos e custos."
+  },
+  {
+    "termo": "nitrofurantoína",
+    "variacoes": [
+      "nitrofurantoina"
+    ],
+    "significado": "Antibiótico que danifica o DNA bacteriano, sendo utilizado principalmente no tratamento de cistites não complicadas."
+  },
+  {
+    "termo": "macrolídeos",
+    "variacoes": [
+      "macrolideo",
+      "macrolídeo",
+      "macrolideos"
+    ],
+    "significado": "Classe de antibióticos que inibe a síntese proteica ao se ligar à subunidade 50S do ribossomo bacteriano."
+  },
+  {
+    "termo": "fluoroquinolonas",
+    "variacoes": [
+      "fluoroquinolona"
+    ],
+    "significado": "Classe de antibióticos que inibe a DNA girase e a topoisomerase IV, bloqueando a replicação do DNA bacteriano."
+  },
+  {
+    "termo": "aminoglicosídeos",
+    "variacoes": [
+      "aminoglicosideo",
+      "aminoglicosídeo",
+      "aminoglicosideos"
+    ],
+    "significado": "Classe de antibióticos bactericidas que inibe a síntese proteica ao se ligar à subunidade 30S do ribossomo bacteriano."
+  },
+  {
+    "termo": "Lancefield",
+    "variacoes": [
+      "classificação de Lancefield",
+      "classificacao de Lancefield"
+    ],
+    "significado": "Classificação que agrupa estreptococos β-hemolíticos de acordo com o antígeno C, um carboidrato presente na parede celular.\nGrupo A (GAS/EGA): Streptococcus pyogenes – principal causa de faringite estreptocócica, escarlatina, erisipela e fasciíte necrosante.\nGrupo B (GBS/EGB): Streptococcus agalactiae – importante causa de sepse, meningite e pneumonia neonatal.\nGrupo C (GCS): Principalmente Streptococcus dysgalactiae subsp. equisimilis – pode causar faringite, celulite, bacteremia e infecções invasivas.\nGrupo G (GGS): Também geralmente Streptococcus dysgalactiae subsp. equisimilis – associado a faringite, infecções de pele e bacteremia.\nGrupo D: Inclui os enterococos (Enterococcus faecalis e E. faecium) e o grupo Streptococcus bovis/gallolyticus. Atualmente, os enterococos pertencem a outro gênero, mas mantêm relevância histórica na classificação de Lancefield."
+  },
+  {
+    "termo": "supurativas",
+    "variacoes": [
+      "supurativa",
+      "supurativo",
+      "supurativos",
+      "infecções supurativas",
+      "infeccoes supurativas"
+    ],
+    "significado": "Infecções caracterizadas por intensa resposta inflamatória com recrutamento de neutrófilos e formação de pus."
+  },
+  {
+    "termo": "catalase negativo",
+    "variacoes": [
+      "catalase negativa",
+      "catalase negativos",
+      "catalase negativas"
+    ],
+    "significado": "Característica de bactérias que não produzem a enzima catalase, como os estreptococos, sendo incapazes de degradar o peróxido de hidrogênio."
+  },
+  {
+    "termo": "ácido hialurônico",
+    "variacoes": [
+      "acido hialuronico"
+    ],
+    "significado": "Polissacarídeo que compõe a cápsula do Streptococcus pyogenes, mimetizando tecidos do hospedeiro e dificultando a fagocitose."
+  },
+  {
+    "termo": "proteína M",
+    "variacoes": [
+      "proteina M"
+    ],
+    "significado": "Principal fator de virulência do Streptococcus pyogenes, que inibe a deposição de C3b, dificulta a fagocitose e favorece a adesão aos tecidos."
+  },
+  {
+    "termo": "ácido lipoteicoico",
+    "variacoes": [
+      "acido lipoteicoico",
+      "ácidos lipoteicoicos",
+      "acidos lipoteicoicos"
+    ],
+    "significado": "Componente da parede celular das bactérias gram-positivas que participa da adesão aos tecidos e da ativação da resposta imune inata por meio do TLR2."
+  },
+  {
+    "termo": "Proteína F",
+    "variacoes": [
+      "proteina F"
+    ],
+    "significado": "Proteína de adesão do Streptococcus pyogenes que se liga à fibronectina da matriz extracelular, facilitando a colonização do epitélio."
+  },
+  {
+    "termo": "estreptolisinas",
+    "variacoes": [
+      "estreptolisina",
+      "Estreptolisina O",
+      "SLO",
+      "Estreptolisina S",
+      "SLS"
+    ],
+    "significado": "Toxinas hemolíticas produzidas pelo Streptococcus pyogenes que lesam hemácias, leucócitos e outras células do hospedeiro.\nEstreptolisina O (SLO): Toxina sensível ao oxigênio que forma poros na membrana celular; é altamente antigênica e induz a produção de anticorpos antiestreptolisina O (ASLO).\nEstreptolisina S (SLS): Toxina resistente ao oxigênio responsável pela β-hemólise observada em ágar sangue; é pouco antigênica e não induz resposta sorológica significativa."
+  },
+  {
+    "termo": "exotoxinas pirogênicas estreptocócicas",
+    "variacoes": [
+      "exotoxina pirogênica estreptocócica",
+      "exotoxinas pirogenicas estreptococicas",
+      "exotoxina pirogenica estreptococica",
+      "Spe",
+      "SPE",
+      "streptococcal pyrogenic exotoxins"
+    ],
+    "significado": "Grupo de exotoxinas produzidas pelo Streptococcus pyogenes que atuam como superantígenos ou enzimas, intensificando a inflamação e contribuindo para doenças como escarlatina e síndrome do choque tóxico estreptocócico.\nSpeA: Exotoxina superantigênica frequentemente codificada por bacteriófagos, associada à escarlatina e à síndrome do choque tóxico estreptocócico.\nSpeB: Exotoxina com atividade de cisteína protease que degrada proteínas da matriz extracelular, facilitando invasão tecidual e fasciíte necrosante.\nSpeC: Exotoxina superantigênica associada à escarlatina e ao aumento da resposta inflamatória sistêmica."
+  },
+  {
+    "termo": "SpeA",
+    "variacoes": [
+      "SPE-A",
+      "Spe A",
+      "exotoxina pirogênica estreptocócica A",
+      "exotoxina pirogenica estreptococica A"
+    ],
+    "significado": "Exotoxina superantigênica frequentemente codificada por bacteriófagos, associada à escarlatina e à síndrome do choque tóxico estreptocócico."
+  },
+  {
+    "termo": "SpeB",
+    "variacoes": [
+      "SPE-B",
+      "Spe B",
+      "exotoxina pirogênica estreptocócica B",
+      "exotoxina pirogenica estreptococica B"
+    ],
+    "significado": "Exotoxina com atividade de cisteína protease que degrada proteínas da matriz extracelular, facilitando invasão tecidual e fasciíte necrosante."
+  },
+  {
+    "termo": "SpeC",
+    "variacoes": [
+      "SPE-C",
+      "Spe C",
+      "exotoxina pirogênica estreptocócica C",
+      "exotoxina pirogenica estreptococica C"
+    ],
+    "significado": "Exotoxina superantigênica associada à escarlatina e ao aumento da resposta inflamatória sistêmica."
+  },
+  {
+    "termo": "escarlatina",
+    "variacoes": [
+      "febre escarlatina",
+      "scarlet fever"
+    ],
+    "significado": "Doença causada por cepas de Streptococcus pyogenes produtoras de exotoxinas pirogênicas (principalmente SpeA e SpeC), geralmente após faringite estreptocócica, caracterizada por febre, odinofagia, exantema difuso de aspecto áspero e língua em framboesa."
+  },
+  {
+    "termo": "estreptoquinase",
+    "variacoes": [
+      "streptokinase"
+    ],
+    "significado": "Enzima produzida pelo Streptococcus pyogenes que ativa o plasminogênio, promovendo a degradação de coágulos e facilitando a disseminação da bactéria."
+  },
+  {
+    "termo": "plasminogênio",
+    "variacoes": [
+      "plasminogenio"
+    ],
+    "significado": "Proteína plasmática inativa que, quando convertida em plasmina, participa da degradação da fibrina."
+  },
+  {
+    "termo": "plasmina",
+    "variacoes": [],
+    "significado": "Enzima responsável pela degradação da fibrina dos coágulos sanguíneos, promovendo a fibrinólise."
+  },
+  {
+    "termo": "impetigo",
+    "variacoes": [
+      "impetigo bolhoso",
+      "impetigo não bolhoso",
+      "impetigo nao bolhoso"
+    ],
+    "significado": "Infecção bacteriana superficial da pele, geralmente causada por Streptococcus pyogenes ou Staphylococcus aureus, caracterizada por vesículas e crostas melicéricas."
+  },
+  {
+    "termo": "erisipela",
+    "variacoes": [],
+    "significado": "Infecção aguda da derme superficial e dos vasos linfáticos, geralmente causada por Streptococcus pyogenes, caracterizada por placa eritematosa, dolorosa, bem delimitada e acompanhada de febre."
+  },
+  {
+    "termo": "Varicela",
+    "variacoes": [
+      "varicela",
+      "catapora"
+    ],
+    "significado": "Infecção causada pelo vírus varicela-zóster, que produz lesões cutâneas vesiculares e pode favorecer infecções bacterianas secundárias por Streptococcus pyogenes."
+  },
+  {
+    "termo": "fasciíte necrotizante",
+    "variacoes": [
+      "fasciite necrotizante",
+      "bactéria comedora de carne",
+      "bacteria comedora de carne"
+    ],
+    "significado": "\"Bactéria comedora de carne\". Infecção rapidamente progressiva da fáscia e do tecido subcutâneo, geralmente causada por Streptococcus pyogenes, caracterizada por intensa destruição tecidual, dor desproporcional ao exame físico e alto risco de sepse."
+  },
+  {
+    "termo": "Teste CAMP",
+    "variacoes": [
+      "CAMP",
+      "teste de CAMP",
+      "CAMP test"
+    ],
+    "significado": "Teste microbiológico utilizado para identificar Streptococcus agalactiae pela intensificação da β-hemólise quando cultivado próximo a uma cepa de Staphylococcus aureus."
+  },
+  {
+    "termo": "hipurato",
+    "variacoes": [
+      "hidrólise do hipurato",
+      "hidrolise do hipurato",
+      "teste do hipurato",
+      "hipurato positivo"
+    ],
+    "significado": "Substância utilizada em teste laboratorial cuja hidrólise positiva é característica do Streptococcus agalactiae, auxiliando em sua identificação."
+  },
+  {
+    "termo": "ácido siálico",
+    "variacoes": [
+      "acido sialico",
+      "ácidos siálicos",
+      "acidos sialicos"
+    ],
+    "significado": "Monossacarídeo presente na cápsula do Streptococcus agalactiae que dificulta a ativação do sistema complemento e reduz a fagocitose, favorecendo a evasão imune."
+  },
+  {
+    "termo": "Corioamnionite",
+    "variacoes": [
+      "corioamnionite"
+    ],
+    "significado": "Infecção das membranas fetais e do líquido amniótico, geralmente por bactérias ascendentes do trato genital, podendo ser causada pelo Streptococcus agalactiae."
+  },
+  {
+    "termo": "doença invasiva por EGB",
+    "variacoes": [
+      "doenca invasiva por EGB",
+      "doença invasiva por estreptococo do grupo B",
+      "doenca invasiva por estreptococo do grupo B"
+    ],
+    "significado": "Infecção em que o Streptococcus agalactiae ultrapassa barreiras teciduais e invade locais estéreis, como sangue, pulmões ou sistema nervoso central, causando sepse, pneumonia ou meningite."
+  },
+  {
+    "termo": "pili",
+    "variacoes": [
+      "pilus"
+    ],
+    "significado": "Estruturas filamentosas presentes na superfície bacteriana que promovem adesão às células do hospedeiro e facilitam a colonização."
+  },
+  {
+    "termo": "Endometrite puerperal",
+    "variacoes": [
+      "endometrite puerperal",
+      "endometrite pós-parto",
+      "endometrite pos-parto"
+    ],
+    "significado": "Infecção do endométrio após o parto, geralmente decorrente de bactérias da microbiota genital, incluindo Streptococcus agalactiae."
+  },
+  {
+    "termo": "pleocitose neutrofílica",
+    "variacoes": [
+      "pleocitose neutrofilica"
+    ],
+    "significado": "Aumento do número de neutrófilos no líquido cefalorraquidiano, característico de meningite bacteriana."
+  },
+  {
+    "termo": "hiperproteinorraquia",
+    "variacoes": [],
+    "significado": "Elevação da concentração de proteínas no líquido cefalorraquidiano, indicando aumento da permeabilidade da barreira hematoencefálica, comum na meningite bacteriana."
+  },
+  {
+    "termo": "hipoglicorraquia",
+    "variacoes": [],
+    "significado": "Redução da concentração de glicose no líquido cefalorraquidiano devido ao consumo por bactérias e células inflamatórias, característica da meningite bacteriana."
+  },
+  {
+    "termo": "Funisite",
+    "variacoes": [
+      "funisite"
+    ],
+    "significado": "Inflamação do cordão umbilical, especialmente da geleia de Wharton e dos vasos umbilicais, indicando resposta inflamatória fetal à infecção intrauterina."
+  },
+  {
+    "termo": "fator H",
+    "variacoes": [
+      "Factor H",
+      "fator H do complemento"
+    ],
+    "significado": "Proteína reguladora da via alternativa do complemento que inibe a deposição de C3b, protegendo as células do hospedeiro contra ativação excessiva do complemento."
+  },
+  {
+    "termo": "via alternativa",
+    "variacoes": [
+      "via alternativa do complemento"
+    ],
+    "significado": "Via de ativação do sistema complemento desencadeada diretamente pela superfície de microrganismos, promovendo opsonização, inflamação e lise bacteriana sem necessidade de anticorpos."
+  },
+  {
+    "termo": "EGB",
+    "variacoes": [],
+    "significado": "Estreptococo do Grupo B."
+  },
+  {
+    "termo": "gentamicina",
+    "variacoes": [],
+    "significado": "Aminoglicosídeo que inibe a síntese proteica ao se ligar à subunidade 30S do ribossomo, frequentemente utilizado em associação com β-lactâmicos no tratamento de infecções graves por Streptococcus agalactiae e outras bactérias suscetíveis."
+  },
+  {
+    "termo": "Pneumolisina",
+    "variacoes": [
+      "pneumolisina"
+    ],
+    "significado": "Citotoxina produzida pelo Streptococcus pneumoniae que forma poros nas membranas celulares, causando lesão tecidual, ativação do complemento e inflamação."
+  },
+  {
+    "termo": "Autolisina",
+    "variacoes": [
+      "autolisina",
+      "LytA"
+    ],
+    "significado": "Enzima do Streptococcus pneumoniae que promove a lise da própria bactéria, liberando pneumolisina e outros fatores de virulência."
+  },
+  {
+    "termo": "Proteínas ligadoras de colina",
+    "variacoes": [
+      "proteinas ligadoras de colina",
+      "proteína ligadora de colina",
+      "proteina ligadora de colina",
+      "CBPs",
+      "CBP",
+      "choline-binding proteins"
+    ],
+    "significado": "Grupo de proteínas de superfície do Streptococcus pneumoniae ancoradas à parede celular por colina, responsáveis pela adesão, colonização, invasão e evasão da resposta imune."
+  },
+  {
+    "termo": "IgA1 protease",
+    "variacoes": [
+      "protease IgA1",
+      "IgA protease"
+    ],
+    "significado": "Enzima produzida pelo Streptococcus pneumoniae que degrada a imunoglobulina A1, facilitando a colonização das mucosas."
+  },
+  {
+    "termo": "Asplenia",
+    "variacoes": [
+      "asplenia",
+      "asplenia funcional",
+      "asplenia anatômica",
+      "asplenia anatomica"
+    ],
+    "significado": "Ausência anatômica ou funcional do baço, reduzindo a remoção de bactérias encapsuladas da circulação e aumentando o risco de infecções graves, especialmente por Streptococcus pneumoniae, Haemophilus influenzae e Neisseria meningitidis."
+  },
+  {
+    "termo": "Leptomeninges",
+    "variacoes": [
+      "leptomeninges",
+      "leptomeninge"
+    ],
+    "significado": "Conjunto formado pela aracnoide e pela pia-máter, as duas meninges mais internas que revestem o sistema nervoso central e são acometidas na meningite."
+  },
+  {
+    "termo": "amoxicilina",
+    "variacoes": [
+      "amoxicilinas"
+    ],
+    "significado": "Penicilina de amplo espectro que inibe a síntese da parede celular bacteriana, sendo um dos principais antibióticos para infecções por Streptococcus pneumoniae sensível, como otite, sinusite e pneumonia adquirida na comunidade."
+  },
+  {
+    "termo": "ceftriaxona",
+    "variacoes": [
+      "ceftriaxona intravenosa"
+    ],
+    "significado": "Cefalosporina de terceira geração que inibe a síntese da parede celular, amplamente utilizada no tratamento de meningite, pneumonia e outras infecções invasivas por Streptococcus pneumoniae."
+  },
+  {
+    "termo": "cefotaxima",
+    "variacoes": [
+      "cefotaxime"
+    ],
+    "significado": "Cefalosporina de terceira geração que inibe a síntese da parede celular, indicada principalmente para meningite e outras infecções graves por bactérias sensíveis."
+  },
+  {
+    "termo": "dexametasona",
+    "variacoes": [
+      "dexamethasone"
+    ],
+    "significado": "Corticosteroide utilizado como terapia adjuvante na meningite bacteriana para reduzir a resposta inflamatória e o risco de sequelas neurológicas, especialmente na meningite pneumocócica."
+  },
+  {
+    "termo": "α-hemolíticos",
+    "variacoes": [
+      "alfa-hemolíticos",
+      "alfa-hemoliticos",
+      "α-hemolítico",
+      "alfa-hemolítico",
+      "alfa-hemolitico"
+    ],
+    "significado": "Bactérias que produzem hemólise parcial em ágar sangue, formando um halo esverdeado ao redor das colônias."
+  },
+  {
+    "termo": "γ-hemolíticas",
+    "variacoes": [
+      "gama-hemolíticas",
+      "gama-hemoliticas",
+      "γ-hemolítica",
+      "gama-hemolítica",
+      "gama-hemolitica",
+      "γ-hemolíticos",
+      "gama-hemolíticos",
+      "gama-hemoliticos"
+    ],
+    "significado": "Bactérias que não produzem hemólise em ágar sangue, não alterando a aparência do meio de cultura."
+  },
+  {
+    "termo": "Glucosiltransferases",
+    "variacoes": [
+      "glucosiltransferase",
+      "glicosiltransferases",
+      "glicosiltransferase"
+    ],
+    "significado": "Enzimas produzidas principalmente por Streptococcus mutans que convertem sacarose em glucanos, favorecendo a adesão bacteriana e a formação do biofilme dental."
+  },
+  {
+    "termo": "glucanos",
+    "variacoes": [
+      "glucano"
+    ],
+    "significado": "Polissacarídeos extracelulares sintetizados a partir da sacarose que promovem a adesão bacteriana e a formação da placa dentária."
+  },
+  {
+    "termo": "Dextranos",
+    "variacoes": [
+      "dextranos",
+      "dextrano"
+    ],
+    "significado": "Tipo de glucano insolúvel produzido por estreptococos orais que contribui para a estrutura e estabilidade do biofilme dental."
+  },
+  {
+    "termo": "petéquias",
+    "variacoes": [
+      "petequias",
+      "petéquia",
+      "petequia"
+    ],
+    "significado": "Pequenas hemorragias puntiformes na pele ou mucosas causadas por extravasamento de sangue dos capilares."
+  },
+  {
+    "termo": "hemorragias em estilhaço",
+    "variacoes": [
+      "hemorragia em estilhaço",
+      "hemorragias em estilhaco",
+      "hemorragia em estilhaco",
+      "splinter hemorrhages",
+      "splinter hemorrhage"
+    ],
+    "significado": "Pequenas hemorragias lineares sob as unhas, frequentemente associadas à endocardite infecciosa."
+  },
+  {
+    "termo": "nódulos de Osler",
+    "variacoes": [
+      "nódulo de Osler",
+      "nodulos de Osler",
+      "nodulo de Osler"
+    ],
+    "significado": "Nódulos dolorosos nas polpas dos dedos das mãos e pés, causados por vasculite mediada por imunocomplexos na endocardite infecciosa."
+  },
+  {
+    "termo": "lesões de Janeway",
+    "variacoes": [
+      "lesão de Janeway",
+      "lesoes de Janeway",
+      "lesao de Janeway"
+    ],
+    "significado": "Máculas ou pápulas eritematosas indolores nas palmas das mãos e plantas dos pés, decorrentes de êmbolos sépticos na endocardite infecciosa."
+  },
+  {
+    "termo": "manchas de Roth",
+    "variacoes": [
+      "mancha de Roth",
+      "Roth spots",
+      "Roth spot"
+    ],
+    "significado": "Hemorragias retinianas com centro esbranquiçado, observadas ao exame de fundo de olho e associadas à endocardite infecciosa."
+  },
+  {
+    "termo": "α-hemólise",
+    "variacoes": [
+      "alfa-hemólise",
+      "alfa-hemolise",
+      "α-hemolise"
+    ],
+    "significado": "Hemólise parcial das hemácias em ágar sangue, produzindo um halo esverdeado ao redor das colônias bacterianas."
+  },
+  {
+    "termo": "Pulpite",
+    "variacoes": [
+      "pulpite",
+      "pulpites"
+    ],
+    "significado": "Inflamação da polpa dentária, geralmente causada por cárie profunda, trauma ou infecção bacteriana, manifestando-se principalmente por dor intensa."
+  },
+  {
+    "termo": "penicilina G",
+    "variacoes": [
+      "Penicilina G",
+      "benzilpenicilina",
+      "penicilina cristalina"
+    ],
+    "significado": "Penicilina natural que inibe a síntese da parede celular bacteriana, sendo o tratamento de escolha para infecções por estreptococos sensíveis, como Streptococcus pyogenes e estreptococos do grupo viridans."
+  },
+  {
+    "termo": "doença mão-pé-boca",
+    "variacoes": [
+      "doenca mao-pe-boca",
+      "doença mão pé boca",
+      "doenca mao pe boca",
+      "síndrome mão-pé-boca",
+      "sindrome mao-pe-boca"
+    ],
+    "significado": "Infecção viral, geralmente causada por enterovírus (principalmente Coxsackie A16 e Enterovírus A71), caracterizada por febre, úlceras orais e vesículas nas mãos, pés e, ocasionalmente, nádegas."
+  },
+  {
+    "termo": "herpangina",
+    "variacoes": [],
+    "significado": "Infecção aguda causada principalmente por Coxsackie A, caracterizada por febre e pequenas vesículas ou úlceras dolorosas no palato mole, úvula e orofaringe."
+  },
+  {
+    "termo": "conjuntivite hemorrágica",
+    "variacoes": [
+      "conjuntivite hemorragica"
+    ],
+    "significado": "Conjuntivite aguda causada por enterovírus (especialmente Enterovírus D70 e Coxsackie A24 variante), caracterizada por hiperemia intensa e hemorragias subconjuntivais."
+  },
+  {
+    "termo": "encefalite",
+    "variacoes": [],
+    "significado": "Inflamação do parênquima cerebral, geralmente de origem viral, que pode causar alteração do nível de consciência, convulsões e déficits neurológicos."
+  },
+  {
+    "termo": "mielite",
+    "variacoes": [],
+    "significado": "Inflamação da medula espinhal que pode provocar fraqueza muscular, alterações sensitivas e disfunção esfincteriana."
+  },
+  {
+    "termo": "paralisia flácida aguda",
+    "variacoes": [
+      "paralisia flacida aguda",
+      "PFA"
+    ],
+    "significado": "Síndrome caracterizada por fraqueza muscular de início súbito com diminuição do tônus e dos reflexos, podendo ocorrer após infecção por poliovírus ou outros enterovírus."
+  },
+  {
+    "termo": "VP1",
+    "variacoes": [],
+    "significado": "Principal proteína do capsídeo dos picornavírus, responsável pela ligação aos receptores celulares e principal alvo dos anticorpos neutralizantes."
+  },
+  {
+    "termo": "VP2",
+    "variacoes": [],
+    "significado": "Proteína estrutural do capsídeo que contribui para sua estabilidade e participa da formação da superfície viral."
+  },
+  {
+    "termo": "VP3",
+    "variacoes": [],
+    "significado": "Proteína estrutural do capsídeo que auxilia na montagem e estabilidade da partícula viral."
+  },
+  {
+    "termo": "VP4",
+    "variacoes": [],
+    "significado": "Pequena proteína localizada na face interna do capsídeo que participa do desencapsidamento e da liberação do RNA viral no interior da célula hospedeira."
+  },
+  {
+    "termo": "pleocitose linfocitária",
+    "variacoes": [
+      "pleocitose linfocitaria"
+    ],
+    "significado": "Aumento do número de linfócitos no líquido cefalorraquidiano, característico de infecções virais e outras inflamações do sistema nervoso central."
+  },
+  {
+    "termo": "DENV",
+    "variacoes": [
+      "Dengue vírus",
+      "Dengue virus"
+    ],
+    "significado": "Dengue vírus."
+  },
+  {
+    "termo": "ZIKV",
+    "variacoes": [
+      "Zika vírus",
+      "Zika virus"
+    ],
+    "significado": "Zika vírus."
+  },
+  {
+    "termo": "CHIKV",
+    "variacoes": [
+      "Chikungunya vírus",
+      "Chikungunya virus"
+    ],
+    "significado": "Chikungunya vírus."
+  },
+  {
+    "termo": "OROV",
+    "variacoes": [
+      "Oropouche vírus",
+      "Oropouche virus"
+    ],
+    "significado": "Oropouche vírus."
+  },
+  {
+    "termo": "HSV-1",
+    "variacoes": [
+      "Herpes simplex vírus tipo 1",
+      "Herpes simplex virus tipo 1",
+      "Herpes simplex virus 1",
+      "vírus herpes simples tipo 1",
+      "virus herpes simples tipo 1"
+    ],
+    "significado": "Herpes simplex vírus tipo 1."
+  },
+  {
+    "termo": "HSV-2",
+    "variacoes": [
+      "Herpes simplex vírus tipo 2",
+      "Herpes simplex virus tipo 2",
+      "Herpes simplex virus 2",
+      "vírus herpes simples tipo 2",
+      "virus herpes simples tipo 2"
+    ],
+    "significado": "Herpes simplex vírus tipo 2."
+  },
+  {
+    "termo": "VZV",
+    "variacoes": [
+      "Varicella-zoster vírus",
+      "Varicella-zoster virus",
+      "vírus varicela-zóster",
+      "virus varicela-zoster"
+    ],
+    "significado": "Varicella-zoster vírus."
+  },
+  {
+    "termo": "CMV",
+    "variacoes": [
+      "Citomegalovírus",
+      "citomegalovirus",
+      "Cytomegalovirus"
+    ],
+    "significado": "Citomegalovírus."
+  },
+  {
+    "termo": "EBV",
+    "variacoes": [
+      "Epstein-Barr vírus",
+      "Epstein-Barr virus",
+      "vírus Epstein-Barr",
+      "virus Epstein-Barr"
+    ],
+    "significado": "Epstein-Barr vírus."
+  },
+  {
+    "termo": "HHV-6",
+    "variacoes": [
+      "Herpesvírus humano tipo 6",
+      "Herpesvirus humano tipo 6",
+      "Human herpesvirus 6"
+    ],
+    "significado": "Herpesvírus humano tipo 6."
+  },
+  {
+    "termo": "Mollaret",
+    "variacoes": [
+      "meningite de Mollaret",
+      "síndrome de Mollaret",
+      "sindrome de Mollaret",
+      "meningite recorrente de Mollaret"
+    ],
+    "significado": "Forma de meningite asséptica recorrente, geralmente causada por reativação do HSV-2, caracterizada por episódios repetidos de cefaleia, febre e rigidez de nuca, com resolução espontânea entre as crises."
+  },
+  {
+    "termo": "oxidase positivo",
+    "variacoes": [
+      "oxidase positiva",
+      "oxidase positivos",
+      "oxidase positivas",
+      "teste da oxidase positivo",
+      "teste de oxidase positivo"
+    ],
+    "significado": "Característica de bactérias que produzem a enzima citocromo c oxidase, identificada por teste laboratorial que se torna positivo com mudança de cor do reagente."
+  },
+  {
+    "termo": "Lipooligossacarídeo",
+    "variacoes": [
+      "lipooligossacarídeo",
+      "lipooligossacarideo",
+      "LOS"
+    ],
+    "significado": "Componente da membrana externa de bactérias como Neisseria, semelhante ao LPS, que atua como endotoxina, desencadeando intensa resposta inflamatória e contribuindo para lesão vascular e sepse."
+  },
+  {
+    "termo": "Pili tipo IV",
+    "variacoes": [
+      "pili tipo IV",
+      "pilus tipo IV",
+      "pili tipo 4",
+      "pilus tipo 4",
+      "type IV pili"
+    ],
+    "significado": "Estruturas filamentosas de superfície que promovem adesão às células do hospedeiro, motilidade por contração (twitching) e troca de material genético."
+  },
+  {
+    "termo": "Opa",
+    "variacoes": [
+      "proteína Opa",
+      "proteina Opa",
+      "opacity protein"
+    ],
+    "significado": "Proteína de membrana externa da Neisseria que promove adesão íntima e invasão das células epiteliais e fagocíticas."
+  },
+  {
+    "termo": "Opc",
+    "variacoes": [
+      "proteína Opc",
+      "proteina Opc"
+    ],
+    "significado": "Proteína de membrana externa da Neisseria meningitidis que facilita a adesão às células endoteliais e a invasão dos tecidos ao se ligar a proteínas da matriz extracelular."
+  },
+  {
+    "termo": "PorA",
+    "variacoes": [
+      "porina PorA"
+    ],
+    "significado": "Principal porina da membrana externa de Neisseria meningitidis, envolvida na passagem de pequenas moléculas e importante alvo da resposta imune e de vacinas meningocócicas."
+  },
+  {
+    "termo": "PorB",
+    "variacoes": [
+      "porina PorB"
+    ],
+    "significado": "Porina da membrana externa da Neisseria que permite a passagem de nutrientes e contribui para a evasão imune ao interferir na ativação do complemento e na sobrevivência intracelular."
+  },
+  {
+    "termo": "Internalinas",
+    "variacoes": [
+      "internalina",
+      "InlA",
+      "InlB"
+    ],
+    "significado": "Proteínas de superfície da Listeria monocytogenes que promovem a adesão e a invasão de células epiteliais ao se ligarem aos receptores E-caderina (InlA) e Met (InlB)."
+  },
+  {
+    "termo": "Listeriolisina O",
+    "variacoes": [
+      "LLO",
+      "listeriolysin O"
+    ],
+    "significado": "Citotoxina formadora de poros que permite à Listeria monocytogenes romper o fagossomo e escapar para o citoplasma da célula hospedeira."
+  },
+  {
+    "termo": "PlcA",
+    "variacoes": [
+      "PlcB",
+      "fosfolipase C de Listeria"
+    ],
+    "significado": "Enzimas da Listeria monocytogenes que degradam membranas celulares, auxiliando no escape do fagossomo e na disseminação entre células."
+  },
+  {
+    "termo": "ActA",
+    "variacoes": [],
+    "significado": "Proteína de superfície da Listeria monocytogenes que induz a polimerização de actina da célula hospedeira, permitindo a movimentação intracelular e a disseminação direta entre células."
+  },
+  {
+    "termo": "ácido polisiálico humano",
+    "variacoes": [
+      "acido polisialico humano",
+      "ácido polisiálico",
+      "acido polisialico"
+    ],
+    "significado": "Polissacarídeo presente em tecidos humanos, especialmente no sistema nervoso, cuja semelhança estrutural com a cápsula K1 permite mimetismo molecular e evasão da resposta imune."
+  },
+  {
+    "termo": "cepas K1",
+    "variacoes": [
+      "cepa K1",
+      "cápsula K1",
+      "capsula K1",
+      "E. coli K1"
+    ],
+    "significado": "Cepas de Escherichia coli que expressam a cápsula K1 e apresentam maior capacidade de causar meningite e sepse neonatal."
+  },
+  {
+    "termo": "ExPEC",
+    "variacoes": [
+      "Extraintestinal Pathogenic Escherichia coli",
+      "E. coli patogênica extraintestinal",
+      "E. coli patogenica extraintestinal"
+    ],
+    "significado": "Extraintestinal Pathogenic Escherichia coli, grupo de cepas de Escherichia coli capazes de causar infecções fora do intestino, como infecção urinária, sepse e meningite neonatal."
+  },
+  {
+    "termo": "oxidase negativo",
+    "variacoes": [
+      "oxidase negativa",
+      "oxidase negativos",
+      "oxidase negativas",
+      "teste da oxidase negativo",
+      "teste de oxidase negativo"
+    ],
+    "significado": "Característica de bactérias que não produzem a enzima citocromo c oxidase, como Escherichia coli."
+  },
+  {
+    "termo": "Fímbrias tipo 1",
+    "variacoes": [
+      "fimbrias tipo 1",
+      "fímbria tipo 1",
+      "fimbria tipo 1",
+      "type 1 fimbriae"
+    ],
+    "significado": "Estruturas de adesão que se ligam a resíduos de manose nas células do hospedeiro, favorecendo a colonização do trato urinário e de outros tecidos."
+  },
+  {
+    "termo": "Fímbrias S",
+    "variacoes": [
+      "fimbrias S",
+      "fímbria S",
+      "fimbria S",
+      "S fimbriae"
+    ],
+    "significado": "Fímbrias que reconhecem receptores contendo ácido siálico, facilitando a adesão ao endotélio cerebral e contribuindo para a meningite neonatal."
+  },
+  {
+    "termo": "OmpA",
+    "variacoes": [
+      "Outer membrane protein A",
+      "proteína de membrana externa A",
+      "proteina de membrana externa A"
+    ],
+    "significado": "Outer membrane protein A, proteína da membrana externa da Escherichia coli que promove adesão e invasão das células endoteliais cerebrais, facilitando a travessia da barreira hematoencefálica."
+  },
+  {
+    "termo": "Cord factor",
+    "variacoes": [
+      "TDM",
+      "trealose dimicolato",
+      "trehalose dimycolate",
+      "fator corda"
+    ],
+    "significado": "Glicolipídio (trealose dimicolato) da parede de Mycobacterium tuberculosis que inibe a fusão do fagossomo com o lisossomo, induz formação de granulomas e contribui para a virulência."
+  },
+  {
+    "termo": "ESX-1",
+    "variacoes": [
+      "sistema ESX-1",
+      "sistema de secreção ESX-1",
+      "sistema de secrecao ESX-1"
+    ],
+    "significado": "Sistema especializado de secreção da Mycobacterium tuberculosis que exporta proteínas de virulência, permitindo escape do fagossomo, disseminação bacteriana e modulação da resposta imune."
+  },
+  {
+    "termo": "ESAT-6",
+    "variacoes": [
+      "ESAT6"
+    ],
+    "significado": "Proteína secretada pelo sistema ESX-1 que promove dano à membrana do fagossomo, facilitando o escape da bactéria para o citoplasma e aumentando sua virulência."
+  },
+  {
+    "termo": "CFP-10",
+    "variacoes": [
+      "CFP10"
+    ],
+    "significado": "Proteína secretada em complexo com a ESAT-6 pelo sistema ESX-1, essencial para sua estabilidade, secreção e ação na virulência da Mycobacterium tuberculosis."
+  },
+  {
+    "termo": "LigA",
+    "variacoes": [
+      "Leptospiral immunoglobulin-like protein A",
+      "proteína LigA",
+      "proteina LigA"
+    ],
+    "significado": "Proteína semelhante à imunoglobulina (Leptospiral immunoglobulin-like protein A) que promove adesão às células e à matriz extracelular, contribuindo para a colonização e invasão dos tecidos."
+  },
+  {
+    "termo": "LigB",
+    "variacoes": [
+      "Leptospiral immunoglobulin-like protein B",
+      "proteína LigB",
+      "proteina LigB"
+    ],
+    "significado": "Proteína semelhante à imunoglobulina (Leptospiral immunoglobulin-like protein B) que facilita a adesão aos tecidos do hospedeiro e a evasão do sistema complemento, sendo importante fator de virulência."
+  },
+  {
+    "termo": "Urease positiva",
+    "variacoes": [
+      "urease positiva",
+      "urease positivo",
+      "urease positivos",
+      "urease positivas"
+    ],
+    "significado": "Característica de Cryptococcus neoformans de produzir urease, enzima que hidrolisa ureia em amônia e dióxido de carbono, favorecendo a invasão tecidual e a disseminação para o sistema nervoso central."
+  },
+  {
+    "termo": "hemaglutinina",
+    "variacoes": [
+      "HA"
+    ],
+    "significado": "Glicoproteína de superfície do vírus influenza responsável pela ligação aos receptores de ácido siálico e pela entrada do vírus na célula hospedeira."
+  },
+  {
+    "termo": "neuraminidase",
+    "variacoes": [],
+    "significado": "Glicoproteína de superfície que cliva resíduos de ácido siálico, permitindo a liberação e disseminação de novos vírions."
+  },
+  {
+    "termo": "canal iônico M2",
+    "variacoes": [
+      "canal ionico M2",
+      "proteína M2",
+      "proteina M2",
+      "M2"
+    ],
+    "significado": "Proteína transmembrana do vírus influenza A que permite a entrada de prótons no vírion, promovendo o desencapsidamento após a endocitose."
+  },
+  {
+    "termo": "NS1",
+    "variacoes": [
+      "proteína NS1",
+      "proteina NS1"
+    ],
+    "significado": "Proteína não estrutural do vírus influenza que inibe a produção de interferons do tipo I e reduz a resposta imune antiviral."
+  },
+  {
+    "termo": "cap-snatching",
+    "variacoes": [
+      "cap snatching"
+    ],
+    "significado": "Mecanismo pelo qual o vírus influenza remove o \"cap\" 5' de RNAs mensageiros da célula hospedeira para iniciar a síntese de seus próprios RNAs virais."
+  },
+  {
+    "termo": "Oseltamivir",
+    "variacoes": [
+      "oseltamivir"
+    ],
+    "significado": "Antiviral inibidor da neuraminidase que impede a liberação de novos vírions e reduz a disseminação do vírus influenza, sendo mais eficaz quando iniciado nas primeiras 48 horas de sintomas."
+  },
+  {
+    "termo": "SRAG",
+    "variacoes": [
+      "Síndrome Respiratória Aguda Grave",
+      "Sindrome Respiratoria Aguda Grave"
+    ],
+    "significado": "Síndrome Respiratória Aguda Grave, forma grave de infecção respiratória caracterizada por insuficiência respiratória, hipoxemia e necessidade de hospitalização, podendo ocorrer na influenza."
+  },
+  {
+    "termo": "Zanamivir",
+    "variacoes": [
+      "zanamivir"
+    ],
+    "significado": "Antiviral inalatório que inibe a neuraminidase, reduzindo a disseminação do vírus influenza."
+  },
+  {
+    "termo": "Baloxavir marboxil",
+    "variacoes": [
+      "Baloxavir",
+      "baloxavir"
+    ],
+    "significado": "Antiviral que inibe a endonuclease dependente de cap da RNA polimerase viral, bloqueando o processo de cap-snatching e a replicação do vírus influenza."
+  },
+  {
+    "termo": "endonuclease",
+    "variacoes": [
+      "endonuclease dependente de cap"
+    ],
+    "significado": "Enzima da RNA polimerase do vírus influenza que cliva o \"cap\" dos RNAs mensageiros da célula hospedeira durante o cap-snatching."
+  },
+  {
+    "termo": "adamantanos",
+    "variacoes": [
+      "adamantano"
+    ],
+    "significado": "Classe de antivirais que bloqueia o canal iônico M2 do vírus influenza A, impedindo o desencapsidamento viral; atualmente têm uso limitado devido à alta resistência."
+  },
+  {
+    "termo": "Amantadina",
+    "variacoes": [
+      "amantadina"
+    ],
+    "significado": "Antiviral da classe dos adamantanos que inibe o canal iônico M2 do vírus influenza A, atualmente pouco utilizado devido à resistência viral."
+  },
+  {
+    "termo": "Rimantadina",
+    "variacoes": [
+      "rimantadina"
+    ],
+    "significado": "Antiviral da classe dos adamantanos com mecanismo semelhante ao da amantadina, atuando sobre o canal M2 do influenza A."
+  },
+  {
+    "termo": "proteína G",
+    "variacoes": [
+      "proteina G",
+      "glicoproteína G",
+      "glicoproteina G"
+    ],
+    "significado": "Glicoproteína de superfície do vírus sincicial respiratório (VSR) responsável pela adesão do vírus às células do epitélio respiratório."
+  },
+  {
+    "termo": "NS2",
+    "variacoes": [
+      "proteína NS2",
+      "proteina NS2"
+    ],
+    "significado": "Proteína não estrutural do VSR que inibe a resposta antiviral do hospedeiro, especialmente a produção e a sinalização dos interferons do tipo I."
+  },
+  {
+    "termo": "VSR",
+    "variacoes": [
+      "Vírus Sincicial Respiratório",
+      "Virus Sincicial Respiratorio",
+      "RSV",
+      "Respiratory syncytial virus"
+    ],
+    "significado": "Vírus Sincicial Respiratório, vírus de RNA da família Pneumoviridae que infecta o trato respiratório, sendo a principal causa de bronquiolite e importante causa de pneumonia em lactentes, idosos e imunossuprimidos."
+  }
 ];
