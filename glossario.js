@@ -1302,9 +1302,12 @@ const GLOSSARIO = [
     "variacoes": [
       "hematófaga",
       "hematófagos",
-      "hematófagas"
+      "hematófagas",
+      "hematofagos",
+      "hematofagia",
+      "Hematofagia"
     ],
-    "significado": "Organismo que se alimenta de sangue de outros animais para obter nutrientes."
+    "significado": "Hábito alimentar de ingerir sangue, característico do barbeiro (Triatoma spp.) e de outros artrópodes hematófagos."
   },
   {
     "termo": "glicocálix",
@@ -1923,7 +1926,7 @@ const GLOSSARIO = [
       "catalase positivos",
       "catalase positiva"
     ],
-    "significado": "Característica das bactérias do gênero Staphylococcus, capazes de degradar peróxido de hidrogênio pela enzima catalase."
+    "significado": "Característica das bactérias capazes de degradar peróxido de hidrogênio pela enzima catalase."
   },
   {
     "termo": "β-hemolítico",
@@ -2034,9 +2037,10 @@ const GLOSSARIO = [
   {
     "termo": "Ciprofloxacina",
     "variacoes": [
-      "Ciprofloxacinas"
+      "Ciprofloxacinas",
+      "ciprofloxacino"
     ],
-    "significado": "Quinolona que inibe a DNA girase e a topoisomerase IV, impedindo a replicação do DNA bacteriano."
+    "significado": "Antibiótico da classe das fluoroquinolonas que inibe a DNA girase e a topoisomerase IV, impedindo a replicação do DNA bacteriano."
   },
   {
     "termo": "Glicopeptídeos",
@@ -2556,7 +2560,7 @@ const GLOSSARIO = [
       "catalase negativos",
       "catalase negativas"
     ],
-    "significado": "Característica de bactérias que não produzem a enzima catalase, como os estreptococos, sendo incapazes de degradar o peróxido de hidrogênio."
+    "significado": "Característica de bactérias que não produzem a enzima catalase, sendo incapazes de degradar o peróxido de hidrogênio."
   },
   {
     "termo": "ácido hialurônico",
@@ -3310,7 +3314,7 @@ const GLOSSARIO = [
       "teste da oxidase negativo",
       "teste de oxidase negativo"
     ],
-    "significado": "Característica de bactérias que não produzem a enzima citocromo c oxidase, como Escherichia coli."
+    "significado": "Característica de bactérias que não produzem a enzima citocromo c oxidase."
   },
   {
     "termo": "Fímbrias tipo 1",
@@ -3430,7 +3434,7 @@ const GLOSSARIO = [
       "proteína NS1",
       "proteina NS1"
     ],
-    "significado": "Proteína não estrutural do vírus influenza que inibe a produção de interferons do tipo I e reduz a resposta imune antiviral."
+    "significado": "Proteína não estrutural do vírus, inibe a produção de interferons do tipo I e reduz a resposta imune antiviral."
   },
   {
     "termo": "cap-snatching",
@@ -3523,5 +3527,767 @@ const GLOSSARIO = [
       "Respiratory syncytial virus"
     ],
     "significado": "Vírus Sincicial Respiratório, vírus de RNA da família Pneumoviridae que infecta o trato respiratório, sendo a principal causa de bronquiolite e importante causa de pneumonia em lactentes, idosos e imunossuprimidos."
+  },
+  {
+    "termo": "teste de neutralização por redução de placas",
+    "variacoes": [
+      "PRNT",
+      "plaque reduction neutralization test",
+      "teste de neutralizacao por reducao de placas",
+      "neutralização por redução de placas",
+      "neutralizacao por reducao de placas"
+    ],
+    "significado": "Teste sorológico considerado padrão-ouro para confirmar infecções por arbovírus, que mede a capacidade de anticorpos neutralizantes do paciente de impedir a formação de placas virais em cultura celular."
+  },
+  {
+    "termo": "síndrome de Guillain-Barré",
+    "variacoes": [
+      "sindrome de Guillain-Barre",
+      "Guillain-Barré",
+      "Guillain-Barre",
+      "síndrome de Guillain Barre",
+      "sindrome de Guillain Barre",
+      "SGB",
+      "GBS"
+    ],
+    "significado": "Doença autoimune desmielinizante dos nervos periféricos, geralmente desencadeada por infecções, caracterizada por fraqueza muscular ascendente, arreflexia e, em casos graves, insuficiência respiratória."
+  },
+  {
+    "termo": "repasto sanguíneo",
+    "variacoes": [
+      "repasto sanguineo",
+      "repastos sanguíneos",
+      "repastos sanguineos"
+    ],
+    "significado": "Ato de um artrópode hematófago alimentar-se de sangue, momento em que pode adquirir ou transmitir agentes infecciosos ao hospedeiro."
+  },
+  {
+    "termo": "Exantema maculopapular",
+    "variacoes": [
+      "exantema maculopapular",
+      "rash maculopapular",
+      "erupção maculopapular",
+      "erupcao maculopapular"
+    ],
+    "significado": "Erupção cutânea caracterizada pela presença simultânea de máculas (lesões planas) e pápulas (lesões elevadas), comum em diversas infecções virais e reações medicamentosas."
+  },
+  {
+    "termo": "Gliose",
+    "variacoes": [
+      "gliose"
+    ],
+    "significado": "Proliferação e hipertrofia de astrócitos em resposta a lesão do sistema nervoso central, representando um processo de reparo e cicatrização do tecido nervoso."
+  },
+  {
+    "termo": "Síndrome congênita do Zika",
+    "variacoes": [
+      "síndrome congênita do Zika",
+      "sindrome congenita do Zika",
+      "SCZ",
+      "CZS",
+      "congenital Zika syndrome"
+    ],
+    "significado": "Conjunto de malformações durante a gestação, caracterizado principalmente por microcefalia, alterações cerebrais, oculares e musculoesqueléticas."
+  },
+  {
+    "termo": "Artrogripose",
+    "variacoes": [
+      "artrogripose",
+      "arthrogryposis"
+    ],
+    "significado": "Presença congênita de contraturas articulares múltiplas decorrentes de redução dos movimentos fetais, podendo ocorrer na síndrome congênita do Zika por lesão do sistema nervoso central."
+  },
+  {
+    "termo": "Poliartralgia",
+    "variacoes": [
+      "poliartralgia",
+      "poliartralgias"
+    ],
+    "significado": "Dor simultânea em múltiplas articulações, sem sinais obrigatórios de inflamação articular."
+  },
+  {
+    "termo": "Febre Chikungunya",
+    "variacoes": [
+      "febre chikungunya",
+      "Chikungunya"
+    ],
+    "significado": "Arbovirose causada pelo vírus Chikungunya, caracterizada por febre alta de início súbito, poliartralgia intensa e exantema."
+  },
+  {
+    "termo": "Artrite crônica pós-chikungunya",
+    "variacoes": [
+      "artrite cronica pos-chikungunya",
+      "artrite crônica pós chikungunya",
+      "artrite cronica pos chikungunya",
+      "artrite pós-chikungunya",
+      "artrite pos-chikungunya"
+    ],
+    "significado": "Persistência ou recorrência de artrite e dor articular por meses ou anos após a infecção aguda pelo vírus Chikungunya."
+  },
+  {
+    "termo": "Tenossinovite",
+    "variacoes": [
+      "tenossinovite",
+      "tenossinovites"
+    ],
+    "significado": "Inflamação da bainha que envolve os tendões, causando dor, edema e limitação dos movimentos, frequentemente observada na chikungunya."
+  },
+  {
+    "termo": "Uveíte",
+    "variacoes": [
+      "uveite",
+      "uveítes",
+      "uveites"
+    ],
+    "significado": "Inflamação da úvea (íris, corpo ciliar e coroide), podendo causar dor ocular, hiperemia, fotofobia e redução da acuidade visual."
+  },
+  {
+    "termo": "Sinóvia",
+    "variacoes": [
+      "sinóvia",
+      "sinovia",
+      "membrana sinovial"
+    ],
+    "significado": "Membrana que reveste internamente as articulações sinoviais e produz o líquido sinovial, responsável pela lubrificação e nutrição da cartilagem articular."
+  },
+  {
+    "termo": "Febre do Oropouche",
+    "variacoes": [
+      "febre do Oropouche",
+      "Oropouche",
+      "oropouche"
+    ],
+    "significado": "Arbovirose causada pelo vírus Oropouche, transmitida pelo maruim (Culicoides paraensis), caracterizada por febre aguda, cefaleia intensa, mialgia, artralgia e, em alguns casos, recorrência dos sintomas após melhora inicial."
+  },
+  {
+    "termo": "amplificação dependente de anticorpos",
+    "variacoes": [
+      "ADE",
+      "amplificacao dependente de anticorpos",
+      "antibody-dependent enhancement",
+      "aumento dependente de anticorpos"
+    ],
+    "significado": "Fenômeno em que anticorpos não neutralizantes facilitam a entrada do vírus em células com receptores Fc, aumentando a replicação viral e o risco de formas graves da doença."
+  },
+  {
+    "termo": "Síndrome do choque da dengue",
+    "variacoes": [
+      "síndrome do choque da dengue",
+      "sindrome do choque da dengue",
+      "choque da dengue",
+      "DSS",
+      "dengue shock syndrome"
+    ],
+    "significado": "Forma grave da dengue caracterizada por aumento da permeabilidade vascular, extravasamento plasmático, hipotensão e choque circulatório."
+  },
+  {
+    "termo": "Síndrome hemorrágica da dengue",
+    "variacoes": [
+      "síndrome hemorrágica da dengue",
+      "sindrome hemorragica da dengue",
+      "dengue hemorrágica",
+      "dengue hemorragica",
+      "DHF",
+      "dengue hemorrhagic fever"
+    ],
+    "significado": "Forma grave da dengue caracterizada por aumento da permeabilidade vascular, trombocitopenia e sangramentos espontâneos, podendo evoluir para choque e falência de órgãos."
+  },
+  {
+    "termo": "Poliomielite",
+    "variacoes": [
+      "poliomielite",
+      "pólio",
+      "polio",
+      "paralisia infantil"
+    ],
+    "significado": "Doença infecciosa causada pelo poliovírus que pode acometer os neurônios motores da medula espinhal, provocando paralisia flácida aguda, geralmente assimétrica."
+  },
+  {
+    "termo": "VP7",
+    "variacoes": [],
+    "significado": "Glicoproteína que compõe a camada externa do capsídeo do rotavírus, sendo um dos principais antígenos neutralizantes e determinante do sorotipo G."
+  },
+  {
+    "termo": "VP6",
+    "variacoes": [],
+    "significado": "Proteína da camada intermediária do capsídeo do rotavírus, altamente conservada, utilizada na identificação laboratorial e classificação em grupos (A, B, C etc.)."
+  },
+  {
+    "termo": "NSP4",
+    "variacoes": [
+      "enterotoxina NSP4"
+    ],
+    "significado": "Enterotoxina não estrutural do rotavírus que promove secreção de água e eletrólitos e contribui para a diarreia."
+  },
+  {
+    "termo": "dissacaridases",
+    "variacoes": [
+      "dissacaridase"
+    ],
+    "significado": "Enzimas da borda em escova dos enterócitos (como lactase, sacarase e maltase) que hidrolisam dissacarídeos em monossacarídeos para absorção intestinal; sua redução na infecção por rotavírus contribui para diarreia osmótica."
+  },
+  {
+    "termo": "viroplasmas",
+    "variacoes": [
+      "viroplasma"
+    ],
+    "significado": "Estruturas citoplasmáticas formadas durante a infecção pelo rotavírus que funcionam como centros de replicação e montagem das novas partículas virais."
+  },
+  {
+    "termo": "sistema de secreção tipo III",
+    "variacoes": [
+      "T3SS",
+      "sistema de secreção tipo 3",
+      "sistema de secrecao tipo III",
+      "sistema de secrecao tipo 3"
+    ],
+    "significado": "Estrutura proteica em forma de agulha utilizada por diversas bactérias Gram-negativas para injetar proteínas efetoras diretamente no citoplasma das células do hospedeiro, modulando suas funções e favorecendo a infecção."
+  },
+  {
+    "termo": "TLR5",
+    "variacoes": [
+      "Toll-like receptor 5"
+    ],
+    "significado": "Receptor de reconhecimento padrão da imunidade inata que detecta a flagelina bacteriana e desencadeia resposta inflamatória."
+  },
+  {
+    "termo": "SPI-1",
+    "variacoes": [
+      "Salmonella Pathogenicity Island 1",
+      "Ilha de patogenicidade da Salmonella 1"
+    ],
+    "significado": "Ilha de patogenicidade da Salmonella que codifica o sistema de secreção tipo III responsável pela invasão de enterócitos e células M."
+  },
+  {
+    "termo": "SPI-2",
+    "variacoes": [
+      "Salmonella Pathogenicity Island 2",
+      "Ilha de patogenicidade da Salmonella 2"
+    ],
+    "significado": "Ilha de patogenicidade da Salmonella que codifica um sistema de secreção tipo III responsável pela sobrevivência e replicação da bactéria no interior de fagócitos."
+  },
+  {
+    "termo": "cápsula Vi",
+    "variacoes": [
+      "capsula Vi",
+      "antígeno Vi",
+      "antigeno Vi"
+    ],
+    "significado": "Cápsula polissacarídica de Salmonella Typhi que reduz a ativação da resposta imune e do sistema complemento, favorecendo a disseminação sistêmica."
+  },
+  {
+    "termo": "Fímbrias",
+    "variacoes": [
+      "Fímbria",
+      "fimbrias",
+      "fimbria"
+    ],
+    "significado": "Estruturas filamentosas de superfície que promovem a adesão bacteriana às células e tecidos do hospedeiro."
+  },
+  {
+    "termo": "enterócitos",
+    "variacoes": [
+      "enterócito",
+      "enterocitos",
+      "enterocito"
+    ],
+    "significado": "Células epiteliais absortivas que revestem o intestino delgado e participam da digestão e absorção de nutrientes."
+  },
+  {
+    "termo": "células M",
+    "variacoes": [
+      "célula M",
+      "celulas M",
+      "celula M"
+    ],
+    "significado": "Células especializadas do epitélio intestinal que captam antígenos do lúmen e os transportam para as placas de Peyer, sendo uma importante porta de entrada para patógenos como Salmonella."
+  },
+  {
+    "termo": "placas de Peyer",
+    "variacoes": [
+      "placa de Peyer"
+    ],
+    "significado": "Agregados de tecido linfoide localizados no íleo que monitoram antígenos intestinais e iniciam respostas imunes da mucosa."
+  },
+  {
+    "termo": "Salmonelose não tifoídica",
+    "variacoes": [
+      "salmonelose nao tifoídica",
+      "salmonelose não tifoidica",
+      "salmonelose nao tifoidica",
+      "Salmonella não tifoídica",
+      "Salmonella nao tifoidica"
+    ],
+    "significado": "Infecção causada por sorotipos não tifoídicos de Salmonella, caracterizada principalmente por gastroenterite aguda com diarreia, febre e dor abdominal."
+  },
+  {
+    "termo": "Febre tifoide",
+    "variacoes": [
+      "febre tifóide",
+      "tifoide",
+      "tifóide"
+    ],
+    "significado": "Infecção sistêmica causada por Salmonella Typhi, caracterizada por febre prolongada, dor abdominal, bacteremia e acometimento de múltiplos órgãos."
+  },
+  {
+    "termo": "Febre paratifoide",
+    "variacoes": [
+      "febre paratifóide",
+      "paratifoide",
+      "paratifóide"
+    ],
+    "significado": "Infecção sistêmica causada por Salmonella Paratyphi (A, B ou C), com quadro clínico semelhante, porém geralmente mais brando que a febre tifoide."
+  },
+  {
+    "termo": "Bacteremia",
+    "variacoes": [
+      "bacteremias"
+    ],
+    "significado": "Presença de bactérias viáveis na corrente sanguínea, podendo ser transitória ou evoluir para infecção sistêmica."
+  },
+  {
+    "termo": "Sepse",
+    "variacoes": [
+      "sepsis"
+    ],
+    "significado": "Disfunção orgânica potencialmente fatal causada por resposta desregulada do hospedeiro a uma infecção."
+  },
+  {
+    "termo": "Osteomielite",
+    "variacoes": [
+      "osteomielites"
+    ],
+    "significado": "Infecção do osso e da medula óssea, geralmente causada por disseminação hematogênica ou contiguidade."
+  },
+  {
+    "termo": "Artrite séptica",
+    "variacoes": [
+      "artrites sépticas",
+      "artrite septica",
+      "artrites septicas"
+    ],
+    "significado": "Infecção da cavidade articular por microrganismos, caracterizada por intensa inflamação, dor, edema e limitação dos movimentos."
+  },
+  {
+    "termo": "Endocardite",
+    "variacoes": [
+      "endocardites"
+    ],
+    "significado": "Infecção do endocárdio, geralmente das válvulas cardíacas, caracterizada pela formação de vegetações bacterianas e risco de embolização e insuficiência valvar."
+  },
+  {
+    "termo": "coprocultura",
+    "variacoes": [
+      "coproculturas",
+      "cultura de fezes",
+      "cultura das fezes"
+    ],
+    "significado": "Exame microbiológico das fezes utilizado para isolar e identificar bactérias enteropatogênicas, como Salmonella, Shigella e algumas cepas de Escherichia coli."
+  },
+  {
+    "termo": "toxina de Shiga",
+    "variacoes": [
+      "Shiga toxina",
+      "Shiga toxin",
+      "Stx",
+      "toxinas de Shiga"
+    ],
+    "significado": "Exotoxina produzida por Shigella dysenteriae e por algumas cepas de Escherichia coli (STEC/EHEC) que inibe a síntese proteica ao inativar a subunidade 60S do ribossomo, causando morte celular e lesão vascular."
+  },
+  {
+    "termo": "proteínas Ipa",
+    "variacoes": [
+      "proteína Ipa",
+      "proteinas Ipa",
+      "proteina Ipa",
+      "Ipa",
+      "Invasion plasmid antigens"
+    ],
+    "significado": "Invasion plasmid antigens, proteínas efetoras da Shigella secretadas pelo sistema de secreção tipo III que promovem a invasão das células epiteliais e a disseminação da bactéria."
+  },
+  {
+    "termo": "proteína IcsA",
+    "variacoes": [
+      "IcsA",
+      "VirG",
+      "proteina IcsA",
+      "proteína VirG",
+      "proteina VirG"
+    ],
+    "significado": "Proteína de superfície da Shigella que induz a polimerização de actina da célula hospedeira, permitindo a movimentação intracelular e a disseminação direta entre células adjacentes."
+  },
+  {
+    "termo": "Criptite",
+    "variacoes": [
+      "criptites"
+    ],
+    "significado": "Inflamação das criptas intestinais, geralmente com infiltração de neutrófilos, característica de colites infecciosas e inflamatórias."
+  },
+  {
+    "termo": "Shigelose",
+    "variacoes": [
+      "shigeloses"
+    ],
+    "significado": "Infecção intestinal causada por bactérias do gênero Shigella, caracterizada por febre, dor abdominal, tenesmo e diarreia, que pode evoluir para disenteria."
+  },
+  {
+    "termo": "Disenteria bacilar",
+    "variacoes": [
+      "disenterias bacilares"
+    ],
+    "significado": "Forma grave da shigelose caracterizada por diarreia com sangue e muco, intensa inflamação do cólon e tenesmo."
+  },
+  {
+    "termo": "Colite inflamatória aguda",
+    "variacoes": [
+      "colites inflamatórias agudas",
+      "colite inflamatoria aguda",
+      "colites inflamatorias agudas"
+    ],
+    "significado": "Inflamação aguda do cólon com destruição da mucosa e infiltração de neutrófilos, frequentemente causada por infecções bacterianas invasivas."
+  },
+  {
+    "termo": "Síndrome hemolítico-urêmica",
+    "variacoes": [
+      "SHU",
+      "sindrome hemolitico-uremica",
+      "síndrome hemolítico urêmica",
+      "sindrome hemolitico uremica"
+    ],
+    "significado": "Complicação caracterizada por anemia hemolítica microangiopática, trombocitopenia e insuficiência renal aguda, geralmente associada à toxina de Shiga."
+  },
+  {
+    "termo": "Megacólon tóxico",
+    "variacoes": [
+      "megacolon toxico",
+      "megacólons tóxicos",
+      "megacolons toxicos"
+    ],
+    "significado": "Dilatação aguda e grave do cólon associada à intensa inflamação, com risco elevado de perfuração e sepse."
+  },
+  {
+    "termo": "Artrite reativa",
+    "variacoes": [
+      "artrites reativas"
+    ],
+    "significado": "Artrite estéril desencadeada por resposta imunológica após infecção gastrointestinal ou geniturinária, podendo ocorrer após shigelose."
+  },
+  {
+    "termo": "Azitromicina",
+    "variacoes": [
+      "azitromicina"
+    ],
+    "significado": "Antibiótico da classe dos macrolídeos que inibe a síntese proteica bacteriana ao se ligar à subunidade 50S do ribossomo."
+  },
+  {
+    "termo": "plasmídios",
+    "variacoes": [
+      "plasmídio",
+      "plasmidios",
+      "plasmidio"
+    ],
+    "significado": "Moléculas circulares de DNA extracromossômico que podem transportar genes de virulência e resistência a antimicrobianos entre bactérias."
+  },
+  {
+    "termo": "integrons",
+    "variacoes": [
+      "integron",
+      "íntegrons",
+      "íntegron"
+    ],
+    "significado": "Elementos genéticos capazes de capturar e expressar genes, especialmente genes de resistência a antimicrobianos, facilitando sua disseminação entre bactérias."
+  },
+  {
+    "termo": "β-lactamases de espectro estendido",
+    "variacoes": [
+      "ESBL",
+      "beta-lactamases de espectro estendido",
+      "betalactamases de espectro estendido",
+      "β-lactamase de espectro estendido",
+      "beta-lactamase de espectro estendido",
+      "betalactamase de espectro estendido"
+    ],
+    "significado": "Enzimas produzidas por algumas bactérias Gram-negativas que hidrolisam penicilinas, cefalosporinas de amplo espectro e aztreonam, conferindo resistência a esses antibióticos."
+  },
+  {
+    "termo": "ETEC",
+    "variacoes": [
+      "Escherichia coli enterotoxigênica",
+      "E. coli enterotoxigênica",
+      "Escherichia coli enterotoxigenica",
+      "E. coli enterotoxigenica"
+    ],
+    "significado": "Escherichia coli enterotoxigênica, patotipo que produz enterotoxinas termoestável (ST) e/ou termolábil (LT), causando diarreia aquosa, especialmente em viajantes e crianças."
+  },
+  {
+    "termo": "EPEC",
+    "variacoes": [
+      "Escherichia coli enteropatogênica",
+      "E. coli enteropatogênica",
+      "Escherichia coli enteropatogenica",
+      "E. coli enteropatogenica"
+    ],
+    "significado": "Escherichia coli enteropatogênica, patotipo que adere aos enterócitos e provoca lesão de adesão e apagamento (attaching and effacing), causando diarreia, principalmente em lactentes."
+  },
+  {
+    "termo": "EHEC/STEC",
+    "variacoes": [
+      "EHEC",
+      "STEC",
+      "Escherichia coli entero-hemorrágica",
+      "E. coli entero-hemorrágica",
+      "Escherichia coli entero-hemorragica",
+      "E. coli entero-hemorragica",
+      "Escherichia coli produtora de toxina de Shiga",
+      "E. coli produtora de toxina de Shiga"
+    ],
+    "significado": "Escherichia coli entero-hemorrágica/produtora de toxina de Shiga, patotipo produtor de toxina de Shiga que causa colite hemorrágica e pode evoluir para síndrome hemolítico-urêmica."
+  },
+  {
+    "termo": "EIEC",
+    "variacoes": [
+      "Escherichia coli enteroinvasiva",
+      "E. coli enteroinvasiva"
+    ],
+    "significado": "Escherichia coli enteroinvasiva, patotipo que invade e destrói células do cólon, causando diarreia inflamatória semelhante à shigelose."
+  },
+  {
+    "termo": "EAEC",
+    "variacoes": [
+      "Escherichia coli enteroagregativa",
+      "E. coli enteroagregativa"
+    ],
+    "significado": "Escherichia coli enteroagregativa, patotipo que adere ao epitélio intestinal em padrão de \"tijolos empilhados\", formando biofilme e causando diarreia persistente."
+  },
+  {
+    "termo": "DAEC",
+    "variacoes": [
+      "Escherichia coli de aderência difusa",
+      "E. coli de aderência difusa",
+      "Escherichia coli de aderencia difusa",
+      "E. coli de aderencia difusa"
+    ],
+    "significado": "Escherichia coli de aderência difusa, patotipo que adere difusamente à superfície dos enterócitos, estando associado principalmente à diarreia em crianças."
+  },
+  {
+    "termo": "fatores de colonização",
+    "variacoes": [
+      "fator de colonização",
+      "fatores de colonizacao",
+      "fator de colonizacao",
+      "CFAs",
+      "CFA",
+      "colonization factor antigens"
+    ],
+    "significado": "Fímbrias de adesão produzidas pela Escherichia coli enterotoxigênica (ETEC) que permitem a fixação da bactéria aos enterócitos do intestino delgado, etapa essencial para a colonização e ação das enterotoxinas."
+  },
+  {
+    "termo": "intimina",
+    "variacoes": [
+      "intimin",
+      "proteína intimina",
+      "proteina intimina"
+    ],
+    "significado": "Proteína de adesão da Escherichia coli enteropatogênica (EPEC) e entero-hemorrágica (EHEC/STEC) que promove ligação íntima aos enterócitos, sendo essencial para a formação da lesão de adesão e apagamento (attaching and effacing)."
+  },
+  {
+    "termo": "cinetoplasto",
+    "variacoes": [
+      "cinetoplastos",
+      "kDNA",
+      "DNA mitocondrial"
+    ],
+    "significado": "Estrutura especializada da única mitocôndria dos tripanossomatídeos, rica em DNA mitocondrial (kDNA), utilizada na identificação desses parasitas."
+  },
+  {
+    "termo": "trans-sialidases",
+    "variacoes": [
+      "trans-sialidase"
+    ],
+    "significado": "Enzimas do Trypanosoma cruzi que transferem ácido siálico das células do hospedeiro para a superfície do parasito, favorecendo invasão celular e evasão imune."
+  },
+  {
+    "termo": "mucinas",
+    "variacoes": [
+      "mucina"
+    ],
+    "significado": "Glicoproteínas de superfície do Trypanosoma cruzi que protegem o parasito da resposta imune e participam da adesão e invasão das células do hospedeiro."
+  },
+  {
+    "termo": "cruzipaína",
+    "variacoes": [
+      "cruzipaina"
+    ],
+    "significado": "Principal protease do Trypanosoma cruzi, envolvida na invasão celular, nutrição do parasito e evasão da resposta imune."
+  },
+  {
+    "termo": "cisteíno-protease",
+    "variacoes": [
+      "cisteino-protease",
+      "cisteíno-proteases",
+      "cisteino-proteases"
+    ],
+    "significado": "Enzima proteolítica cuja atividade depende de um resíduo de cisteína no sítio ativo, participando da invasão tecidual e da patogenicidade de diversos parasitas."
+  },
+  {
+    "termo": "tripomastigotas metacíclicos",
+    "variacoes": [
+      "tripomastigota metacíclico",
+      "tripomastigotas metaciclicos",
+      "tripomastigota metaciclico"
+    ],
+    "significado": "Forma infectante do Trypanosoma cruzi presente nas fezes do barbeiro, capaz de invadir as células do hospedeiro vertebrado."
+  },
+  {
+    "termo": "tripomastigotas",
+    "variacoes": [
+      "tripomastigota"
+    ],
+    "significado": "Forma flagelada extracelular do Trypanosoma cruzi encontrada no sangue do hospedeiro vertebrado, responsável pela disseminação da infecção."
+  },
+  {
+    "termo": "amastigotas",
+    "variacoes": [
+      "amastigota"
+    ],
+    "significado": "Forma intracelular, arredondada e sem flagelo livre do Trypanosoma cruzi, responsável pela multiplicação nos tecidos do hospedeiro."
+  },
+  {
+    "termo": "epimastigotas",
+    "variacoes": [
+      "epimastigota"
+    ],
+    "significado": "Forma replicativa do Trypanosoma cruzi presente no intestino do barbeiro, onde se multiplica antes de se diferenciar em tripomastigota metacíclico."
+  },
+  {
+    "termo": "sinal de Romaña",
+    "variacoes": [
+      "sinal de Romana",
+      "Romaña",
+      "Romana"
+    ],
+    "significado": "Edema palpebral unilateral, geralmente indolor, decorrente da inoculação do Trypanosoma cruzi pela conjuntiva, característico da fase aguda da doença de Chagas."
+  },
+  {
+    "termo": "chagoma",
+    "variacoes": [
+      "chagomas"
+    ],
+    "significado": "Lesão inflamatória endurecida no local de entrada do Trypanosoma cruzi pela pele, característica da fase aguda da doença de Chagas."
+  },
+  {
+    "termo": "Benznidazol",
+    "variacoes": [
+      "benznidazol"
+    ],
+    "significado": "Antiparasitário de primeira escolha para o tratamento da doença de Chagas, especialmente eficaz na fase aguda e em infecções recentes."
+  },
+  {
+    "termo": "nifurtimox",
+    "variacoes": [
+      "Nifurtimox"
+    ],
+    "significado": "Antiparasitário utilizado no tratamento da doença de Chagas que promove a formação de radicais livres tóxicos ao Trypanosoma cruzi, sendo alternativa ao benznidazol."
+  },
+  {
+    "termo": "promastigota",
+    "variacoes": [
+      "promastigotas"
+    ],
+    "significado": "Forma flagelada da Leishmania presente no tubo digestivo do flebotomíneo e inoculada no hospedeiro vertebrado durante a picada, sendo a forma infectante para o homem."
+  },
+  {
+    "termo": "fagolisossomos",
+    "variacoes": [
+      "fagolisossomo",
+      "fagolisossomas",
+      "fagolisossoma"
+    ],
+    "significado": "Compartimentos intracelulares formados pela fusão do fagossomo com o lisossomo, onde ocorre a destruição de microrganismos fagocitados; na leishmaniose, é o local onde os amastigotas sobrevivem e se multiplicam."
+  },
+  {
+    "termo": "lipofosfoglicano",
+    "variacoes": [
+      "LPG"
+    ],
+    "significado": "Glicoconjugado da superfície da Leishmania que protege o parasito da ação do complemento, facilita a entrada nos macrófagos e modula a resposta imune."
+  },
+  {
+    "termo": "metaloprotease GP63",
+    "variacoes": [
+      "GP63",
+      "gp63",
+      "metaloprotease gp63"
+    ],
+    "significado": "Protease de superfície da Leishmania que favorece a invasão de macrófagos, a resistência à ação do complemento e a evasão da resposta imune."
+  },
+  {
+    "termo": "flebotomíneo",
+    "variacoes": [
+      "flebotomíneos",
+      "flebotomineo",
+      "flebotomineos",
+      "mosquito-palha",
+      "mosquito palha"
+    ],
+    "significado": "Mosquito-palha."
+  },
+  {
+    "termo": "TGF-β",
+    "variacoes": [
+      "TGF-beta",
+      "TGF beta",
+      "Fator de Crescimento Transformador Beta",
+      "Transforming Growth Factor beta"
+    ],
+    "significado": "Fator de Crescimento Transformador Beta, citocina com potente ação imunorreguladora que reduz a resposta inflamatória, favorece a diferenciação de linfócitos T reguladores (Treg) e participa da cicatrização e da fibrose."
+  },
+  {
+    "termo": "anfotericina B lipossomal",
+    "variacoes": [
+      "Anfotericina B lipossomal",
+      "anfotericina lipossomal"
+    ],
+    "significado": "Formulação lipossomal da anfotericina B que se liga ao ergosterol da membrana do parasito, sendo o tratamento de escolha para formas graves de leishmaniose devido à menor toxicidade."
+  },
+  {
+    "termo": "antimoniato de meglumina",
+    "variacoes": [
+      "Antimoniato de meglumina",
+      "meglumina antimoniato"
+    ],
+    "significado": "Antimonial pentavalente utilizado no tratamento da leishmaniose, que interfere no metabolismo energético e na sobrevivência do parasito."
+  },
+  {
+    "termo": "anfotericina B desoxicolato",
+    "variacoes": [
+      "Anfotericina B desoxicolato",
+      "anfotericina desoxicolato",
+      "desoxicolato de anfotericina B"
+    ],
+    "significado": "Formulação convencional da anfotericina B que se liga ao ergosterol da membrana do parasito, eficaz no tratamento da leishmaniose, porém mais nefrotóxica que a formulação lipossomal."
+  },
+  {
+    "termo": "miltefosina",
+    "variacoes": [
+      "Miltefosina"
+    ],
+    "significado": "Antiparasitário de administração oral que altera a membrana celular e o metabolismo lipídico da Leishmania, utilizado no tratamento de algumas formas da doença."
+  },
+  {
+    "termo": "antimoniais pentavalentes",
+    "variacoes": [
+      "antimonial pentavalente",
+      "antimoniais pentavalente",
+      "antimonial pentavalentes"
+    ],
+    "significado": "Classe de antiparasitários (como o antimoniato de meglumina e o estibogluconato de sódio) utilizada no tratamento da leishmaniose por interferir no metabolismo energético do parasito."
+  },
+  {
+    "termo": "antimônio",
+    "variacoes": [
+      "antimonio"
+    ],
+    "significado": "Elemento químico utilizado na formulação dos antimoniais pentavalentes, empregados como antiparasitários no tratamento da leishmaniose."
   }
 ];

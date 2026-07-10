@@ -10422,29 +10422,14 @@ const DOENCAS = {
         "Nas Américas, a doença manifesta-se principalmente como forma cutânea localizada, mucocutânea, disseminada ou difusa."
       ],
 
-      "Agente etiológico": [
-        "Protozoários intracelulares obrigatórios do gênero Leishmania.",
-        "Família Trypanosomatidae.",
-        "Nas Américas destacam-se Leishmania braziliensis, Leishmania amazonensis, Leishmania guyanensis e outras espécies responsáveis pelas diferentes apresentações clínicas."
-      ],
-
-      "Características microbiológicas": [
-        "Protozoário unicelular.",
-        "Família Trypanosomatidae.",
-        "Parasito intracelular obrigatório nos mamíferos.",
-        "Possui duas formas evolutivas principais.",
-        "Promastigota: forma flagelada presente no flebotomíneo.",
-        "Amastigota: forma intracelular presente nos mamíferos.",
-        "Multiplica-se por divisão binária.",
-        "Habita preferencialmente macrófagos."
-      ],
-
-      "Estruturas importantes": [
-        "Lipofosfoglicano (LPG), importante para adesão, sobrevivência inicial e resistência ao complemento.",
-        "Metaloprotease GP63, responsável por facilitar invasão celular e evasão imune.",
-        "Flagelo presente apenas na forma promastigota, essencial para motilidade no vetor.",
-        "Cinetoplasto contendo DNA mitocondrial característico dos tripanossomatídeos.",
-        "Amastigota, forma intracelular adaptada à sobrevivência no fagolisossomo dos macrófagos."
+      "Agente etiológico, características microbiológicas e estruturas importantes": [
+        "Protozoários intracelulares obrigatórios do gênero Leishmania, pertencentes à família Trypanosomatidae, destacando-se nas Américas Leishmania braziliensis, Leishmania amazonensis, Leishmania guyanensis e outras espécies responsáveis pelas diferentes apresentações clínicas.",
+        "Protozoário unicelular que se multiplica por divisão binária e apresenta duas formas evolutivas: promastigota (forma flagelada presente no flebotomíneo) e amastigota (forma intracelular presente em macrófagos dos mamíferos).",
+        "A replicação ocorre preferencialmente no interior dos fagolisossomos dos macrófagos.",
+        "O lipofosfoglicano (LPG) promove adesão, sobrevivência inicial e resistência ao sistema complemento.",
+        "A metaloprotease GP63 facilita a invasão celular, a sobrevivência intracelular e a evasão da resposta imune.",
+        "O flagelo, presente apenas na forma promastigota, é essencial para a motilidade no vetor.",
+        "O cinetoplasto constitui estrutura característica dos tripanossomatídeos."
       ],
 
       "Principais fatores de virulência": [
@@ -10475,26 +10460,13 @@ const DOENCAS = {
         "Imunossupressão aumenta o risco de formas graves."
       ],
 
-      "Ciclo de vida": [
+      "Ciclo de vida e patogênese": [
         "A fêmea do flebotomíneo inocula promastigotas metacíclicos durante a hematofagia.",
-        "Os promastigotas são fagocitados por macrófagos e outras células fagocíticas.",
-        "No interior do fagolisossomo transformam-se em amastigotas.",
-        "As amastigotas multiplicam-se por divisão binária dentro dos macrófagos.",
-        "A ruptura da célula libera amastigotas que infectam novos macrófagos.",
-        "Durante novo repasto sanguíneo, o flebotomíneo ingere macrófagos infectados contendo amastigotas.",
-        "No intestino do vetor, as amastigotas transformam-se em promastigotas, multiplicam-se e diferenciam-se em promastigotas metacíclicos infectantes.",
-        "Os promastigotas migram para a probóscide do flebotomíneo, sendo transmitidos ao próximo hospedeiro."
-      ],
-
-      "Patogênese": [
-        "A infecção inicia-se com a inoculação de promastigotas metacíclicos na pele.",
-        "Os parasitos são rapidamente fagocitados por macrófagos.",
-        "No interior dos fagolisossomos diferenciam-se em amastigotas e iniciam multiplicação intracelular.",
-        "A lise dos macrófagos promove infecção de novas células fagocíticas.",
-        "A resposta inflamatória celular determina o desenvolvimento das lesões cutâneas.",
-        "A disseminação linfática ou hematogênica pode levar ao acometimento de mucosas.",
-        "A intensidade da resposta imune determina simultaneamente o controle da infecção, a carga parasitária e a gravidade das lesões.",
-        "Grande parte da destruição tecidual resulta da resposta imunológica do hospedeiro."
+        "Os promastigotas são fagocitados por macrófagos e outras células fagocíticas, transformando-se em amastigotas no interior dos fagolisossomos.",
+        "As amastigotas multiplicam-se por divisão binária, promovendo lise dos macrófagos e infecção de novas células fagocíticas.",
+        "A resposta inflamatória celular determina o desenvolvimento das lesões cutâneas, enquanto a disseminação linfática ou hematogênica pode levar ao acometimento de mucosas.",
+        "A intensidade da resposta imune determina simultaneamente o controle da infecção, a carga parasitária e a gravidade das lesões, sendo grande parte da destruição tecidual causada pela resposta imunológica do hospedeiro.",
+        "Durante novo repasto sanguíneo, o flebotomíneo ingere macrófagos infectados; no intestino do vetor, as amastigotas transformam-se em promastigotas, multiplicam-se e diferenciam-se em promastigotas metacíclicos infectantes, que migram para a probóscide e reiniciam o ciclo."
       ],
 
       "Órgãos e células afetados": [
@@ -10511,63 +10483,37 @@ const DOENCAS = {
         "Leishmaniose cutânea difusa."
       ],
 
-      "Manifestações clínicas": [
+      "Manifestações clínicas e achados para suspeita diagnóstica": [
         "A forma cutânea localizada apresenta úlcera única ou poucas lesões indolores, de crescimento lento, com bordas elevadas e fundo granuloso ('úlcera em borda de vulcão').",
         "Linfangite e linfadenopatia regional podem preceder o aparecimento das lesões.",
-        "A forma disseminada caracteriza-se por dezenas ou centenas de lesões distribuídas pelo corpo, geralmente associadas à disseminação hematogênica.",
-        "A forma difusa apresenta múltiplos nódulos e placas infiltradas, elevada carga parasitária e pouca ou nenhuma ulceração.",
-        "A forma mucocutânea pode surgir meses ou anos após a lesão cutânea inicial, acometendo principalmente septo nasal, palato, faringe e laringe.",
-        "Obstrução nasal, epistaxe, rouquidão, disfagia e destruição progressiva da cartilagem nasal são manifestações típicas da forma mucosa.",
-        "Infecção bacteriana secundária pode ocorrer nas lesões ulceradas.",
-        "A evolução costuma ser crônica quando não tratada."
+        "A forma disseminada caracteriza-se por dezenas ou centenas de lesões distribuídas pelo corpo, enquanto a forma difusa apresenta múltiplos nódulos e placas infiltradas, elevada carga parasitária e pouca ou nenhuma ulceração.",
+        "A forma mucocutânea pode surgir meses ou anos após a lesão cutânea inicial, acometendo principalmente mucosas nasal, oral, faríngea e laríngea, causando obstrução nasal, epistaxe, rouquidão, disfagia e destruição progressiva da cartilagem nasal.",
+        "Infecção bacteriana secundária pode ocorrer nas lesões ulceradas, e a evolução costuma ser crônica quando não tratada.",
+        "A suspeita diagnóstica deve ser considerada diante de úlcera cutânea crônica indolor, lesão em 'borda de vulcão', residência ou viagem para área endêmica, exposição ao mosquito-palha, linfadenopatia regional, lesões mucosas, destruição do septo nasal, PCR positiva para Leishmania ou demonstração de amastigotas nas lesões.",
+        {
+          "tipo": "imagem",
+          "src": "assets/ulcera_borda_vulcão.png",
+          "legenda": "Úlcera em borda de vulcão"
+        }
       ],
 
-      "Achados para suspeita diagnóstica": [
-        "Úlcera cutânea crônica indolor.",
-        "Lesão com bordas elevadas em aspecto de 'vulcão'.",
-        "Residência ou viagem para área endêmica.",
-        "História de exposição ao mosquito-palha.",
-        "Linfadenopatia regional.",
-        "Lesões em mucosa nasal, oral ou faríngea.",
-        "Epistaxe recorrente.",
-        "Destruição do septo nasal.",
-        "PCR positiva para Leishmania.",
-        "Amastigotas identificadas na lesão."
-      ],
-
-      "Diagnóstico": [
+      "Diagnóstico e alterações laboratoriais": [
         "O diagnóstico baseia-se na associação entre quadro clínico, epidemiologia e demonstração do parasito.",
-        "A pesquisa direta em raspado ou impressão da lesão constitui método de elevada especificidade.",
+        "A pesquisa direta em raspado ou impressão da lesão apresenta elevada especificidade.",
         "A biópsia com exame histopatológico pode demonstrar amastigotas e reação granulomatosa.",
-        "A cultura em meio NNN permite isolamento do parasito.",
-        "A PCR apresenta elevada sensibilidade e possibilita identificação da espécie de Leishmania.",
+        "A cultura em meio NNN permite o isolamento do parasito.",
+        "A PCR apresenta elevada sensibilidade e possibilita identificar a espécie de Leishmania.",
         "A intradermorreação de Montenegro evidencia resposta imune celular, porém não diferencia infecção ativa de infecção passada.",
-        "A sorologia possui utilidade limitada devido à menor resposta humoral na forma tegumentar.",
-        "Os achados laboratoriais devem sempre ser correlacionados ao quadro clínico e epidemiológico."
+        "A sorologia possui utilidade limitada devido à discreta resposta humoral da forma tegumentar.",
+        "Pesquisa direta positiva, PCR positiva, histopatologia compatível e intradermorreação de Montenegro positiva reforçam o diagnóstico."
       ],
 
-      "Achados histológicos": [
+      "Achados histológicos e lâminas clássicas": [
         "Granuloma inflamatório crônico.",
         "Macrófagos contendo amastigotas intracelulares.",
-        "Infiltrado inflamatório linfoplasmocitário.",
-        "Células gigantes multinucleadas.",
-        "Necrose variável conforme a intensidade da resposta imune.",
-        "Fibrose nas lesões antigas."
-      ],
-
-      "Lâminas clássicas": [
-        "Amastigotas intracelulares em macrófagos.",
-        "Granuloma leishmaniótico.",
-        "Macrófagos repletos de parasitos na forma difusa.",
-        "Úlcera cutânea com infiltrado inflamatório crônico."
-      ],
-
-      "Alterações laboratoriais": [
-        "Pesquisa direta positiva: demonstra amastigotas intracelulares nas lesões.",
-        "PCR positiva: apresenta elevada sensibilidade e identifica a espécie de Leishmania.",
-        "Intradermorreação de Montenegro positiva: indica resposta imune celular contra o parasito.",
-        "Histopatologia compatível: evidencia granuloma e macrófagos parasitados.",
-        "Sorologia geralmente pouco sensível: decorre da resposta humoral discreta na forma cutânea."
+        "Infiltrado inflamatório linfoplasmocitário e células gigantes multinucleadas.",
+        "Necrose variável conforme a intensidade da resposta imune e fibrose nas lesões antigas.",
+        "Na forma difusa observam-se macrófagos repletos de parasitos e, nas formas ulceradas, úlcera cutânea com infiltrado inflamatório crônico."
       ],
 
       "Complicações": [
@@ -10613,42 +10559,26 @@ const DOENCAS = {
         "Na forma mucocutânea poucos parasitos persistem, porém a resposta inflamatória exacerbada do hospedeiro é responsável pela maior parte da destruição tecidual."
       ],
 
-      "Vigilância": [
+      "Vigilância, prevenção e controle": [
         "A leishmaniose tegumentar é doença de notificação compulsória em diversos países endêmicos.",
-        "A vigilância epidemiológica monitora casos humanos, reservatórios animais e distribuição dos flebotomíneos.",
-        "A identificação da espécie de Leishmania auxilia na definição epidemiológica e terapêutica.",
-        "O monitoramento contínuo permite identificar áreas de transmissão ativa e orientar medidas de controle.",
-        "A investigação dos casos subsidia ações de vigilância ambiental e controle vetorial."
-      ],
-
-      "Prevenção e controle": [
-        "O controle do vetor por meio de inseticidas e manejo ambiental reduz a transmissão.",
-        "O uso de repelentes, roupas de mangas longas e mosquiteiros impregnados diminui o contato com flebotomíneos.",
-        "A limpeza de quintais, remoção de matéria orgânica e manejo adequado de resíduos reduzem criadouros do vetor.",
-        "Evitar exposição ao entardecer e durante a noite em áreas endêmicas reduz o risco de infecção.",
+        "A vigilância epidemiológica monitora casos humanos, reservatórios animais, distribuição dos flebotomíneos e identifica a espécie de Leishmania para orientar ações epidemiológicas e terapêuticas.",
+        "O monitoramento contínuo permite identificar áreas de transmissão ativa e direcionar medidas de controle vetorial e ambiental.",
+        "O controle do vetor por inseticidas e manejo ambiental, associado ao uso de repelentes, roupas de mangas longas e mosquiteiros impregnados, reduz a transmissão.",
+        "A limpeza de quintais, remoção de matéria orgânica, manejo adequado de resíduos e redução da exposição ao entardecer e à noite diminuem o risco de infecção.",
         "Reservatórios domésticos e silvestres devem ser monitorados conforme protocolos de vigilância.",
         "O diagnóstico e tratamento precoces reduzem complicações e sequelas.",
-        "A notificação dos casos permite monitoramento epidemiológico e planejamento das ações de controle.",
         "Não existe vacina disponível para uso rotineiro em humanos."
       ],
 
-      "Tratamento": [
-        "Os antimoniais pentavalentes constituem o tratamento de primeira linha na maioria dos casos.",
-        "O antimoniato de meglumina permanece como principal opção terapêutica em muitos protocolos nacionais.",
+      "Tratamento e resistência medicamentosa": [
+        "Os antimoniais pentavalentes, especialmente o antimoniato de meglumina, constituem o tratamento de primeira linha na maioria dos casos.",
         "A anfotericina B lipossomal é indicada para pacientes com contraindicação aos antimoniais, doença grave ou falha terapêutica.",
-        "A pentamidina pode ser utilizada em algumas espécies e situações específicas.",
-        "A miltefosina constitui alternativa oral disponível em alguns países e para determinadas espécies.",
-        "O tratamento deve considerar a espécie envolvida, localização das lesões, forma clínica e condições do paciente.",
-        "As lesões devem ser acompanhadas até completa cicatrização e monitoradas quanto à recidiva."
-      ],
-
-      "Resistência medicamentosa": [
-        "A resistência aos antimoniais pentavalentes ocorre por redução do acúmulo intracelular do fármaco e aumento dos mecanismos de efluxo.",
-        "Alterações metabólicas do parasito reduzem a conversão do antimônio pentavalente em sua forma ativa.",
-        "A pressão seletiva decorrente de tratamentos inadequados favorece o surgimento de cepas resistentes.",
-        "A resistência apresenta distribuição variável conforme a espécie de Leishmania e a região geográfica.",
+        "Pentamidina e miltefosina constituem alternativas terapêuticas em espécies e situações clínicas específicas.",
+        "A escolha do tratamento deve considerar a espécie envolvida, a forma clínica, a localização das lesões e as condições do paciente.",
+        "As lesões devem ser acompanhadas até completa cicatrização e monitoradas quanto à recidiva.",
+        "A resistência aos antimoniais pentavalentes ocorre principalmente por redução do acúmulo intracelular do fármaco, aumento dos mecanismos de efluxo e alterações metabólicas do parasito, variando conforme a espécie e a região geográfica.",
         "Casos refratários podem necessitar de anfotericina B lipossomal, pentamidina ou miltefosina."
-      ]
+      ],
     },
     "diferenciais": [
       [
@@ -10782,30 +10712,14 @@ const DOENCAS = {
         "Produz febre prolongada, hepatoesplenomegalia, pancitopenia e intensa ativação inflamatória, podendo evoluir para insuficiência orgânica e óbito quando não tratada."
       ],
 
-      "Agente etiológico": [
-        "Leishmania infantum (sinônimo Leishmania chagasi nas Américas).",
-        "Protozoário intracelular obrigatório.",
-        "Família Trypanosomatidae.",
-        "Nas Américas, L. infantum é a principal espécie responsável pela leishmaniose visceral."
-      ],
-
-      "Características microbiológicas": [
-        "Protozoário unicelular.",
-        "Família Trypanosomatidae.",
-        "Parasito intracelular obrigatório nos mamíferos.",
-        "Possui duas formas evolutivas principais.",
-        "Promastigota: forma flagelada presente no flebotomíneo.",
-        "Amastigota: forma intracelular presente em macrófagos.",
-        "Multiplica-se por divisão binária.",
-        "Replicação ocorre no interior dos fagolisossomos dos macrófagos."
-      ],
-
-      "Estruturas importantes": [
-        "Lipofosfoglicano (LPG), importante para adesão, sobrevivência inicial e resistência ao complemento.",
-        "Metaloprotease GP63, responsável por facilitar invasão celular e evasão imune.",
-        "Flagelo presente apenas na forma promastigota, essencial para motilidade no vetor.",
-        "Cinetoplasto contendo DNA mitocondrial característico dos tripanossomatídeos.",
-        "Amastigota, forma intracelular adaptada à sobrevivência e multiplicação no interior dos fagolisossomos dos macrófagos."
+      "Agente etiológico, características microbiológicas e estruturas importantes": [
+        "Leishmania infantum (sinônimo Leishmania chagasi nas Américas), protozoário intracelular obrigatório da família Trypanosomatidae e principal agente da leishmaniose visceral nas Américas.",
+        "Protozoário unicelular que se multiplica por divisão binária e apresenta duas formas evolutivas: promastigota (forma flagelada presente no flebotomíneo) e amastigota (forma intracelular presente em macrófagos).",
+        "A replicação ocorre no interior dos fagolisossomos dos macrófagos.",
+        "O lipofosfoglicano (LPG) promove adesão, sobrevivência inicial e resistência ao sistema complemento.",
+        "A metaloprotease GP63 facilita a invasão celular, a sobrevivência intracelular e a evasão da resposta imune.",
+        "O flagelo, presente apenas na forma promastigota, é essencial para a motilidade no vetor.",
+        "O cinetoplasto constitui estrutura característica dos tripanossomatídeos."
       ],
 
       "Principais fatores de virulência": [
@@ -10836,26 +10750,14 @@ const DOENCAS = {
         "Imunossupressão e coinfecção por HIV aumentam incidência, gravidade e recidivas."
       ],
 
-      "Ciclo de vida": [
+      "Ciclo de vida e patogênese": [
         "A fêmea do flebotomíneo inocula promastigotas metacíclicos durante a hematofagia.",
-        "Os promastigotas são fagocitados por macrófagos e outras células fagocíticas.",
-        "No interior dos fagolisossomos transformam-se em amastigotas.",
-        "As amastigotas multiplicam-se por divisão binária dentro dos macrófagos.",
-        "A lise dos macrófagos libera amastigotas que infectam novas células do sistema fagocítico mononuclear.",
-        "A disseminação hematogênica leva o parasito para baço, fígado, medula óssea e linfonodos.",
-        "Durante novo repasto sanguíneo, o flebotomíneo ingere macrófagos infectados contendo amastigotas.",
-        "No intestino do vetor, as amastigotas transformam-se em promastigotas, multiplicam-se e diferenciam-se em promastigotas metacíclicos infectantes."
-      ],
-
-      "Patogênese": [
-        "A infecção inicia-se com a inoculação de promastigotas metacíclicos na pele.",
-        "Os parasitos são rapidamente fagocitados por macrófagos.",
-        "No interior dos fagolisossomos diferenciam-se em amastigotas e iniciam intensa multiplicação intracelular.",
-        "Os macrófagos infectados disseminam o parasito para baço, fígado, medula óssea e linfonodos.",
-        "A infiltração do sistema fagocítico mononuclear promove hepatoesplenomegalia progressiva.",
-        "A infiltração medular e o hiperesplenismo levam ao desenvolvimento de pancitopenia.",
-        "A intensa ativação policlonal de linfócitos B provoca hipergamaglobulinemia pouco eficaz contra o parasito.",
-        "A resposta imune celular ineficiente permite persistência da infecção e progressão para doença sistêmica."
+        "Os promastigotas são fagocitados por macrófagos e outras células fagocíticas, transformando-se em amastigotas no interior dos fagolisossomos.",
+        "As amastigotas multiplicam-se por divisão binária, promovendo lise dos macrófagos e infecção de novas células do sistema fagocítico mononuclear.",
+        "A disseminação hematogênica leva o parasito principalmente para baço, fígado, medula óssea e linfonodos.",
+        "A infiltração do sistema fagocítico mononuclear provoca hepatoesplenomegalia progressiva, enquanto a infiltração medular e o hiperesplenismo levam ao desenvolvimento de pancitopenia.",
+        "A intensa ativação policlonal de linfócitos B produz hipergamaglobulinemia pouco eficaz, e a resposta imune celular ineficiente permite persistência da infecção e progressão para doença sistêmica.",
+        "Durante novo repasto sanguíneo, o flebotomíneo ingere macrófagos infectados; no intestino do vetor, as amastigotas transformam-se em promastigotas, multiplicam-se e diferenciam-se em promastigotas metacíclicos infectantes."
       ],
 
       "Órgãos e células afetados": [
@@ -10872,70 +10774,34 @@ const DOENCAS = {
         "Infecções bacterianas oportunistas secundárias."
       ],
 
-      "Manifestações clínicas": [
-        "Febre prolongada, geralmente diária ou irregular, com evolução por semanas ou meses.",
-        "Esplenomegalia progressiva e volumosa constitui o principal achado clínico.",
-        "Hepatomegalia frequentemente acompanha o aumento do baço.",
-        "Perda de peso, anorexia e caquexia ocorrem nas fases avançadas.",
-        "Palidez cutaneomucosa decorrente da anemia.",
-        "Fraqueza intensa e prostração progressiva.",
-        "Edema e ascite podem ocorrer devido à hipoalbuminemia.",
-        "Epistaxe, gengivorragia e outras hemorragias resultam principalmente da trombocitopenia.",
+      "Manifestações clínicas e achados para suspeita diagnóstica": [
+        "A doença manifesta-se por febre prolongada, esplenomegalia volumosa, hepatomegalia, perda de peso, anorexia, caquexia, fraqueza intensa e palidez cutaneomucosa.",
+        "Edema, ascite, epistaxe, gengivorragia e outras hemorragias podem ocorrer em decorrência da hipoalbuminemia e da trombocitopenia.",
         "Infecções bacterianas recorrentes são frequentes devido à leucopenia.",
+        "A suspeita diagnóstica deve ser considerada diante de febre prolongada, esplenomegalia volumosa, hepatomegalia, pancitopenia, hipergamaglobulinemia, perda ponderal, residência ou permanência em área endêmica, contato com cães infectados, teste rápido rK39 positivo ou demonstração de amastigotas na medula óssea.",
         "Sem tratamento, a doença evolui progressivamente para insuficiência orgânica e óbito."
       ],
 
-      "Achados para suspeita diagnóstica": [
-        "Febre prolongada.",
-        "Esplenomegalia volumosa.",
-        "Hepatomegalia.",
-        "Pancitopenia.",
-        "Hipergamaglobulinemia.",
-        "Perda ponderal.",
-        "Residência ou permanência em área endêmica.",
-        "Contato com cães infectados.",
-        "Teste rápido rK39 positivo.",
-        "Amastigotas identificadas na medula óssea."
+      "Diagnóstico e alterações laboratoriais": [
+        "O diagnóstico baseia-se na associação entre quadro clínico, epidemiologia e demonstração do parasito por métodos parasitológicos, moleculares e sorológicos.",
+        "A pesquisa de amastigotas em aspirado de medula óssea constitui um dos principais métodos confirmatórios, enquanto o aspirado esplênico apresenta maior sensibilidade, porém maior risco hemorrágico.",
+        "A PCR apresenta elevada sensibilidade e permite confirmação diagnóstica e identificação da espécie.",
+        "Testes rápidos baseados no antígeno rK39, ELISA e imunofluorescência indireta apresentam boa sensibilidade em pacientes imunocompetentes, embora possam ser falsamente negativos em indivíduos coinfectados por HIV.",
+        "Anemia, leucopenia, trombocitopenia e pancitopenia resultam da infiltração medular e do hiperesplenismo.",
+        "Hipergamaglobulinemia policlonal, hipoalbuminemia e velocidade de hemossedimentação elevada refletem a intensa resposta inflamatória sistêmica."
       ],
 
-      "Diagnóstico": [
-        "O diagnóstico baseia-se na associação entre quadro clínico, epidemiologia e demonstração do parasito.",
-        "A pesquisa de amastigotas em aspirado de medula óssea constitui um dos principais métodos confirmatórios.",
-        "O aspirado esplênico apresenta maior sensibilidade, porém maior risco de complicações hemorrágicas.",
-        "A PCR apresenta elevada sensibilidade e permite confirmação do diagnóstico e identificação da espécie.",
-        "Testes rápidos imunocromatográficos baseados no antígeno rK39 são amplamente utilizados para triagem.",
-        "Sorologias como ELISA e imunofluorescência indireta apresentam boa sensibilidade em pacientes imunocompetentes.",
-        "Pacientes coinfectados por HIV podem apresentar sorologia falsamente negativa.",
-        "O diagnóstico deve integrar dados clínicos, epidemiológicos e laboratoriais."
-      ],
-
-      "Achados histológicos": [
-        "Macrófagos repletos de amastigotas intracelulares.",
-        "Hiperplasia do sistema fagocítico mononuclear.",
-        "Congestão esplênica.",
+      "Achados histológicos e lâminas clássicas": [
+        "Macrófagos repletos de amastigotas intracelulares (corpúsculos de Leishman-Donovan).",
+        "Medula óssea parasitada com hiperplasia do sistema fagocítico mononuclear.",
+        "Baço com hiperplasia da polpa vermelha e congestão esplênica.",
         "Granulomas hepáticos discretos.",
-        "Hemofagocitose nas formas graves.",
-        "Hipoplasia medular relativa."
-      ],
-
-      "Lâminas clássicas": [
-        "Amastigotas intracelulares em macrófagos.",
-        "Medula óssea parasitada.",
-        "Baço com hiperplasia da polpa vermelha.",
-        "Macrófagos contendo corpúsculos de Leishman-Donovan."
-      ],
-
-      "Alterações laboratoriais": [
-        "Anemia: resulta da infiltração medular, hemofagocitose e hiperesplenismo.",
-        "Leucopenia: decorre da supressão medular e do sequestro esplênico.",
-        "Trombocitopenia: causada por hiperesplenismo e comprometimento da medula óssea.",
-        "Pancitopenia: consequência da infiltração do sistema hematopoético.",
-        "Hipergamaglobulinemia policlonal: resulta da intensa ativação policlonal de linfócitos B.",
-        "Hipoalbuminemia: decorre da resposta inflamatória crônica e da redução da síntese hepática.",
-        "Velocidade de hemossedimentação elevada: reflete inflamação sistêmica.",
-        "Teste rápido rK39 positivo: detecta anticorpos específicos contra Leishmania.",
-        "PCR positiva: confirma a presença do DNA do parasito.",
-        "Amastigotas na medula óssea: representam o padrão de referência parasitológico."
+        "Hemofagocitose e hipoplasia medular relativa nas formas graves.",
+        {
+          "tipo": "imagem",
+          "src": "assets/Leishman_Donovan.png",
+          "legenda": "Corpúsculos de Leishman-Donovan",
+        }
       ],
 
       "Complicações": [
@@ -10982,41 +10848,26 @@ const DOENCAS = {
         "A imunossupressão celular progressiva favorece elevada carga parasitária e evolução grave da doença."
       ],
 
-      "Vigilância": [
+      "Vigilância, prevenção e controle": [
         "A leishmaniose visceral é doença de notificação compulsória.",
-        "A vigilância epidemiológica monitora casos humanos, reservatórios animais e distribuição dos flebotomíneos.",
-        "O cão doméstico constitui o principal reservatório urbano e integra os programas de vigilância.",
-        "A identificação da espécie de Leishmania auxilia na caracterização epidemiológica.",
-        "O monitoramento contínuo permite identificar áreas de transmissão ativa e direcionar medidas de controle."
-      ],
-
-      "Prevenção e controle": [
-        "O controle do vetor por inseticidas e manejo ambiental reduz a transmissão.",
-        "O uso de repelentes, roupas compridas e mosquiteiros impregnados diminui o contato com flebotomíneos.",
-        "A limpeza de quintais e remoção de matéria orgânica reduzem criadouros do vetor.",
+        "A vigilância epidemiológica monitora casos humanos, reservatórios animais e distribuição dos flebotomíneos, enquanto a identificação da espécie auxilia na caracterização epidemiológica.",
+        "O monitoramento contínuo permite identificar áreas de transmissão ativa e direcionar medidas de controle.",
+        "O controle do vetor por inseticidas e manejo ambiental, associado ao uso de repelentes, roupas compridas e mosquiteiros impregnados, reduz a transmissão.",
+        "A limpeza de quintais e remoção de matéria orgânica diminuem os criadouros do vetor.",
         "O cão doméstico deve ser monitorado conforme as recomendações sanitárias vigentes.",
-        "Diagnóstico e tratamento precoces reduzem mortalidade e interrompem a progressão da doença.",
-        "Os casos devem ser notificados aos serviços de vigilância epidemiológica.",
-        "Não existe vacina disponível para uso rotineiro em humanos.",
-        "Programas integrados envolvendo vigilância humana, animal e ambiental são fundamentais para o controle da doença."
+        "O diagnóstico e tratamento precoces reduzem a mortalidade.",
+        "Não existe vacina disponível para uso rotineiro em humanos, sendo fundamentais os programas integrados de vigilância humana, animal e ambiental."
       ],
 
-      "Tratamento": [
+      "Tratamento e resistência medicamentosa": [
         "A anfotericina B lipossomal constitui o tratamento de escolha para pacientes graves, imunossuprimidos, idosos, gestantes e indivíduos com comorbidades importantes.",
-        "O antimoniato de meglumina permanece como opção terapêutica em pacientes selecionados, desde que não existam contraindicações.",
-        "A anfotericina B desoxicolato pode ser utilizada quando a formulação lipossomal não estiver disponível, embora apresente maior toxicidade.",
+        "O antimoniato de meglumina permanece como opção terapêutica em pacientes selecionados, enquanto a anfotericina B desoxicolato pode ser utilizada quando a formulação lipossomal não estiver disponível, apesar de sua maior toxicidade.",
         "A miltefosina constitui alternativa oral disponível em alguns países e situações específicas.",
         "O tratamento inclui suporte clínico, correção de distúrbios hidroeletrolíticos, tratamento de infecções bacterianas secundárias e suporte nutricional.",
-        "Pacientes coinfectados por HIV apresentam maior frequência de recaídas e podem necessitar de acompanhamento prolongado."
+        "Pacientes coinfectados por HIV apresentam maior frequência de recaídas e podem necessitar de acompanhamento prolongado.",
+        "A resistência aos antimoniais pentavalentes ocorre principalmente por redução do acúmulo intracelular do antimônio, aumento dos mecanismos de efluxo e alterações metabólicas do parasito, variando conforme a espécie e a região geográfica.",
+        "Casos refratários podem necessitar de anfotericina B lipossomal ou miltefosina, e o tratamento inadequado ou incompleto favorece a seleção de cepas resistentes."
       ],
-
-      "Resistência medicamentosa": [
-        "A resistência aos antimoniais pentavalentes ocorre por redução do acúmulo intracelular do antimônio e aumento de mecanismos de efluxo.",
-        "Alterações metabólicas do parasito diminuem a conversão do antimônio pentavalente em sua forma ativa.",
-        "A resistência apresenta distribuição variável conforme a espécie de Leishmania e a região geográfica.",
-        "Casos refratários podem necessitar de anfotericina B lipossomal ou miltefosina.",
-        "O tratamento inadequado ou incompleto favorece a seleção de cepas resistentes."
-      ]
     },
     "diferenciais": [
       [
@@ -11107,30 +10958,15 @@ const DOENCAS = {
         "A persistência do parasito associada à resposta inflamatória crônica é responsável pelas principais manifestações da fase tardia."
       ],
 
-      "Agente etiológico": [
-        "Trypanosoma cruzi.",
-        "Protozoário flagelado da família Trypanosomatidae.",
-        "Parasito intracelular obrigatório nos mamíferos.",
-        "Capaz de infectar praticamente qualquer célula nucleada do hospedeiro."
-      ],
-
-      "Características microbiológicas": [
-        "Protozoário unicelular flagelado.",
-        "Família Trypanosomatidae.",
-        "Possui cinetoplasto rico em DNA mitocondrial.",
-        "Amastigota: forma intracelular replicativa.",
-        "Tripomastigota: forma circulante infectante.",
-        "Epimastigota: forma replicativa presente no intestino do vetor.",
-        "Multiplica-se por divisão binária."
-      ],
-
-      "Estruturas importantes": [
-        "Trans-sialidases, importantes para invasão celular e evasão do sistema imune.",
-        "Mucinas de superfície, responsáveis pela adesão celular e proteção contra o complemento.",
-        "Cruzipaína, principal cisteíno-protease envolvida na invasão tecidual e modulação da resposta inflamatória.",
-        "Flagelo presente nas formas tripomastigota e epimastigota, essencial para motilidade.",
-        "Cinetoplasto contendo DNA mitocondrial característico dos tripanossomatídeos.",
-        "Amastigota, forma intracelular adaptada à multiplicação no citoplasma das células do hospedeiro."
+      "Agente etiológico, características microbiológicas e estruturas importantes": [
+        "Trypanosoma cruzi, protozoário flagelado da família Trypanosomatidae, parasito intracelular obrigatório nos mamíferos e capaz de infectar praticamente qualquer célula nucleada.",
+        "Protozoário unicelular que possui cinetoplasto rico em DNA mitocondrial e multiplica-se por divisão binária.",
+        "Apresenta três formas evolutivas: amastigota (forma intracelular replicativa), tripomastigota (forma circulante infectante) e epimastigota (forma replicativa presente no intestino do vetor).",
+        "As trans-sialidases promovem invasão celular e evasão do sistema imune.",
+        "As mucinas de superfície favorecem adesão celular e proteção contra o sistema complemento.",
+        "A cruzipaína constitui a principal cisteíno-protease envolvida na invasão tecidual e modulação da resposta inflamatória.",
+        "O flagelo, presente nas formas tripomastigota e epimastigota, é essencial para a motilidade do parasito.",
+        "O cinetoplasto representa uma estrutura característica dos tripanossomatídeos."
       ],
 
       "Principais fatores de virulência": [
@@ -11162,26 +10998,14 @@ const DOENCAS = {
         "Migração internacional levou a doença para diversos países não endêmicos."
       ],
 
-      "Ciclo de vida": [
-        "O barbeiro elimina tripomastigotas metacíclicos nas fezes durante a hematofagia.",
-        "Os parasitos penetram pela pele lesionada ou por mucosas.",
-        "Os tripomastigotas invadem células nucleadas e escapam rapidamente do vacúolo parasitóforo para o citoplasma.",
-        "No interior da célula transformam-se em amastigotas.",
-        "As amastigotas multiplicam-se por divisão binária no citoplasma.",
-        "Após intensa multiplicação diferenciam-se novamente em tripomastigotas.",
-        "A ruptura celular libera tripomastigotas na circulação, permitindo disseminação para múltiplos órgãos.",
-        "Durante novo repasto sanguíneo, o barbeiro ingere tripomastigotas, que se transformam em epimastigotas no intestino do inseto, multiplicam-se e originam tripomastigotas metacíclicos infectantes."
-      ],
-
-      "Patogênese": [
-        "A infecção inicia-se com a entrada de tripomastigotas metacíclicos pela pele ou mucosas.",
-        "Os parasitos invadem células nucleadas e escapam rapidamente do vacúolo parasitóforo.",
-        "No citoplasma diferenciam-se em amastigotas e iniciam intensa multiplicação intracelular.",
-        "A lise celular libera novos tripomastigotas para a circulação.",
-        "Durante a fase aguda ocorre ampla disseminação hematogênica para múltiplos tecidos.",
-        "Na fase crônica pequenas quantidades de parasitos persistem principalmente em coração e plexos nervosos entéricos.",
-        "A resposta inflamatória crônica promove destruição progressiva dos cardiomiócitos e neurônios do sistema nervoso entérico.",
-        "A combinação entre persistência parasitária e resposta imune prolongada leva ao desenvolvimento das formas cardíaca e digestiva."
+      "Ciclo de vida e patogênese": [
+        "O barbeiro elimina tripomastigotas metacíclicos nas fezes durante a hematofagia, permitindo a penetração do parasito pela pele lesionada ou por mucosas.",
+        "Os tripomastigotas invadem células nucleadas, escapam rapidamente do vacúolo parasitóforo e diferenciam-se em amastigotas no citoplasma.",
+        "As amastigotas multiplicam-se por divisão binária e posteriormente diferenciam-se novamente em tripomastigotas.",
+        "A lise celular libera tripomastigotas para a circulação, permitindo disseminação hematogênica para múltiplos órgãos.",
+        "Na fase aguda ocorre ampla disseminação sistêmica, enquanto na fase crônica pequenas quantidades de parasitos persistem principalmente no coração e nos plexos nervosos entéricos.",
+        "A persistência parasitária associada à resposta inflamatória crônica promove destruição progressiva dos cardiomiócitos e neurônios entéricos, levando às formas cardíaca e digestiva da doença.",
+        "Durante novo repasto sanguíneo, o barbeiro ingere tripomastigotas, que se transformam em epimastigotas no intestino do inseto, multiplicam-se e originam novos tripomastigotas metacíclicos infectantes."
       ],
 
       "Órgãos e células afetados": [
@@ -11203,67 +11027,38 @@ const DOENCAS = {
         "Reativação em pacientes imunossuprimidos."
       ],
 
-      "Manifestações clínicas": [
-        "A fase aguda é assintomática na maioria dos casos.",
-        "Quando sintomática, cursa com febre prolongada, mal-estar, cefaleia, mialgia e exantema.",
-        "O sinal de Romaña caracteriza-se por edema bipalpebral unilateral quando a porta de entrada é conjuntival.",
-        "O chagoma de inoculação consiste em lesão inflamatória no local de entrada do parasito.",
-        "Pode ocorrer hepatoesplenomegalia, linfadenomegalia generalizada e edema.",
-        "Miocardite aguda pode manifestar-se por arritmias, insuficiência cardíaca e alterações eletrocardiográficas.",
+      "Manifestações clínicas e achados para suspeita diagnóstica": [
+        "A fase aguda é assintomática na maioria dos casos; quando sintomática, manifesta-se com febre prolongada, mal-estar, cefaleia, mialgia, exantema, hepatoesplenomegalia, linfadenomegalia e edema.",
+        "O sinal de Romaña (edema bipalpebral unilateral) e o chagoma de inoculação constituem achados clássicos da fase aguda.",
+        "Miocardite aguda pode causar arritmias, insuficiência cardíaca e alterações eletrocardiográficas.",
         "Na fase crônica indeterminada o paciente permanece assintomático, porém com sorologia positiva.",
-        "A forma cardíaca manifesta-se por arritmias, bloqueios de condução, insuficiência cardíaca, aneurisma apical e morte súbita.",
-        "A forma digestiva provoca megaesôfago com disfagia e regurgitação, além de megacólon com constipação crônica.",
-        "Pacientes imunossuprimidos podem apresentar reativação com meningoencefalite ou miocardite grave."
+        "A forma cardíaca caracteriza-se por arritmias, bloqueios de condução, insuficiência cardíaca, aneurisma apical e morte súbita.",
+        "A forma digestiva manifesta-se por megaesôfago, com disfagia e regurgitação, e por megacólon, com constipação crônica.",
+        "A suspeita diagnóstica deve ser considerada diante de contato com barbeiro, consumo de açaí ou caldo de cana contaminados, febre prolongada em área endêmica, miocardite sem causa definida, megaesôfago, megacólon, sorologia positiva ou visualização de tripomastigotas no sangue periférico.",
+        "Pacientes imunossuprimidos podem apresentar reativação com meningoencefalite ou miocardite grave.",
+        {
+          "tipo": "imagem",
+          "src": "assets/Chagas_Sinal_Romana.png"
+        }
       ],
 
-      "Achados para suspeita diagnóstica": [
-        "Sinal de Romaña.",
-        "Chagoma de inoculação.",
-        "Contato com barbeiro.",
-        "Consumo de açaí ou caldo de cana contaminados.",
-        "Febre prolongada em área endêmica.",
-        "Miocardite sem causa definida.",
-        "Megaesôfago.",
-        "Megacólon.",
-        "Sorologia positiva para T. cruzi.",
-        "Tripomastigotas visualizados no sangue periférico."
-      ],
-
-      "Diagnóstico": [
+      "Diagnóstico e alterações laboratoriais": [
         "O diagnóstico baseia-se na associação entre quadro clínico, epidemiologia e métodos parasitológicos, moleculares e sorológicos.",
-        "Na fase aguda utilizam-se métodos parasitológicos diretos devido à elevada parasitemia.",
-        "Gota espessa e esfregaço sanguíneo permitem visualizar tripomastigotas circulantes.",
-        "O micro-hematócrito aumenta a sensibilidade diagnóstica na fase aguda.",
+        "Na fase aguda utilizam-se métodos parasitológicos diretos, como gota espessa, esfregaço sanguíneo e micro-hematócrito, devido à elevada parasitemia.",
         "A PCR apresenta elevada sensibilidade principalmente na fase aguda e nos casos de reativação.",
-        "Na fase crônica utilizam-se pelo menos dois testes sorológicos de metodologias diferentes.",
-        "ELISA, imunofluorescência indireta e hemaglutinação indireta constituem os exames sorológicos mais utilizados.",
-        "Casos inconclusivos podem necessitar de testes confirmatórios adicionais."
+        "Na fase crônica utilizam-se pelo menos dois testes sorológicos de metodologias diferentes, como ELISA, imunofluorescência indireta e hemaglutinação indireta.",
+        "Casos inconclusivos podem necessitar de testes confirmatórios adicionais.",
+        "Tripomastigotas circulantes são encontrados na fase aguda, enquanto sorologia IgG positiva confirma infecção crônica.",
+        "Leucocitose discreta, linfocitose e eosinofilia podem ocorrer na fase aguda.",
+        "Alterações eletrocardiográficas, como bloqueios de ramo, arritmias e distúrbios de condução, sugerem acometimento cardíaco."
       ],
 
-      "Achados histológicos": [
-        "Ninhos de amastigotas intracelulares.",
-        "Miocardite linfocitária.",
-        "Fibrose miocárdica.",
-        "Destruição de neurônios do plexo mioentérico.",
-        "Inflamação crônica focal.",
+      "Achados histológicos e lâminas clássicas": [
+        "Tripomastigotas no sangue periférico durante a fase aguda.",
+        "Ninhos de amastigotas intracelulares, especialmente em fibras musculares cardíacas.",
+        "Miocardite linfocitária com fibrose miocárdica progressiva.",
+        "Destruição dos neurônios dos plexos mioentérico (Auerbach) e submucoso (Meissner).",
         "Hipertrofia e dilatação cardíaca nas fases avançadas."
-      ],
-
-      "Lâminas clássicas": [
-        "Tripomastigotas no sangue periférico.",
-        "Ninhos de amastigotas em fibras musculares cardíacas.",
-        "Miocardite crônica.",
-        "Destruição do plexo mioentérico."
-      ],
-
-      "Alterações laboratoriais": [
-        "Tripomastigotas circulantes: encontrados na fase aguda por gota espessa ou esfregaço sanguíneo.",
-        "PCR positiva: detecta DNA do Trypanosoma cruzi principalmente na fase aguda e na reativação.",
-        "Sorologia IgG positiva: confirma infecção crônica quando dois testes distintos são reagentes.",
-        "Leucocitose discreta: pode ocorrer na fase aguda.",
-        "Linfocitose: frequente nas primeiras semanas de infecção.",
-        "Eosinofilia discreta: pode surgir na evolução inicial.",
-        "Alterações eletrocardiográficas: bloqueios de ramo, arritmias e distúrbios de condução sugerem acometimento cardíaco."
       ],
 
       "Complicações": [
@@ -11312,40 +11107,26 @@ const DOENCAS = {
         "A combinação entre persistência parasitária e resposta inflamatória crônica contribui diretamente para a lesão cardíaca e digestiva."
       ],
 
-      "Vigilância": [
+      "Vigilância, prevenção e controle": [
         "A doença de Chagas é de notificação compulsória.",
-        "Programas de vigilância entomológica monitoram a presença de triatomíneos domiciliares.",
+        "A vigilância entomológica monitora triatomíneos domiciliares, enquanto a vigilância epidemiológica acompanha casos agudos, crônicos e surtos relacionados à transmissão oral.",
         "A triagem sorológica obrigatória de doadores de sangue e órgãos reduz a transmissão transfusional e por transplantes.",
         "Gestantes infectadas devem ser acompanhadas para investigação da transmissão congênita.",
-        "A vigilância epidemiológica monitora surtos relacionados à transmissão oral e acompanha casos agudos e crônicos."
-      ],
-
-      "Prevenção e controle": [
         "O controle do vetor por borrifação de inseticidas e melhoria das condições habitacionais permanece a principal medida preventiva.",
-        "A triagem sorológica de doadores de sangue e órgãos reduz significativamente a transmissão.",
         "Cuidados na produção de alimentos, especialmente açaí e caldo de cana, reduzem a transmissão oral.",
-        "O acompanhamento de gestantes infectadas permite diagnóstico precoce da transmissão congênita.",
-        "Diagnóstico e tratamento precoces da fase aguda aumentam significativamente a chance de cura.",
-        "Casos devem ser notificados conforme as normas da vigilância epidemiológica.",
+        "O diagnóstico e tratamento precoces da fase aguda aumentam significativamente a chance de cura.",
         "Não existe vacina disponível para uso humano."
       ],
 
-      "Tratamento": [
-        "Benznidazol constitui o tratamento de primeira escolha para a maioria dos pacientes.",
-        "Nifurtimox representa alternativa quando há contraindicação ou intolerância ao benznidazol.",
+      "Tratamento e resistência medicamentosa": [
+        "Benznidazol constitui o tratamento de primeira escolha, enquanto nifurtimox representa alternativa quando há contraindicação ou intolerância.",
         "O tratamento antiparasitário é indicado para todos os casos agudos, transmissão congênita, reativação, acidentes laboratoriais e, em geral, para crianças e adultos jovens na fase crônica.",
-        "Nas formas crônicas avançadas o benefício antiparasitário é menor, devendo o tratamento ser individualizado.",
-        "As complicações cardíacas recebem tratamento específico para insuficiência cardíaca, arritmias, tromboembolismo e implante de dispositivos quando indicados.",
-        "Megaesôfago e megacólon podem necessitar de tratamento endoscópico ou cirúrgico conforme a gravidade."
+        "Nas formas crônicas avançadas o benefício antiparasitário é menor, devendo a indicação ser individualizada.",
+        "As complicações cardíacas recebem tratamento específico para insuficiência cardíaca, arritmias, tromboembolismo e implante de dispositivos quando indicado, enquanto megaesôfago e megacólon podem necessitar de tratamento endoscópico ou cirúrgico.",
+        "A resistência ao benznidazol e ao nifurtimox relaciona-se principalmente às diferenças genéticas entre cepas de T. cruzi, alterações nas enzimas que ativam os fármacos e aos mecanismos antioxidantes do parasito.",
+        "A resposta terapêutica varia entre os diferentes DTUs (Discrete Typing Units), e a falha terapêutica também pode estar relacionada ao tratamento tardio, persistência tecidual do parasito e baixa adesão.",
+        "Novos fármacos antiparasitários permanecem em desenvolvimento devido às limitações das terapias atualmente disponíveis."
       ],
-
-      "Resistência medicamentosa": [
-        "A resistência ao benznidazol e ao nifurtimox ocorre por diferenças genéticas entre cepas do Trypanosoma cruzi e alterações nas enzimas responsáveis pela ativação dos fármacos.",
-        "Mecanismos antioxidantes do parasito reduzem o dano causado pelos metabólitos tóxicos produzidos pelos medicamentos.",
-        "A resposta terapêutica varia entre os diferentes grupos genéticos (DTUs) do T. cruzi.",
-        "A falha terapêutica também pode estar relacionada ao tratamento tardio, persistência tecidual do parasito e baixa adesão ao esquema.",
-        "Novos fármacos antiparasitários continuam em desenvolvimento devido às limitações das terapias atualmente disponíveis."
-      ]
   },
   
   "diferenciais": [
@@ -11383,7 +11164,7 @@ const DOENCAS = {
   },
   "picornavirus": {
     "nome": "Picornavírus (Enterovírus)",
-    "grupo": "Infecções Entéricas Virais",
+    "grupo": "Infecções Entéricas",
     "agenteCurto": "Enterovírus",
     "agente": "Vírus da família Picornaviridae, especialmente os enterovírus, incluindo poliovírus, coxsackievírus, echovírus e outros enterovírus humanos. São vírus de RNA fita simples de polaridade positiva, não envelopados e altamente resistentes às condições ambientais.",
     "transmissao": "Principalmente pela via fecal-oral por água, alimentos contaminados, fômites e contato interpessoal. A eliminação fecal favorece ampla disseminação.",
@@ -11417,31 +11198,16 @@ const DOENCAS = {
         "A maioria das infecções é assintomática ou autolimitada, porém alguns sorotipos apresentam importante neurotropismo e cardiotropismo."
       ],
 
-      "Agente etiológico": [
-        "Vírus da família Picornaviridae.",
-        "Gênero Enterovirus.",
-        "Incluem poliovírus, coxsackievírus A e B, echovírus e enterovírus humanos (EV-A, EV-B, EV-C e EV-D)."
-      ],
-
-      "Características microbiológicas": [
-        "Família Picornaviridae.",
-        "Gênero Enterovirus.",
-        "Vírus não envelopado.",
-        "Capsídeo icosaédrico.",
-        "RNA fita simples de sentido positivo (+ssRNA).",
-        "Genoma não segmentado.",
-        "RNA ligado à proteína VPg na extremidade 5'.",
-        "Cauda poli-A na extremidade 3'.",
-        "Replicação totalmente citoplasmática.",
-        "Elevada resistência ao pH ácido, calor moderado e diversos desinfetantes devido à ausência de envelope lipídico."
-      ],
-
-      "Estruturas importantes": [
-        "Capsídeo formado pelas proteínas VP1, VP2, VP3 e VP4.",
-        "Proteína VP1 responsável pela ligação aos receptores celulares e principal alvo da resposta humoral.",
-        "Proteína VPg ligada à extremidade 5' do RNA viral, essencial para replicação.",
-        "Região IRES (Internal Ribosome Entry Site), responsável pelo início da tradução independente do cap celular.",
-        "Proteases virais 2A e 3C, responsáveis pelo processamento da poliproteína viral e pela inibição da síntese proteica da célula hospedeira."
+      "Agente etiológico, características microbiológicas e estruturas importantes": [
+        "Vírus da família Picornaviridae, gênero Enterovirus, incluindo poliovírus, coxsackievírus A e B, echovírus e enterovírus humanos (EV-A, EV-B, EV-C e EV-D).",
+        "Vírus RNA fita simples de sentido positivo (+ssRNA), não envelopado, com capsídeo icosaédrico, genoma não segmentado e replicação exclusivamente citoplasmática.",
+        "Apresenta elevada resistência ao pH ácido, ao calor moderado e a diversos desinfetantes devido à ausência de envelope lipídico.",
+        "O RNA viral possui proteína VPg ligada à extremidade 5' e cauda poli-A na extremidade 3'.",
+        "O capsídeo é formado pelas proteínas VP1, VP2, VP3 e VP4.",
+        "A proteína VP1 medeia a ligação aos receptores celulares e constitui o principal alvo da resposta humoral.",
+        "A proteína VPg é essencial para a replicação viral.",
+        "A região IRES (Internal Ribosome Entry Site) permite o início da tradução independente do cap celular.",
+        "As proteases virais 2A e 3C processam a poliproteína viral e inibem a síntese proteica da célula hospedeira."
       ],
 
       "Principais fatores de virulência": [
@@ -11471,26 +11237,13 @@ const DOENCAS = {
         "A vacinação reduziu drasticamente a circulação do poliovírus em diversos países."
       ],
 
-      "Ciclo de vida": [
-        "O vírus é adquirido principalmente pela via fecal-oral.",
-        "Após a ingestão, resiste ao ambiente ácido do estômago.",
-        "Inicialmente infecta enterócitos e tecidos linfoides associados ao intestino.",
-        "O RNA viral é liberado no citoplasma e atua diretamente como RNA mensageiro.",
-        "Ocorre tradução de uma única poliproteína posteriormente clivada pelas proteases virais.",
-        "O RNA genômico é replicado e novos vírions são montados no citoplasma.",
-        "A lise celular libera partículas virais para o lúmen intestinal e para a circulação sanguínea.",
-        "Dependendo do sorotipo, ocorre disseminação para órgãos-alvo como sistema nervoso central, coração, pele ou meninges."
-      ],
-
-      "Patogênese": [
-        "A infecção inicia-se após ingestão do vírus pela via fecal-oral.",
-        "O vírus sobrevive ao ambiente ácido gástrico e alcança o intestino delgado.",
-        "Inicialmente replica-se nos enterócitos e tecidos linfoides intestinais.",
-        "Ocorre disseminação para linfonodos mesentéricos.",
-        "A viremia primária permite disseminação para diversos órgãos.",
-        "O tropismo varia conforme o sorotipo viral.",
-        "No poliovírus ocorre invasão do sistema nervoso central com destruição de neurônios motores.",
-        "Coxsackievírus podem acometer principalmente coração, meninges, pele e mucosas.",
+      "Ciclo de vida e patogênese": [
+        "O vírus é adquirido principalmente pela via fecal-oral, resistindo ao ambiente ácido do estômago.",
+        "Inicialmente infecta enterócitos e tecidos linfoides associados ao intestino, onde ocorre intensa replicação citoplasmática.",
+        "O RNA viral atua diretamente como RNA mensageiro, sendo traduzido em uma única poliproteína posteriormente clivada pelas proteases virais.",
+        "Após replicação e montagem de novos vírions, a lise celular libera partículas virais para o lúmen intestinal e para a circulação sanguínea.",
+        "A disseminação para linfonodos mesentéricos e a viremia permitem infecção de órgãos-alvo, variando conforme o sorotipo.",
+        "Poliovírus pode invadir o sistema nervoso central com destruição de neurônios motores, enquanto coxsackievírus acometem preferencialmente coração, meninges, pele e mucosas.",
         "Grande parte da lesão tecidual resulta da lise celular induzida pelo vírus e da resposta inflamatória do hospedeiro."
       ],
 
@@ -11513,63 +11266,32 @@ const DOENCAS = {
         "Poliomielite."
       ],
 
-      "Manifestações clínicas": [
-        "Grande parte das infecções é assintomática.",
-        "Gastroenterite leve com diarreia aquosa pode ocorrer após infecção intestinal.",
-        "Febre, mal-estar e sintomas inespecíficos são frequentes na fase inicial.",
-        "Herpangina caracteriza-se por vesículas dolorosas na orofaringe.",
-        "A doença mão-pé-boca produz lesões vesiculares em mãos, pés e cavidade oral.",
-        "Meningite viral asséptica constitui uma das manifestações mais frequentes dos echovírus e coxsackievírus.",
-        "Miocardite e pericardite ocorrem principalmente por coxsackievírus B.",
-        "Encefalite, paralisia flácida aguda e poliomielite podem ocorrer em sorotipos neurotrópicos.",
+      "Manifestações clínicas e achados para suspeita diagnóstica": [
+        "Grande parte das infecções é assintomática ou autolimitada.",
+        "Podem ocorrer gastroenterite leve com diarreia aquosa, febre, mal-estar e sintomas inespecíficos.",
+        "Herpangina caracteriza-se por vesículas dolorosas na orofaringe, enquanto a doença mão-pé-boca produz lesões vesiculares em mãos, pés e cavidade oral.",
+        "Meningite viral asséptica, miocardite, pericardite, encefalite, paralisia flácida aguda e poliomielite podem ocorrer conforme o sorotipo viral.",
         "Exantemas virais são relativamente frequentes.",
-        "A maioria das infecções apresenta evolução autolimitada."
+        "A suspeita diagnóstica deve ser considerada diante de diarreia viral por transmissão fecal-oral, herpangina, doença mão-pé-boca, meningite viral, miocardite ou paralisia flácida aguda, especialmente em crianças, surtos em creches ou escolas e contatos epidemiológicos.",
+        "RT-PCR positivo para enterovírus ou líquor compatível com meningite viral reforçam a suspeita clínica."
       ],
 
-      "Achados para suspeita diagnóstica": [
-        "Diarreia viral por transmissão fecal-oral.",
-        "Herpangina.",
-        "Doença mão-pé-boca.",
-        "Meningite viral asséptica.",
-        "Miocardite viral.",
-        "Paralisia flácida aguda.",
-        "História de contato em surtos.",
-        "Criança frequentando creche ou escola.",
-        "RT-PCR positivo para enterovírus.",
-        "Líquor compatível com meningite viral."
-      ],
-
-      "Diagnóstico": [
+      "Diagnóstico e alterações laboratoriais": [
         "O diagnóstico baseia-se na associação entre quadro clínico, epidemiologia e métodos moleculares.",
-        "A RT-PCR constitui o principal método diagnóstico por apresentar elevada sensibilidade.",
-        "Amostras podem ser obtidas de fezes, secreções respiratórias, líquor ou sangue, conforme a manifestação clínica.",
+        "A RT-PCR constitui o principal método diagnóstico, podendo detectar RNA viral em fezes, secreções respiratórias, líquor ou sangue conforme a manifestação clínica.",
         "O isolamento viral em cultura permanece restrito principalmente à vigilância epidemiológica.",
         "Na poliomielite, a investigação inclui análise de fezes e vigilância dos casos de paralisia flácida aguda.",
-        "O diagnóstico definitivo depende da correlação entre a apresentação clínica e os resultados laboratoriais."
-      ],
-
-      "Achados histológicos": [
-        "Lise celular decorrente da replicação viral.",
-        "Inflamação inespecífica do epitélio intestinal.",
-        "Meningite linfocitária.",
-        "Miocardite linfocitária.",
-        "Necrose neuronal nos casos de poliomielite."
-      ],
-
-      "Lâminas clássicas": [
-        "Enterócitos infectados.",
-        "Miocardite viral linfocitária.",
-        "Meningite viral.",
-        "Destruição de neurônios motores na poliomielite."
-      ],
-
-      "Alterações laboratoriais": [
-        "RT-PCR positiva: identifica RNA viral em fezes, líquor, sangue ou secreções respiratórias.",
-        "Líquor com pleocitose linfocitária: compatível com meningite viral.",
-        "Leucocitose discreta: pode ocorrer na fase aguda.",
-        "Troponina elevada: sugere miocardite.",
-        "CK-MB elevada: pode acompanhar acometimento cardíaco.",
+        "Líquor com pleocitose linfocitária é compatível com meningite viral.",
+        "Leucocitose discreta pode ocorrer na fase aguda.",
+        "Troponina e CK-MB elevadas sugerem acometimento cardíaco por miocardite.",
         "As alterações laboratoriais variam conforme o órgão acometido."
+      ],
+
+      "Achados histológicos e lâminas clássicas": [
+        "Lise de enterócitos e inflamação inespecífica do epitélio intestinal.",
+        "Meningite linfocitária.",
+        "Miocardite viral linfocitária.",
+        "Destruição de neurônios motores e necrose neuronal nos casos de poliomielite."
       ],
 
       "Complicações": [
@@ -11586,7 +11308,7 @@ const DOENCAS = {
       "Resumo da resposta imune": [
         {
           "tipo": "imagem",
-          "src": "assets/Imuno_Virus_Citoplasmatico.png"
+          "src": "assets/Imuno_RNA_viral_02.png"
         }
       ],
 
@@ -11614,41 +11336,26 @@ const DOENCAS = {
         "A viremia facilita disseminação para órgãos-alvo antes da eliminação imunológica."
       ],
 
-      "Vigilância": [
+      "Vigilância, prevenção e controle": [
         "O saneamento básico e a vigilância da qualidade da água constituem importantes medidas de saúde pública.",
-        "Casos de paralisia flácida aguda são obrigatoriamente investigados para exclusão de poliomielite.",
-        "A vigilância ambiental pesquisa poliovírus em amostras de esgoto em diversas regiões.",
-        "A vigilância epidemiológica monitora surtos de enterovírus em creches, escolas e comunidades.",
-        "A caracterização molecular dos vírus auxilia na identificação de sorotipos circulantes e na detecção de cepas emergentes."
-      ],
-
-      "Prevenção e controle": [
-        "Saneamento básico e tratamento adequado da água reduzem a transmissão fecal-oral.",
-        "Lavagem frequente das mãos constitui uma das principais medidas preventivas.",
-        "Higienização adequada dos alimentos reduz a transmissão.",
-        "Desinfecção de superfícies e brinquedos diminui surtos em creches e escolas.",
+        "Casos de paralisia flácida aguda devem ser obrigatoriamente investigados para exclusão de poliomielite.",
+        "A vigilância ambiental pesquisa poliovírus em amostras de esgoto, enquanto a vigilância epidemiológica monitora surtos em creches, escolas e comunidades e identifica sorotipos circulantes e cepas emergentes.",
+        "Saneamento básico, tratamento adequado da água, lavagem frequente das mãos, higienização dos alimentos e desinfecção de superfícies reduzem a transmissão fecal-oral.",
         "Pacientes sintomáticos devem permanecer afastados de ambientes coletivos durante a fase aguda.",
         "A vacinação contra poliomielite constitui a principal medida preventiva específica contra o poliovírus.",
-        "A vigilância epidemiológica monitora casos de paralisia flácida aguda e circulação ambiental de poliovírus.",
         "Não existem vacinas disponíveis para a maioria dos demais enterovírus."
       ],
 
-      "Tratamento": [
+      "Tratamento e resistência medicamentosa": [
         "O tratamento é predominantemente de suporte.",
         "Reposição de líquidos e eletrólitos constitui a principal medida nas manifestações gastrointestinais.",
         "Antitérmicos e analgésicos aliviam os sintomas sistêmicos.",
-        "Pacientes com meningite viral geralmente necessitam apenas de suporte clínico.",
-        "Miocardite pode exigir internação e tratamento específico para insuficiência cardíaca.",
+        "Pacientes com meningite viral geralmente necessitam apenas de suporte clínico, enquanto miocardite pode exigir internação e tratamento específico para insuficiência cardíaca.",
         "Poliomielite requer suporte intensivo e reabilitação motora quando indicada.",
-        "Não existem antivirais específicos aprovados para uso rotineiro contra enterovírus."
+        "Não existem antivirais específicos aprovados para uso rotineiro contra enterovírus.",
+        "A resistência antiviral apresenta pouca relevância clínica, embora a elevada taxa de mutação dos vírus RNA favoreça o surgimento de variantes genéticas.",
+        "A prevenção permanece baseada principalmente na vacinação contra poliovírus, no saneamento básico e nas medidas de higiene."
       ],
-
-      "Resistência medicamentosa": [
-        "Não existe resistência antimicrobiana, pois trata-se de vírus.",
-        "Como não há antivirais específicos de uso rotineiro, a resistência antiviral apresenta pouca relevância clínica.",
-        "A elevada taxa de mutação dos vírus de RNA favorece o surgimento de variantes genéticas.",
-        "A prevenção permanece baseada principalmente na vacinação contra poliovírus, saneamento básico e medidas de higiene."
-      ]
   },
   
   "diferenciais": [
@@ -11686,7 +11393,7 @@ const DOENCAS = {
   },
   "rotavirus": {
     "nome": "Rotavírus",
-    "grupo": "Infecções Entéricas Virais",
+    "grupo": "Infecções Entéricas",
     "agenteCurto": "Rotavírus",
     "agente": "Rotavírus, pertencente à família Reoviridae, gênero Rotavirus. O grupo A é responsável pela maioria dos casos de gastroenterite grave em crianças. Possui genoma de RNA dupla fita segmentado em 11 segmentos e cápside tripla, sem envelope.",
     "transmissao": "Via fecal-oral, principalmente por contato interpessoal, mãos contaminadas, fômites, água e alimentos contaminados.",
@@ -11720,31 +11427,14 @@ const DOENCAS = {
       "A vacinação reduziu significativamente a incidência das formas graves e da mortalidade infantil associada à doença."
     ],
 
-    "Agente etiológico": [
-      "Rotavírus.",
-      "Família Reoviridae.",
-      "Gênero Rotavirus.",
-      "Principal agente: Rotavirus A (RVA)."
-    ],
-
-    "Características microbiológicas": [
-      "Família Reoviridae.",
-      "Gênero Rotavirus.",
-      "Vírus não envelopado.",
-      "RNA dupla fita (dsRNA).",
-      "Genoma segmentado em 11 segmentos.",
-      "Capsídeo triplo.",
-      "Replicação citoplasmática.",
-      "Elevada resistência ambiental devido à ausência de envelope.",
-      "Permanece viável por longos períodos em superfícies e fômites."
-    ],
-
-    "Estruturas importantes": [
-      "Capsídeo externo formado pelas proteínas VP4 e VP7, principais alvos dos anticorpos neutralizantes.",
-      "Proteína VP6, componente do capsídeo intermediário e utilizada na classificação dos grupos de rotavírus.",
-      "Proteína NSP4, que atua como enterotoxina viral.",
-      "RNA dupla fita segmentado em 11 segmentos, favorecendo rearranjos genéticos.",
-      "Viroplasmas citoplasmáticos, onde ocorre a replicação viral."
+    "Agente etiológico, características microbiológicas e estruturas importantes": [
+      "Rotavírus, pertencente à família Reoviridae e ao gênero Rotavirus, sendo o Rotavirus A (RVA) o principal agente das infecções humanas.",
+      "Vírus RNA dupla fita (dsRNA), não envelopado, com capsídeo triplo, genoma segmentado em 11 segmentos e replicação exclusivamente citoplasmática.",
+      "Apresenta elevada resistência ambiental devido à ausência de envelope, permanecendo viável por longos períodos em superfícies e fômites.",
+      "O capsídeo externo é formado pelas proteínas VP4 e VP7, principais alvos dos anticorpos neutralizantes.",
+      "A proteína VP6 compõe o capsídeo intermediário e é utilizada na classificação dos grupos de rotavírus.",
+      "A proteína NSP4 atua como enterotoxina viral, desempenhando papel central na diarreia secretora.",
+      "A replicação ocorre em viroplasmas citoplasmáticos, e o genoma segmentado favorece rearranjos genéticos."
     ],
 
     "Principais fatores de virulência": [
@@ -11775,26 +11465,14 @@ const DOENCAS = {
       "Imunossupressão aumenta a gravidade da infecção."
     ],
 
-    "Ciclo de vida": [
-      "O vírus é adquirido principalmente pela via fecal-oral.",
-      "Após a ingestão, resiste ao ambiente ácido do estômago.",
-      "Infecta enterócitos maduros das vilosidades do intestino delgado.",
-      "O RNA viral permanece no citoplasma, onde ocorre toda a replicação.",
-      "Novas partículas virais são produzidas em viroplasmas citoplasmáticos.",
-      "A lise dos enterócitos libera grande quantidade de vírions para o lúmen intestinal.",
-      "Os vírus são eliminados em altas concentrações nas fezes, permitindo transmissão para novos hospedeiros."
-    ],
-
-    "Patogênese": [
-      "A infecção inicia-se após ingestão do vírus pela via fecal-oral.",
-      "O vírus sobrevive ao ambiente ácido gástrico e alcança o intestino delgado.",
-      "Inicialmente infecta os enterócitos maduros das vilosidades intestinais.",
-      "A replicação viral provoca lise dos enterócitos.",
-      "Ocorre atrofia das vilosidades e hiperplasia compensatória das criptas.",
-      "A perda das dissacaridases reduz a absorção de carboidratos, favorecendo diarreia osmótica.",
+    "Ciclo de vida e patogênese": [
+      "O vírus é adquirido principalmente pela via fecal-oral, resistindo ao ambiente ácido do estômago.",
+      "Após atingir o intestino delgado, infecta enterócitos maduros das vilosidades, onde ocorre intensa replicação citoplasmática em viroplasmas.",
+      "A lise dos enterócitos libera grande quantidade de vírions para o lúmen intestinal, permitindo elevada eliminação viral nas fezes e transmissão para novos hospedeiros.",
+      "A destruição dos enterócitos provoca atrofia das vilosidades e hiperplasia compensatória das criptas.",
+      "A perda das dissacaridases da borda em escova reduz a absorção de carboidratos, favorecendo diarreia osmótica.",
       "A proteína NSP4 atua como enterotoxina, estimulando secreção de água e eletrólitos.",
-      "A combinação entre má absorção e hipersecreção resulta em diarreia aquosa intensa.",
-      "A perda importante de líquidos e eletrólitos pode evoluir para desidratação grave."
+      "A combinação entre má absorção e hipersecreção resulta em diarreia aquosa intensa, com importante perda de líquidos e eletrólitos, podendo evoluir para desidratação grave."
     ],
 
     "Órgãos e células afetados": [
@@ -11811,61 +11489,30 @@ const DOENCAS = {
       "Insuficiência renal pré-renal."
     ],
 
-    "Manifestações clínicas": [
-      "O período de incubação é de aproximadamente um a três dias.",
-      "A doença inicia-se abruptamente com vômitos intensos e febre.",
-      "Diarreia aquosa abundante surge poucas horas após os vômitos.",
-      "Dor abdominal e irritabilidade são frequentes em crianças pequenas.",
-      "Os episódios diarreicos podem persistir por três a oito dias.",
-      "Desidratação representa a principal manifestação clínica grave.",
-      "Casos graves podem evoluir com choque hipovolêmico, acidose metabólica e insuficiência renal pré-renal.",
-      "Adultos geralmente apresentam infecção assintomática ou doença mais branda."
+    "Manifestações clínicas e achados para suspeita diagnóstica": [
+      "Após incubação de um a três dias, a doença inicia-se abruptamente com vômitos intensos, febre e diarreia aquosa abundante.",
+      "Dor abdominal, irritabilidade e episódios diarreicos que persistem por três a oito dias são frequentes.",
+      "Desidratação representa a principal manifestação grave, podendo evoluir para choque hipovolêmico, acidose metabólica e insuficiência renal pré-renal.",
+      "Adultos geralmente apresentam infecção assintomática ou doença mais branda.",
+      "A suspeita diagnóstica deve ser considerada principalmente em lactentes e crianças menores de cinco anos com diarreia aquosa intensa, vômitos importantes e desidratação, especialmente durante surtos em creches ou enfermarias pediátricas, em crianças não vacinadas e na ausência de sangue nas fezes.",
+      "Detecção de antígeno fecal ou RT-PCR positiva reforçam a suspeita clínica."
     ],
 
-    "Achados para suspeita diagnóstica": [
-      "Diarreia aquosa intensa.",
-      "Vômitos importantes.",
-      "Desidratação em lactente ou criança pequena.",
-      "Criança menor de cinco anos.",
-      "Surto em creche ou enfermaria pediátrica.",
-      "Ausência de sangue nas fezes.",
-      "Teste de antígeno fecal positivo.",
-      "RT-PCR positiva para rotavírus.",
-      "História de não vacinação."
-    ],
-
-    "Diagnóstico": [
+    "Diagnóstico e alterações laboratoriais": [
       "O diagnóstico baseia-se na associação entre quadro clínico, epidemiologia e métodos laboratoriais.",
       "A detecção de antígeno viral nas fezes constitui o método mais utilizado na prática clínica.",
-      "A RT-PCR apresenta elevada sensibilidade e permite identificação dos genótipos virais.",
-      "Painéis moleculares para vírus entéricos possibilitam diagnóstico simultâneo de diversos agentes.",
+      "A RT-PCR apresenta elevada sensibilidade e permite identificar os genótipos virais, enquanto painéis moleculares possibilitam o diagnóstico simultâneo de diferentes vírus entéricos.",
       "Durante surtos típicos, o diagnóstico pode ser predominantemente clínico.",
-      "Exames laboratoriais adicionais são utilizados principalmente para avaliação do grau de desidratação e dos distúrbios hidroeletrolíticos."
+      "Exames laboratoriais são utilizados principalmente para avaliação do grau de desidratação e dos distúrbios hidroeletrolíticos.",
+      "Hipernatremia ou hiponatremia, hipocalemia, acidose metabólica, hemoconcentração e elevação de ureia e creatinina são alterações frequentes nos casos graves."
     ],
 
-    "Achados histológicos": [
+    "Achados histológicos e lâminas clássicas": [
       "Atrofia das vilosidades intestinais.",
-      "Destruição dos enterócitos maduros.",
+      "Destruição e degeneração dos enterócitos maduros.",
       "Hiperplasia compensatória das criptas intestinais.",
-      "Infiltrado inflamatório discreto da lâmina própria.",
-      "Redução das enzimas da borda em escova."
-    ],
-
-    "Lâminas clássicas": [
-      "Atrofia vilositária.",
-      "Enterócitos degenerados.",
-      "Hiperplasia das criptas.",
-      "Mucosa intestinal com infiltrado inflamatório discreto."
-    ],
-
-    "Alterações laboratoriais": [
-      "Antígeno fecal positivo: confirma infecção por rotavírus.",
-      "RT-PCR positiva: detecta RNA viral com elevada sensibilidade.",
-      "Hipernatremia ou hiponatremia: podem ocorrer conforme o tipo e o grau de desidratação.",
-      "Hipocalemia: resulta das perdas intestinais de potássio.",
-      "Acidose metabólica: decorre da perda de bicarbonato nas fezes.",
-      "Ureia e creatinina elevadas: sugerem insuficiência renal pré-renal por desidratação.",
-      "Hemoconcentração: indica importante perda de volume intravascular."
+      "Redução das enzimas da borda em escova.",
+      "Infiltrado inflamatório discreto da lâmina própria."
     ],
 
     "Complicações": [
@@ -11882,7 +11529,7 @@ const DOENCAS = {
     "Resumo da resposta imune": [
       {
         "tipo": "imagem",
-        "src": "assets/Imuno_Virus_Citoplasmatico.png"
+        "src": "assets/Imuno_RNA_viral_02.png"
       }
     ],
 
@@ -11909,39 +11556,23 @@ const DOENCAS = {
       "A rápida regeneração das criptas intestinais permite manutenção da replicação viral durante a fase aguda."
     ],
 
-    "Vigilância": [
-      "A vigilância epidemiológica monitora os genótipos circulantes e o impacto dos programas de vacinação.",
-      "Surtos em creches, hospitais e comunidades são investigados para identificação precoce de casos.",
+    "Vigilância, prevenção e controle": [
+      "A vigilância epidemiológica monitora os genótipos circulantes, investiga surtos e avalia o impacto dos programas de vacinação.",
       "O monitoramento molecular permite detectar mudanças na circulação dos diferentes genótipos de rotavírus.",
-      "A notificação auxilia na avaliação da carga da doença e da efetividade vacinal."
-    ],
-
-    "Prevenção e controle": [
-      "A vacinação infantil constitui a principal medida para prevenção das formas graves de gastroenterite por rotavírus.",
-      "No Brasil, a vacina contra rotavírus integra o Calendário Nacional de Vacinação.",
-      "Lavagem adequada das mãos reduz a transmissão fecal-oral.",
-      "Saneamento básico e tratamento da água diminuem a circulação viral.",
-      "Higienização de brinquedos, superfícies e utensílios reduz surtos em creches e hospitais.",
+      "A vacinação infantil constitui a principal medida preventiva e integra o Calendário Nacional de Vacinação no Brasil.",
+      "Lavagem adequada das mãos, saneamento básico, tratamento da água e higienização de brinquedos, superfícies e utensílios reduzem a transmissão fecal-oral.",
       "Pacientes com diarreia devem permanecer afastados de ambientes coletivos durante o período de maior eliminação viral.",
       "O aleitamento materno oferece proteção parcial nos primeiros meses de vida."
     ],
 
-    "Tratamento": [
+    "Tratamento e resistência medicamentosa": [
       "A reposição hídrica oral constitui a principal medida terapêutica na maioria dos casos.",
-      "Casos com desidratação grave necessitam hidratação intravenosa.",
-      "Correção dos distúrbios hidroeletrolíticos deve ser realizada conforme a gravidade clínica.",
+      "Casos com desidratação grave necessitam hidratação intravenosa e correção dos distúrbios hidroeletrolíticos.",
       "A manutenção da alimentação e do aleitamento materno é recomendada durante toda a doença.",
-      "A suplementação de zinco reduz a duração e a gravidade da diarreia em crianças, principalmente em populações com deficiência nutricional.",
-      "Antibióticos não possuem indicação por tratar-se de infecção viral.",
-      "Não existem antivirais específicos aprovados para tratamento do rotavírus."
+      "A suplementação de zinco pode reduzir a duração e a gravidade da diarreia em crianças, principalmente em populações com deficiência nutricional.",
+      "Antibióticos não possuem indicação por tratar-se de infecção viral, e não existem antivirais específicos aprovados para o rotavírus.",
+      "A resistência antiviral possui pouca relevância clínica, mantendo a vacinação e a terapia de reidratação como as principais estratégias para redução da morbimortalidade."
     ],
-
-    "Resistência medicamentosa": [
-      "Não existe resistência antimicrobiana, pois trata-se de um vírus.",
-      "Como não há antivirais específicos aprovados para uso rotineiro, a resistência antiviral possui pouca relevância clínica.",
-      "A principal estratégia de controle permanece baseada na vacinação e na terapia de reidratação.",
-      "O uso inadequado de antibióticos não oferece benefício e contribui para a seleção de bactérias resistentes."
-    ]
   },
   
   "diferenciais": [
@@ -11979,7 +11610,7 @@ const DOENCAS = {
   },
   "norovirus": {
     "nome": "Norovírus",
-    "grupo": "Infecções Entéricas Virais",
+    "grupo": "Infecções Entéricas",
     "agenteCurto": "Norovírus",
     "agente": "Norovírus, pertencente à família Caliciviridae, gênero Norovirus. É a principal causa de surtos de gastroenterite aguda em todas as faixas etárias e apresenta elevada infectividade.",
     "transmissao": "Via fecal-oral, contato interpessoal, alimentos e água contaminados, fômites e aerossóis produzidos durante episódios de vômito.",
@@ -12013,31 +11644,15 @@ const DOENCAS = {
         "Embora a doença seja geralmente autolimitada, pode causar desidratação importante em crianças pequenas, idosos e imunossuprimidos."
       ],
 
-      "Agente etiológico": [
-        "Norovírus, pertencente à família Caliciviridae.",
-        "Gênero Norovirus.",
-        "Os genogrupos GI, GII e GIV infectam humanos.",
-        "O genótipo GII.4 é responsável pela maioria dos surtos e pandemias recentes."
-      ],
-
-      "Características microbiológicas": [
-        "Família Caliciviridae.",
-        "Gênero Norovirus.",
-        "Vírus não envelopado.",
-        "RNA fita simples de sentido positivo (+ssRNA).",
-        "Capsídeo icosaédrico.",
-        "Replicação exclusivamente citoplasmática.",
-        "Alta resistência ambiental devido à ausência de envelope lipídico.",
-        "Baixa dose infectante, estimada entre 10 e 100 partículas virais.",
-        "Grande estabilidade em superfícies, alimentos e água contaminada."
-      ],
-
-      "Estruturas importantes": [
-        "Capsídeo formado principalmente pela proteína VP1, responsável pela ligação aos receptores celulares e principal alvo dos anticorpos neutralizantes.",
-        "Proteína VP2, que estabiliza o capsídeo viral.",
-        "RNA fita simples de sentido positivo que funciona diretamente como mRNA após a infecção.",
-        "Proteínas não estruturais envolvidas na replicação viral e na modulação da resposta imune.",
-        "Domínio P da proteína VP1, responsável pela ligação aos antígenos de grupo sanguíneo humano (HBGA)."
+      "Agente etiológico, características microbiológicas e estruturas importantes": [
+        "Norovírus, pertencente à família Caliciviridae e ao gênero Norovirus, sendo os genogrupos GI, GII e GIV capazes de infectar humanos; o genótipo GII.4 é responsável pela maioria dos surtos e pandemias recentes.",
+        "Vírus RNA fita simples de sentido positivo (+ssRNA), não envelopado, com capsídeo icosaédrico e replicação exclusivamente citoplasmática.",
+        "Apresenta elevada resistência ambiental devido à ausência de envelope, baixa dose infectante (cerca de 10 a 100 partículas virais) e grande estabilidade em superfícies, alimentos e água contaminada.",
+        "O RNA viral funciona diretamente como mRNA após a infecção.",
+        "O capsídeo é formado principalmente pela proteína VP1, responsável pela ligação aos receptores celulares e principal alvo dos anticorpos neutralizantes.",
+        "A proteína VP2 estabiliza o capsídeo viral.",
+        "O domínio P da proteína VP1 medeia a ligação aos antígenos de grupo sanguíneo humano (HBGA), facilitando a infecção dos enterócitos.",
+        "Proteínas não estruturais participam da replicação viral e da modulação da resposta imune."
       ],
 
       "Principais fatores de virulência": [
@@ -12069,25 +11684,14 @@ const DOENCAS = {
         "Instituições de longa permanência apresentam elevada vulnerabilidade."
       ],
 
-      "Ciclo de vida": [
-        "O vírus é adquirido principalmente pela via fecal-oral.",
-        "Após a ingestão, resiste ao ambiente ácido do estômago devido à ausência de envelope lipídico.",
-        "Infecta principalmente enterócitos do intestino delgado.",
-        "O RNA viral é liberado no citoplasma e atua diretamente como RNA mensageiro.",
-        "Ocorre tradução das proteínas virais, replicação do genoma e montagem de novos vírions no citoplasma.",
-        "As partículas virais são liberadas e eliminadas em grande quantidade nas fezes e no vômito.",
-        "A eliminação viral pode persistir por dias ou semanas após o desaparecimento dos sintomas."
-      ],
-
-      "Patogênese": [
-        "A infecção inicia-se após ingestão do vírus pela via fecal-oral.",
-        "O vírus resiste ao ambiente ácido gástrico e alcança o intestino delgado.",
-        "Inicialmente infecta os enterócitos maduros da mucosa intestinal.",
-        "A replicação viral provoca disfunção transitória da absorção intestinal.",
-        "Ocorre atrofia discreta das vilosidades e redução das enzimas da borda em escova.",
-        "A alteração funcional da mucosa leva à diarreia aquosa e aos vômitos intensos.",
-        "A perda de líquidos e eletrólitos pode evoluir para desidratação, especialmente em indivíduos vulneráveis.",
-        "Após eliminação viral ocorre rápida regeneração da mucosa intestinal."
+      "Ciclo de vida e patogênese": [
+        "O vírus é adquirido principalmente pela via fecal-oral, por água, alimentos, fômites ou contato interpessoal, resistindo ao ambiente ácido do estômago.",
+        "Após alcançar o intestino delgado, infecta principalmente enterócitos maduros, onde o RNA viral atua diretamente como mRNA e ocorre intensa replicação citoplasmática.",
+        "Novos vírions são produzidos e eliminados em grande quantidade nas fezes e no vômito, podendo a eliminação viral persistir por dias ou semanas após o desaparecimento dos sintomas.",
+        "A replicação viral provoca disfunção transitória da absorção intestinal, atrofia discreta das vilosidades e redução das enzimas da borda em escova.",
+        "A alteração funcional da mucosa resulta em diarreia aquosa e vômitos intensos.",
+        "A perda de líquidos e eletrólitos pode evoluir para desidratação, especialmente em crianças, idosos e imunossuprimidos.",
+        "Após a eliminação viral ocorre rápida regeneração da mucosa intestinal."
       ],
 
       "Órgãos e células afetados": [
@@ -12105,58 +11709,29 @@ const DOENCAS = {
         "Infecção prolongada em imunossuprimidos."
       ],
 
-      "Manifestações clínicas": [
-        "O período de incubação é curto, geralmente entre 12 e 48 horas.",
-        "O início é abrupto com náuseas e vômitos intensos.",
-        "Diarreia aquosa de curta duração acompanha a maioria dos casos.",
-        "Dor abdominal em cólica é frequente.",
-        "Febre baixa, cefaleia e mialgia podem ocorrer.",
-        "A doença costuma durar entre um e três dias.",
-        "Desidratação representa a principal complicação, principalmente em crianças, idosos e imunossuprimidos.",
-        "Pacientes imunossuprimidos podem apresentar infecção prolongada com eliminação viral persistente."
+      "Manifestações clínicas e achados para suspeita diagnóstica": [
+        "Após incubação de 12 a 48 horas, a doença inicia-se abruptamente com náuseas, vômitos intensos, diarreia aquosa e dor abdominal em cólica.",
+        "Febre baixa, cefaleia e mialgia podem acompanhar o quadro clínico.",
+        "A doença geralmente é autolimitada, com duração de um a três dias.",
+        "Desidratação representa a principal complicação, especialmente em crianças pequenas, idosos e imunossuprimidos, que podem apresentar infecção prolongada e eliminação viral persistente.",
+        "A suspeita diagnóstica deve ser considerada diante de gastroenterite aguda de início súbito, sem sangue nas fezes, especialmente durante surtos em restaurantes, hospitais, escolas, creches, hotéis ou navios de cruzeiro.",
+        "Alta taxa de transmissão entre contatos e RT-PCR positiva para norovírus reforçam a suspeita clínica."
       ],
 
-      "Achados para suspeita diagnóstica": [
-        "Início súbito de náuseas e vômitos intensos.",
-        "Diarreia aquosa de curta duração.",
-        "Incubação de 12 a 48 horas.",
-        "Surto em restaurantes, hospitais, escolas, creches ou navios de cruzeiro.",
-        "Alta taxa de transmissão entre contatos.",
-        "Ausência de sangue nas fezes.",
-        "RT-PCR positiva para norovírus.",
-        "Doença autolimitada com resolução em um a três dias."
-      ],
-
-      "Diagnóstico": [
+      "Diagnóstico e alterações laboratoriais": [
         "O diagnóstico baseia-se na associação entre quadro clínico, epidemiologia e métodos moleculares.",
         "A RT-PCR em amostras fecais constitui o método diagnóstico de maior sensibilidade.",
-        "Painéis moleculares para vírus entéricos permitem identificação simultânea de diversos agentes.",
-        "Durante surtos, o diagnóstico pode ser realizado principalmente com base na apresentação clínica e no contexto epidemiológico.",
-        "A investigação laboratorial é especialmente indicada em surtos, pacientes hospitalizados e imunossuprimidos.",
-        "O rastreamento epidemiológico auxilia na identificação da fonte de contaminação alimentar."
+        "Painéis moleculares para vírus entéricos permitem identificação simultânea de diferentes agentes.",
+        "Durante surtos, o diagnóstico pode ser predominantemente clínico, sendo a investigação laboratorial especialmente indicada em pacientes hospitalizados, imunossuprimidos e na investigação epidemiológica da fonte de contaminação.",
+        "Hemoconcentração, hipocalemia, acidose metabólica leve e elevação de ureia e creatinina podem ocorrer em casos com desidratação importante.",
+        "O hemograma geralmente permanece normal ou apresenta discreta leucocitose."
       ],
 
-      "Achados histológicos": [
+      "Achados histológicos e lâminas clássicas": [
         "Atrofia discreta das vilosidades intestinais.",
-        "Alargamento e hiperplasia leve das criptas.",
-        "Infiltrado inflamatório discreto da lâmina própria.",
-        "Alterações transitórias da mucosa intestinal.",
-        "Ausência de destruição extensa do epitélio intestinal."
-      ],
-
-      "Lâminas clássicas": [
-        "Atrofia discreta das vilosidades.",
         "Hiperplasia leve das criptas.",
-        "Inflamação inespecífica da mucosa intestinal."
-      ],
-
-      "Alterações laboratoriais": [
-        "RT-PCR positiva: confirma infecção por norovírus.",
-        "Hemoconcentração: indica desidratação importante.",
-        "Hipocalemia: decorre das perdas gastrointestinais.",
-        "Acidose metabólica leve: pode ocorrer nos casos mais graves.",
-        "Ureia e creatinina elevadas: sugerem insuficiência renal pré-renal por desidratação.",
-        "Hemograma geralmente normal ou com discreta leucocitose."
+        "Infiltrado inflamatório discreto da lâmina própria.",
+        "Alterações transitórias da mucosa intestinal, sem destruição extensa do epitélio."
       ],
 
       "Complicações": [
@@ -12172,7 +11747,7 @@ const DOENCAS = {
       "Resumo da resposta imune": [
         {
           "tipo": "imagem",
-          "src": "assets/Imuno_Virus_Citoplasmatico.png"
+          "src": "assets/Imuno_RNA_viral_02.png"
         }
       ],
 
@@ -12199,41 +11774,23 @@ const DOENCAS = {
         "A elevada estabilidade ambiental prolonga a sobrevivência do vírus em superfícies e alimentos."
       ],
 
-      "Vigilância": [
-        "A vigilância epidemiológica monitora surtos alimentares e institucionais causados por norovírus.",
-        "A investigação molecular permite identificar genótipos circulantes e detectar variantes emergentes.",
-        "A identificação rápida dos surtos permite adoção precoce de medidas de controle para reduzir a transmissão.",
-        "O monitoramento auxilia na investigação da fonte de contaminação de alimentos e água."
-      ],
-
-      "Prevenção e controle": [
-        "Lavagem frequente das mãos constitui a principal medida preventiva.",
-        "Higienização rigorosa de superfícies contaminadas reduz a transmissão indireta.",
-        "Manipuladores de alimentos sintomáticos devem ser afastados temporariamente das atividades.",
-        "Água potável e tratamento adequado de esgoto reduzem a transmissão fecal-oral.",
-        "Pacientes hospitalizados com gastroenterite devem permanecer em precaução de contato durante o período de transmissibilidade.",
-        "A desinfecção deve ser realizada preferencialmente com soluções à base de hipoclorito, devido à elevada resistência ambiental do vírus.",
-        "A vigilância epidemiológica permite identificar surtos precocemente e interromper cadeias de transmissão.",
+      "Vigilância, prevenção e controle": [
+        "A vigilância epidemiológica monitora surtos alimentares e institucionais, identifica genótipos circulantes e detecta variantes emergentes.",
+        "A identificação precoce dos surtos permite investigar fontes de contaminação e interromper cadeias de transmissão.",
+        "Lavagem frequente das mãos, água potável, tratamento adequado de esgoto e higienização rigorosa de superfícies constituem as principais medidas preventivas.",
+        "Manipuladores de alimentos sintomáticos devem ser afastados temporariamente das atividades, e pacientes hospitalizados devem permanecer em precaução de contato durante o período de transmissibilidade.",
+        "A desinfecção deve ser realizada preferencialmente com soluções à base de hipoclorito devido à elevada resistência ambiental do vírus.",
         "Não existe vacina licenciada para uso rotineiro contra o norovírus."
       ],
 
-      "Tratamento": [
-        "O tratamento é exclusivamente de suporte.",
-        "Reposição hídrica oral constitui a principal medida terapêutica.",
-        "Casos com desidratação importante necessitam hidratação intravenosa.",
-        "Correção dos distúrbios hidroeletrolíticos deve ser realizada conforme a gravidade clínica.",
-        "A manutenção da alimentação habitual é recomendada após melhora dos vômitos.",
-        "Antieméticos podem ser utilizados em pacientes selecionados para facilitar a hidratação.",
-        "Antibióticos não possuem indicação por tratar-se de infecção viral.",
-        "Não existem antivirais específicos aprovados para tratamento do norovírus."
+      "Tratamento e resistência medicamentosa": [
+        "O tratamento é exclusivamente de suporte, baseado principalmente em reposição hídrica oral.",
+        "Casos com desidratação importante necessitam hidratação intravenosa e correção dos distúrbios hidroeletrolíticos.",
+        "A manutenção da alimentação habitual após melhora dos vômitos é recomendada, e antieméticos podem ser utilizados em pacientes selecionados para facilitar a hidratação.",
+        "Antibióticos não possuem indicação por tratar-se de infecção viral, e não existem antivirais específicos aprovados para o norovírus.",
+        "A resistência antiviral possui pouca relevância clínica atualmente, porém a elevada variabilidade genética representa um importante desafio para o desenvolvimento de vacinas e antivirais eficazes.",
+        "As principais estratégias para redução da morbimortalidade permanecem baseadas na terapia de reidratação, nas medidas de higiene e no controle precoce dos surtos."
       ],
-
-      "Resistência medicamentosa": [
-        "Não existe resistência antimicrobiana por tratar-se de um vírus.",
-        "Como não há antivirais específicos aprovados, a resistência antiviral apresenta pouca relevância clínica atualmente.",
-        "A elevada variabilidade genética do vírus representa o principal desafio para o desenvolvimento de vacinas e antivirais eficazes.",
-        "A principal estratégia de controle permanece baseada em medidas de higiene, controle de surtos e terapia de reidratação."
-      ]
   },
   
   "diferenciais": [
@@ -12271,7 +11828,7 @@ const DOENCAS = {
   },
   "salmonella": {
     "nome": "Salmonella",
-    "grupo": "Infecções Entéricas Bacterianas",
+    "grupo": "Infecções Entéricas",
     "agenteCurto": "Salmonella spp.",
     "agente": "Bacilos Gram-negativos da família Enterobacteriaceae, atualmente classificados no gênero Salmonella. As espécies de maior importância clínica são Salmonella enterica (com destaque para os sorovares Typhi, Paratyphi e Enteritidis, Typhimurium, entre outros) e Salmonella bongori.",
     "transmissao": "Via fecal-oral por ingestão de alimentos ou água contaminados, especialmente ovos, aves, carnes, leite não pasteurizado e contato com animais infectados.",
@@ -12305,31 +11862,20 @@ const DOENCAS = {
         "A capacidade de sobreviver e multiplicar-se no interior dos macrófagos é uma das principais características responsáveis pela disseminação sistêmica e pela persistência da infecção."
       ],
 
-      "Agente etiológico": [
-        "Bacilos Gram-negativos pertencentes ao gênero Salmonella.",
-        "A espécie de maior importância médica é Salmonella enterica.",
-        "Os principais sorovares incluem Salmonella Typhi, Salmonella Paratyphi, Salmonella Enteritidis e Salmonella Typhimurium.",
-        "Salmonella Typhi e Paratyphi são restritas ao homem, enquanto os sorovares não tifoídicos possuem diversos reservatórios animais."
-      ],
-
-      "Características microbiológicas": [
-        "Bacilo Gram-negativo.",
-        "Família Enterobacteriaceae.",
-        "Anaeróbio facultativo.",
-        "Móvel por flagelos perítricos.",
-        "Não fermenta lactose.",
-        "Produz H₂S na maioria dos sorovares.",
-        "Oxidase negativa.",
-        "Catalase positiva.",
-        "Bactéria intracelular facultativa capaz de sobreviver e multiplicar-se em macrófagos."
-      ],
-
-      "Estruturas importantes": [
-        "Lipopolissacarídeo (LPS), responsável pela intensa resposta inflamatória e endotoxemia.",
-        "Flagelos perítricos, importantes para motilidade, invasão e ativação do TLR5.",
-        "Sistema de secreção tipo III codificado pelas ilhas de patogenicidade SPI-1 e SPI-2.",
-        "Cápsula Vi presente em Salmonella Typhi, responsável por reduzir a fagocitose e a ativação do complemento.",
-        "Fímbrias e adesinas que facilitam a colonização da mucosa intestinal."
+      "Agente etiológico, características microbiológicas e estruturas importantes": [
+        "Bacilos Gram-negativos pertencentes ao gênero Salmonella, sendo Salmonella enterica a espécie de maior importância médica.",
+        "Os principais sorovares incluem Salmonella Typhi, Salmonella Paratyphi, Salmonella Enteritidis e Salmonella Typhimurium; Typhi e Paratyphi são restritas ao homem, enquanto os sorovares não tifoídicos possuem diversos reservatórios animais.",
+        "Bactéria da família Enterobacteriaceae, anaeróbia facultativa, móvel por flagelos perítricos, não fermentadora de lactose, oxidase negativa, catalase positiva e produtora de H₂S na maioria dos sorovares.",
+        "É uma bactéria intracelular facultativa, capaz de sobreviver e multiplicar-se no interior dos macrófagos.",
+        "O lipopolissacarídeo (LPS) desencadeia intensa resposta inflamatória e endotoxemia.",
+        "Os flagelos perítricos promovem motilidade, invasão e ativação do TLR5.",
+        "O sistema de secreção tipo III codificado pelas ilhas de patogenicidade SPI-1 e SPI-2 permite invasão celular e sobrevivência intracelular.",
+        "A cápsula Vi, presente em Salmonella Typhi, reduz a fagocitose e a ativação do complemento.",
+        "Fímbrias e adesinas facilitam a colonização da mucosa intestinal.",
+        {
+          "tipo": "imagem",
+          "src": "assets/Gram_Positivo_Negativo.png"
+        }
       ],
 
       "Principais fatores de virulência": [
@@ -12344,7 +11890,6 @@ const DOENCAS = {
       "Formas de infecção": [
         "A transmissão ocorre principalmente pela ingestão de alimentos ou água contaminados por fezes humanas ou animais.",
         "Ovos, aves, carnes mal cozidas e leite não pasteurizado constituem importantes fontes de infecção.",
-        "O contato com répteis também representa importante fonte de transmissão, principalmente em crianças.",
         "Após atravessar o estômago, a bactéria invade enterócitos e células M das placas de Peyer, podendo permanecer restrita ao intestino ou disseminar-se sistemicamente conforme o sorovar."
       ],
 
@@ -12360,25 +11905,14 @@ const DOENCAS = {
         "Viagens para áreas endêmicas aumentam o risco de febre tifoide."
       ],
 
-      "Ciclo de vida": [
+      "Ciclo de vida e patogênese": [
         "A bactéria é adquirida principalmente pela ingestão de alimentos ou água contaminados.",
-        "Após atravessar o estômago, alcança o intestino delgado e invade enterócitos e células M das placas de Peyer utilizando o sistema de secreção tipo III (SPI-1).",
-        "Em seguida é fagocitada por macrófagos, nos quais sobrevive e se multiplica graças ao sistema SPI-2.",
-        "Os macrófagos disseminam a bactéria para linfonodos mesentéricos e corrente sanguínea.",
-        "Nos sorovares não tifoídicos, a infecção permanece predominantemente intestinal, produzindo gastroenterite.",
-        "Na febre tifoide ocorre bacteremia, disseminação para fígado, baço, medula óssea e vesícula biliar.",
-        "A colonização da vesícula biliar permite eliminação prolongada nas fezes e desenvolvimento do estado de portador crônico."
-      ],
-
-      "Patogênese": [
-        "A infecção inicia-se após ingestão da bactéria.",
-        "Salmonella sobrevive ao ambiente gástrico e alcança o intestino delgado.",
-        "A bactéria invade enterócitos e células M das placas de Peyer utilizando o sistema de secreção tipo III.",
+        "Após sobreviver ao ambiente gástrico, alcança o intestino delgado e invade enterócitos e células M das placas de Peyer utilizando o sistema de secreção tipo III SPI-1.",
         "A invasão desencadeia intensa resposta inflamatória intestinal com recrutamento de neutrófilos.",
-        "Após fagocitose, Salmonella sobrevive e multiplica-se no interior dos macrófagos.",
-        "Nos sorovares não tifoídicos predomina gastroenterite inflamatória autolimitada.",
-        "Salmonella Typhi dissemina-se por via hematogênica para órgãos do sistema fagocítico mononuclear.",
-        "A colonização da vesícula biliar favorece bacteremia recorrente, eliminação fecal prolongada e estabelecimento do estado de portador crônico."
+        "Após a fagocitose, Salmonella sobrevive e multiplica-se no interior dos macrófagos graças ao sistema SPI-2, disseminando-se para linfonodos mesentéricos e corrente sanguínea.",
+        "Nos sorovares não tifoídicos, a infecção permanece predominantemente intestinal, produzindo gastroenterite inflamatória autolimitada.",
+        "Na febre tifoide ocorre bacteremia com disseminação para fígado, baço, medula óssea e vesícula biliar.",
+        "A colonização da vesícula biliar favorece eliminação fecal prolongada, bacteremia recorrente e estabelecimento do estado de portador crônico."
       ],
 
       "Órgãos e células afetados": [
@@ -12400,64 +11934,32 @@ const DOENCAS = {
         "Portador crônico da vesícula biliar."
       ],
 
-      "Manifestações clínicas": [
+      "Manifestações clínicas e achados para suspeita diagnóstica": [
         "As manifestações clínicas variam conforme o sorovar e o estado imunológico do hospedeiro.",
-        "Salmonelose não tifoídica: febre, diarreia, náuseas, vômitos e dor abdominal iniciando geralmente entre 6 e 72 horas após a ingestão.",
-        "As fezes podem conter muco e, ocasionalmente, sangue.",
+        "Na salmonelose não tifoídica predominam febre, diarreia, náuseas, vômitos e dor abdominal, geralmente iniciando entre 6 e 72 horas após a ingestão, podendo as fezes conter muco e ocasionalmente sangue.",
         "A gastroenterite costuma ser autolimitada, com duração de quatro a sete dias.",
-        "Febre tifoide: febre alta prolongada, cefaleia, mal-estar, dor abdominal e constipação inicial seguida de diarreia em parte dos pacientes.",
-        "Roséolas tíficas podem surgir no tronco durante a segunda semana da doença.",
-        "Hepatoesplenomegalia e bradicardia relativa (sinal de Faget) podem ocorrer na febre tifoide.",
-        "Pacientes imunossuprimidos apresentam maior risco de bacteremia, sepse e infecções focais."
+        "Na febre tifoide ocorre febre alta prolongada, cefaleia, mal-estar, dor abdominal, constipação inicial seguida de diarreia em parte dos pacientes, roséolas tíficas, hepatoesplenomegalia e bradicardia relativa (sinal de Faget).",
+        "Pacientes imunossuprimidos apresentam maior risco de bacteremia, sepse e infecções focais.",
+        "A suspeita diagnóstica deve ser considerada diante de diarreia após ingestão de ovos, aves ou outros alimentos contaminados, contato com répteis, viagem para áreas endêmicas de febre tifoide, hemocultura ou coprocultura positivas e sinais clínicos compatíveis."
       ],
 
-      "Achados para suspeita diagnóstica": [
-        "Diarreia após ingestão de ovos, aves ou outros alimentos contaminados.",
-        "Febre alta persistente.",
-        "Dor abdominal importante.",
-        "Coprocultura positiva.",
-        "Hemocultura positiva.",
-        "Roséolas tíficas.",
-        "Bradicardia relativa (sinal de Faget).",
-        "Hepatoesplenomegalia.",
-        "Contato com répteis.",
-        "Viagem para área endêmica de febre tifoide."
-      ],
-
-      "Diagnóstico": [
+      "Diagnóstico e alterações laboratoriais": [
         "O diagnóstico baseia-se na associação entre quadro clínico, epidemiologia e métodos microbiológicos.",
         "A coprocultura constitui o principal exame para confirmação da salmonelose não tifoídica.",
-        "Na febre tifoide, a hemocultura apresenta maior sensibilidade durante a primeira semana da doença.",
-        "A mielocultura representa o método diagnóstico de maior sensibilidade para febre tifoide.",
+        "Na febre tifoide, a hemocultura apresenta maior sensibilidade durante a primeira semana da doença, enquanto a mielocultura é o método diagnóstico mais sensível.",
         "A PCR pode ser utilizada em laboratórios especializados para identificação rápida da bactéria.",
         "O teste de Widal possui baixa especificidade e atualmente apresenta uso limitado.",
-        "A identificação do sorovar e o antibiograma auxiliam na vigilância epidemiológica e na escolha do tratamento."
+        "A identificação do sorovar e o antibiograma auxiliam na vigilância epidemiológica e na escolha do tratamento.",
+        "Leucocitose é comum na gastroenterite não tifoídica, enquanto leucopenia pode ocorrer na febre tifoide.",
+        "PCR e VHS elevados refletem inflamação sistêmica, e discreta elevação das transaminases pode acompanhar a febre tifoide."
       ],
 
-      "Achados histológicos": [
-        "Enterocolite aguda.",
-        "Hiperplasia das placas de Peyer.",
-        "Necrose das placas de Peyer na febre tifoide.",
+      "Achados histológicos e lâminas clássicas": [
+        "Enterocolite aguda com infiltrado inflamatório predominantemente neutrofílico.",
+        "Hiperplasia e necrose das placas de Peyer na febre tifoide.",
         "Úlceras intestinais longitudinais.",
-        "Infiltrado inflamatório predominantemente neutrofílico.",
-        "Macrófagos contendo bactérias."
-      ],
-
-      "Lâminas clássicas": [
-        "Placas de Peyer ulceradas.",
-        "Necrose intestinal.",
         "Macrófagos contendo Salmonella.",
-        "Enterocolite aguda."
-      ],
-
-      "Alterações laboratoriais": [
-        "Coprocultura positiva: confirma salmonelose entérica.",
-        "Hemocultura positiva: frequente na primeira semana da febre tifoide.",
-        "Mielocultura positiva: exame de maior sensibilidade para febre tifoide.",
-        "Leucocitose: comum na gastroenterite não tifoídica.",
-        "Leucopenia: pode ocorrer na febre tifoide.",
-        "PCR e VHS elevados: refletem inflamação sistêmica.",
-        "Elevação discreta das transaminases: pode acompanhar a febre tifoide."
+        "Necrose intestinal nos casos graves."
       ],
 
       "Complicações": [
@@ -12477,7 +11979,7 @@ const DOENCAS = {
       "Resumo da resposta imune": [
         {
           "tipo": "imagem",
-          "src": "assets/Imuno_Bacteria_Intracelular.png"
+          "src": "assets/Imuno_Bacilo_Gram_Negatimo.png"
         }
       ],
 
@@ -12505,40 +12007,24 @@ const DOENCAS = {
         "Mecanismos de resistência ao estresse oxidativo aumentam a sobrevivência bacteriana durante a fagocitose."
       ],
 
-      "Vigilância": [
-        "A salmonelose faz parte da vigilância epidemiológica de surtos alimentares.",
-        "A identificação do sorovar auxilia na investigação epidemiológica e no rastreamento das fontes de infecção.",
-        "A vigilância monitora a ocorrência de febre tifoide, surtos alimentares e perfis de resistência antimicrobiana.",
-        "Portadores crônicos de Salmonella Typhi devem ser identificados, principalmente quando manipulam alimentos."
-      ],
-
-      "Prevenção e controle": [
-        "O cozimento adequado de carnes, aves e ovos reduz significativamente o risco de infecção.",
-        "Leite deve ser consumido apenas quando pasteurizado.",
-        "Higienização adequada das mãos e dos alimentos interrompe a transmissão fecal-oral.",
-        "Saneamento básico e água tratada são fundamentais para prevenção da febre tifoide.",
-        "Evitar contaminação cruzada entre alimentos crus e preparados reduz surtos alimentares.",
+      "Vigilância, prevenção e controle": [
+        "A salmonelose integra a vigilância epidemiológica dos surtos alimentares e da febre tifoide.",
+        "A identificação do sorovar, o monitoramento da resistência antimicrobiana e a investigação de portadores crônicos de Salmonella Typhi auxiliam no rastreamento das fontes de infecção.",
+        "O cozimento adequado de carnes, aves e ovos, o consumo de leite pasteurizado, a higiene das mãos e dos alimentos, o saneamento básico e a água tratada constituem as principais medidas preventivas.",
+        "Evitar contaminação cruzada entre alimentos crus e preparados reduz a ocorrência de surtos.",
         "Portadores crônicos de Salmonella Typhi devem ser identificados e tratados quando possível.",
-        "Existem vacinas contra febre tifoide indicadas para grupos de risco e viajantes para áreas endêmicas.",
-        "A vigilância epidemiológica monitora surtos alimentares e resistência antimicrobiana."
+        "Vacinas contra febre tifoide são indicadas para grupos de risco e viajantes para áreas endêmicas."
       ],
 
-      "Tratamento": [
+      "Tratamento e resistência medicamentosa": [
         "A gastroenterite não complicada geralmente requer apenas hidratação e reposição hidroeletrolítica.",
         "Antibióticos não são indicados rotineiramente na salmonelose não tifoídica, pois podem prolongar o estado de portador.",
         "Pacientes com doença grave, extremos de idade, imunossupressão ou bacteremia devem receber antibioticoterapia.",
         "Na febre tifoide, ceftriaxona, azitromicina ou fluoroquinolonas podem ser utilizadas conforme o perfil local de resistência.",
-        "Casos graves podem necessitar de internação, suporte intensivo e tratamento das complicações.",
-        "Portadores crônicos podem necessitar antibioticoterapia prolongada e, em casos selecionados, colecistectomia."
-      ],
-
-      "Resistência medicamentosa": [
-        "A resistência ocorre principalmente por aquisição de plasmídios e mutações cromossômicas.",
-        "Cepas multirresistentes apresentam resistência à ampicilina, cloranfenicol e sulfametoxazol-trimetoprim.",
-        "Há aumento mundial da resistência às fluoroquinolonas e às cefalosporinas de terceira geração.",
-        "A produção de β-lactamases de espectro estendido (ESBL) reduz a eficácia de diversos β-lactâmicos.",
+        "Casos graves podem necessitar de internação, suporte intensivo e tratamento das complicações, enquanto portadores crônicos podem requerer antibioticoterapia prolongada e, em casos selecionados, colecistectomia.",
+        "A resistência antimicrobiana ocorre principalmente por plasmídios e mutações cromossômicas, incluindo cepas multirresistentes, resistência crescente às fluoroquinolonas, cefalosporinas de terceira geração e produção de β-lactamases de espectro estendido (ESBL).",
         "O tratamento deve ser orientado pelo antibiograma sempre que possível devido ao aumento da resistência antimicrobiana."
-      ]
+      ],
   },
   
   "diferenciais": [
@@ -12576,7 +12062,7 @@ const DOENCAS = {
   },
   "shigella": {
     "nome": "Shigella",
-    "grupo": "Infecções Entéricas Bacterianas",
+    "grupo": "Infecções Entéricas",
     "agenteCurto": "Shigella spp.",
     "agente": "Bacilos Gram-negativos da família Enterobacteriaceae, gênero Shigella. As espécies de importância médica são Shigella dysenteriae, S. flexneri, S. sonnei e S. boydii. S. dysenteriae tipo 1 produz a toxina de Shiga e está associada às formas mais graves.",
     "transmissao": "Via fecal-oral por contato pessoa a pessoa, alimentos, água e fômites contaminados. Apresenta dose infectante extremamente baixa, favorecendo surtos.",
@@ -12610,31 +12096,15 @@ const DOENCAS = {
         "Apresenta elevada transmissibilidade devido à baixíssima dose infectante necessária para causar doença."
       ],
 
-      "Agente etiológico": [
-        "Bactérias do gênero Shigella.",
-        "Bacilos Gram-negativos pertencentes à família Enterobacteriaceae.",
-        "As principais espécies são Shigella dysenteriae, Shigella flexneri, Shigella sonnei e Shigella boydii.",
-        "Shigella dysenteriae tipo 1 destaca-se pela produção da toxina de Shiga e maior gravidade clínica."
-      ],
-
-      "Características microbiológicas": [
-        "Bacilo Gram-negativo.",
-        "Família Enterobacteriaceae.",
-        "Anaeróbio facultativo.",
-        "Não fermenta lactose (S. sonnei fermenta lentamente).",
-        "Não produz H₂S.",
-        "Oxidase negativa.",
-        "Catalase positiva (exceto S. dysenteriae tipo 1).",
-        "Imóvel (não possui flagelos).",
-        "Bactéria intracelular facultativa."
-      ],
-
-      "Estruturas importantes": [
-        "Sistema de secreção tipo III (T3SS), responsável pela invasão das células da mucosa intestinal.",
-        "Lipopolissacarídeo (LPS), importante na resposta inflamatória e endotoxemia.",
-        "Proteínas Ipa (Invasion plasmid antigens), que promovem invasão celular e apoptose de macrófagos.",
-        "Proteína IcsA (VirG), responsável pela polimerização de actina e disseminação célula a célula.",
-        "Toxina de Shiga, produzida por S. dysenteriae tipo 1."
+      "Agente etiológico, características microbiológicas e estruturas importantes": [
+        "Bactérias do gênero Shigella, bacilos Gram-negativos pertencentes à família Enterobacteriaceae.",
+        "As principais espécies são Shigella dysenteriae, Shigella flexneri, Shigella sonnei e Shigella boydii, sendo S. dysenteriae tipo 1 a mais grave devido à produção da toxina de Shiga.",
+        "Bactéria anaeróbia facultativa, não fermentadora de lactose (S. sonnei fermenta lentamente), não produtora de H₂S, oxidase negativa, catalase positiva (exceto S. dysenteriae tipo 1), imóvel e intracelular facultativa.",
+        "O sistema de secreção tipo III (T3SS) permite a invasão das células da mucosa intestinal.",
+        "O lipopolissacarídeo (LPS) desencadeia intensa resposta inflamatória.",
+        "As proteínas Ipa promovem invasão celular e apoptose de macrófagos.",
+        "A proteína IcsA (VirG) promove polimerização de actina e disseminação direta entre células.",
+        "A toxina de Shiga, produzida por S. dysenteriae tipo 1, inibe a síntese proteica e está associada à síndrome hemolítico-urêmica."
       ],
 
       "Principais fatores de virulência": [
@@ -12666,26 +12136,14 @@ const DOENCAS = {
         "Transmissão pessoa a pessoa extremamente eficiente."
       ],
 
-      "Ciclo de vida": [
-        "A bactéria é adquirida principalmente pela via fecal-oral.",
-        "Após a ingestão, resiste ao ambiente ácido do estômago.",
-        "Alcança o cólon e invade inicialmente as células M das placas de Peyer por meio do sistema de secreção tipo III.",
-        "Após ser fagocitada, induz apoptose dos macrófagos e é liberada novamente na mucosa.",
-        "Invade os enterócitos pelo polo basolateral.",
-        "Multiplica-se no citoplasma das células epiteliais.",
-        "Dissemina-se diretamente para células vizinhas utilizando polimerização de actina.",
-        "É eliminada nas fezes, permitindo transmissão para novos hospedeiros."
-      ],
-
-      "Patogênese": [
-        "A infecção inicia-se após ingestão da bactéria.",
-        "Shigella resiste ao ambiente ácido gástrico e alcança o cólon.",
-        "Invade células M das placas de Peyer utilizando o sistema de secreção tipo III.",
-        "Os macrófagos fagocitam as bactérias, porém sofrem apoptose induzida pela própria Shigella.",
-        "As bactérias invadem os enterócitos pelo polo basolateral e multiplicam-se intracelularmente.",
-        "A disseminação célula a célula ocorre por polimerização de actina, evitando exposição ao meio extracelular.",
-        "Desenvolve-se intensa resposta inflamatória neutrofílica com ulceração da mucosa colônica.",
-        "Na infecção por S. dysenteriae tipo 1, a toxina de Shiga intensifica a lesão tecidual e pode desencadear síndrome hemolítico-urêmica."
+      "Ciclo de vida e patogênese": [
+        "A bactéria é adquirida principalmente pela via fecal-oral e resiste ao ambiente ácido do estômago.",
+        "Após alcançar o cólon, invade inicialmente as células M das placas de Peyer utilizando o sistema de secreção tipo III.",
+        "Após ser fagocitada, induz apoptose dos macrófagos e é liberada novamente na mucosa intestinal.",
+        "Invade os enterócitos pelo polo basolateral, multiplica-se no citoplasma e dissemina-se diretamente para células vizinhas por polimerização de actina mediada pela proteína IcsA.",
+        "A intensa resposta inflamatória neutrofílica provoca ulceração da mucosa colônica, criptite e formação de microabscessos.",
+        "Na infecção por S. dysenteriae tipo 1, a toxina de Shiga intensifica a lesão tecidual e pode desencadear síndrome hemolítico-urêmica.",
+        "A bactéria é eliminada nas fezes, permitindo transmissão para novos hospedeiros."
       ],
 
       "Órgãos e células afetados": [
@@ -12703,63 +12161,29 @@ const DOENCAS = {
         "Artrite reativa."
       ],
 
-      "Manifestações clínicas": [
-        "O período de incubação varia de um a três dias.",
-        "A doença inicia-se com febre, mal-estar, cólicas abdominais e diarreia aquosa.",
+      "Manifestações clínicas e achados para suspeita diagnóstica": [
+        "Após incubação de um a três dias, a doença inicia-se com febre, mal-estar, cólicas abdominais e diarreia aquosa.",
         "Com a progressão da infecção surgem fezes com muco e sangue, caracterizando disenteria.",
-        "Tenesmo e urgência evacuatória são manifestações típicas do acometimento do reto.",
-        "Dor abdominal intensa resulta da colite inflamatória.",
-        "Náuseas e vômitos podem ocorrer, principalmente em crianças.",
-        "Convulsões febris podem surgir em crianças pequenas, mesmo sem acometimento direto do sistema nervoso central.",
+        "Tenesmo, urgência evacuatória e dor abdominal intensa são manifestações típicas da colite inflamatória.",
+        "Náuseas, vômitos e convulsões febris podem ocorrer, principalmente em crianças.",
+        "A suspeita diagnóstica deve ser considerada diante de disenteria com sangue e muco nas fezes, leucócitos fecais, contato com casos semelhantes, surtos em creches ou instituições fechadas, baixíssima dose infectante e coprocultura ou PCR positivas para Shigella.",
         "A doença geralmente é autolimitada, porém pode evoluir com complicações em crianças, idosos e imunossuprimidos."
       ],
 
-      "Achados para suspeita diagnóstica": [
-        "Disenteria com sangue e muco nas fezes.",
-        "Tenesmo.",
-        "Febre.",
-        "Dor abdominal intensa.",
-        "Leucócitos fecais.",
-        "Contato com caso semelhante.",
-        "Surto em creches ou instituições fechadas.",
-        "Baixíssima dose infectante.",
-        "Coprocultura positiva.",
-        "PCR positiva para Shigella."
-      ],
-
-      "Diagnóstico": [
+      "Diagnóstico e alterações laboratoriais": [
         "O diagnóstico baseia-se na associação entre quadro clínico, epidemiologia e métodos microbiológicos.",
-        "A coprocultura constitui o exame padrão para confirmação diagnóstica.",
+        "A coprocultura constitui o exame padrão para confirmação diagnóstica, permitindo identificação da espécie e realização do antibiograma.",
         "Painéis moleculares por PCR apresentam elevada sensibilidade e rapidez.",
         "A pesquisa de leucócitos e hemácias nas fezes sugere diarreia inflamatória.",
-        "A coprocultura permite identificação da espécie e realização do antibiograma.",
-        "O diagnóstico definitivo depende da correlação entre quadro clínico, dados epidemiológicos e resultados laboratoriais."
-      ],
-
-      "Achados histológicos": [
-        "Colite ulcerativa aguda.",
-        "Necrose superficial da mucosa colônica.",
-        "Microabscessos nas criptas.",
-        "Criptite neutrofílica.",
-        "Infiltrado inflamatório neutrofílico intenso.",
-        "Ulceração da mucosa colônica."
-      ],
-
-      "Lâminas clássicas": [
-        "Colite ulcerada.",
-        "Criptite neutrofílica.",
-        "Microabscessos de criptas.",
-        "Necrose superficial da mucosa."
-      ],
-
-      "Alterações laboratoriais": [
-        "Coprocultura positiva: confirma infecção por Shigella.",
-        "PCR positiva: identifica rapidamente o agente etiológico.",
-        "Leucócitos fecais: refletem intensa inflamação intestinal.",
-        "Hemácias nas fezes: decorrem da ulceração da mucosa colônica.",
-        "Leucocitose: frequente nas formas moderadas e graves.",
-        "PCR e VHS elevados: indicam resposta inflamatória sistêmica.",
+        "Leucocitose, PCR e VHS elevados refletem a resposta inflamatória sistêmica.",
         "Na síndrome hemolítico-urêmica podem ocorrer anemia hemolítica, trombocitopenia e elevação da creatinina."
+      ],
+
+      "Achados histológicos e lâminas clássicas": [
+        "Colite ulcerativa aguda com ulceração e necrose superficial da mucosa colônica.",
+        "Criptite neutrofílica e microabscessos nas criptas.",
+        "Infiltrado inflamatório neutrofílico intenso.",
+        "Necrose superficial da mucosa nos casos graves."
       ],
 
       "Complicações": [
@@ -12778,7 +12202,7 @@ const DOENCAS = {
       "Resumo da resposta imune": [
         {
           "tipo": "imagem",
-          "src": "assets/Imuno_Bacteria_Intracelular.png"
+          "src": "assets/Imuno_Bacilo_Gram_Negatimo.png"
         }
       ],
 
@@ -12806,40 +12230,23 @@ const DOENCAS = {
         "A elevada variabilidade dos sorotipos limita a proteção cruzada entre infecções sucessivas."
       ],
 
-      "Vigilância": [
+      "Vigilância, prevenção e controle": [
         "A shigelose integra a vigilância epidemiológica de surtos de doenças transmitidas por alimentos e água.",
-        "A identificação da espécie e do sorotipo auxilia na investigação epidemiológica e no rastreamento das fontes de infecção.",
-        "O monitoramento da resistência antimicrobiana orienta protocolos terapêuticos e medidas de saúde pública.",
-        "A investigação rápida de surtos permite adoção precoce de medidas de controle e interrupção da transmissão."
+        "A identificação da espécie, do sorotipo e do perfil de resistência antimicrobiana auxilia na investigação epidemiológica e no rastreamento das fontes de infecção.",
+        "A investigação rápida dos surtos permite adoção precoce de medidas de controle e interrupção da transmissão.",
+        "Saneamento básico, tratamento adequado da água, lavagem frequente das mãos e higienização correta dos alimentos constituem as principais medidas preventivas.",
+        "Crianças com diarreia devem permanecer afastadas de creches, e manipuladores de alimentos sintomáticos devem ser temporariamente afastados das atividades.",
+        "Não existe vacina disponível para uso rotineiro contra Shigella."
       ],
 
-      "Prevenção e controle": [
-        "Saneamento básico e tratamento adequado da água reduzem a transmissão fecal-oral.",
-        "Lavagem frequente das mãos constitui a principal medida preventiva.",
-        "Higienização correta dos alimentos reduz o risco de infecção.",
-        "Crianças com diarreia devem permanecer afastadas de creches até cessar o período de transmissibilidade.",
-        "Manipuladores de alimentos sintomáticos devem ser temporariamente afastados das atividades.",
-        "A identificação precoce de surtos permite adoção rápida de medidas de controle.",
-        "Não existe vacina disponível para uso rotineiro contra Shigella.",
-        "A vigilância epidemiológica monitora surtos e o perfil de resistência antimicrobiana."
-      ],
-
-      "Tratamento": [
+      "Tratamento e resistência medicamentosa": [
         "A reposição hídrica oral ou intravenosa constitui a principal medida terapêutica.",
         "Antibióticos reduzem a duração da doença e da eliminação fecal, sendo indicados principalmente nos casos moderados a graves.",
-        "Azitromicina, ciprofloxacino ou ceftriaxona podem ser utilizados conforme idade, gravidade e perfil local de resistência.",
-        "O tratamento deve ser guiado pelo antibiograma sempre que disponível.",
-        "Antidiarreicos que reduzem o peristaltismo devem ser evitados, pois podem aumentar o risco de complicações.",
-        "Pacientes com síndrome hemolítico-urêmica necessitam tratamento de suporte especializado."
+        "Azitromicina, ciprofloxacino ou ceftriaxona podem ser utilizados conforme idade, gravidade e perfil local de resistência, devendo o tratamento ser guiado pelo antibiograma sempre que possível.",
+        "Antidiarreicos que reduzem o peristaltismo devem ser evitados, pois aumentam o risco de complicações.",
+        "Pacientes com síndrome hemolítico-urêmica necessitam tratamento de suporte especializado.",
+        "A resistência antimicrobiana ocorre principalmente por plasmídios, integrons e mutações cromossômicas, com aumento mundial da resistência à ampicilina, sulfametoxazol-trimetoprim, tetraciclinas, fluoroquinolonas, macrolídeos, cefalosporinas de terceira geração e produção de β-lactamases de espectro estendido (ESBL)."
       ],
-
-      "Resistência medicamentosa": [
-        "A resistência ocorre principalmente por plasmídios, integrons e mutações cromossômicas.",
-        "Há aumento mundial da resistência à ampicilina, sulfametoxazol-trimetoprim e tetraciclinas.",
-        "Também cresce a resistência às fluoroquinolonas, macrolídeos e cefalosporinas de terceira geração.",
-        "A produção de β-lactamases de espectro estendido (ESBL) reduz a eficácia de diversos β-lactâmicos.",
-        "O tratamento deve ser orientado pelo perfil local de resistência e, sempre que possível, pelo antibiograma."
-      ]
   },
   
   "diferenciais": [
@@ -12877,7 +12284,7 @@ const DOENCAS = {
   },
   "escherichia_coli": {
     "nome": "Escherichia coli",
-    "grupo": "Infecções Entéricas Bacterianas",
+    "grupo": "Infecções Entéricas",
     "agenteCurto": "Escherichia coli",
     "agente": "Bacilo Gram-negativo da família Enterobacteriaceae. Embora faça parte da microbiota intestinal normal, algumas cepas adquiriram fatores de virulência que permitem causar diarreia. Os principais patotipos entéricos são ETEC, EPEC, EHEC (STEC), EIEC, EAEC e DAEC.",
     "transmissao": "Via fecal-oral por ingestão de água ou alimentos contaminados, contato interpessoal e alimentos de origem animal mal cozidos, especialmente carne bovina e vegetais crus contaminados.",
@@ -12911,32 +12318,20 @@ const DOENCAS = {
         "Cada patotipo possui fatores de virulência próprios, determinando diferentes manifestações clínicas e mecanismos de lesão intestinal."
       ],
 
-      "Agente etiológico": [
-        "Escherichia coli diarreiogênica.",
-        "Bacilo Gram-negativo pertencente à família Enterobacteriaceae.",
-        "Os principais patotipos incluem ETEC (enterotoxigênica), EPEC (enteropatogênica), EHEC/STEC (entero-hemorrágica/produtora de toxina de Shiga), EIEC (enteroinvasiva), EAEC (enteroagregativa) e DAEC (aderência difusa)."
-      ],
-
-      "Características microbiológicas": [
-        "Bacilo Gram-negativo.",
-        "Família Enterobacteriaceae.",
-        "Anaeróbio facultativo.",
-        "Fermenta lactose.",
-        "Oxidase negativa.",
-        "Catalase positiva.",
-        "Móvel por flagelos na maioria das cepas.",
-        "Componente habitual da microbiota intestinal humana.",
-        "Os fatores de virulência são adquiridos principalmente por plasmídios, bacteriófagos e ilhas de patogenicidade."
-      ],
-
-      "Estruturas importantes": [
-        "Fímbrias e fatores de colonização (CFAs), importantes para adesão ao epitélio intestinal.",
-        "Sistema de secreção tipo III (T3SS), presente principalmente em EPEC e EHEC.",
-        "Intimina (gene eae), responsável pela adesão íntima aos enterócitos.",
-        "Toxina termolábil (LT) e toxina termoestável (ST), produzidas pela ETEC.",
-        "Toxina de Shiga (Stx1 e Stx2), produzida pela EHEC/STEC.",
-        "Hemolisina, produzida por algumas cepas de EHEC.",
-        "Biofilme, característico das cepas EAEC."
+      "Agente etiológico, características microbiológicas e estruturas importantes": [
+        "Escherichia coli diarreiogênica, bacilo Gram-negativo pertencente à família Enterobacteriaceae.",
+        "Os principais patotipos incluem ETEC (enterotoxigênica), EPEC (enteropatogênica), EHEC/STEC (entero-hemorrágica/produtora de toxina de Shiga), EIEC (enteroinvasiva), EAEC (enteroagregativa) e DAEC (aderência difusa).",
+        "Bactéria anaeróbia facultativa, fermentadora de lactose, oxidase negativa, catalase positiva, móvel por flagelos na maioria das cepas e componente habitual da microbiota intestinal humana.",
+        "Os fatores de virulência são adquiridos principalmente por plasmídios, bacteriófagos e ilhas de patogenicidade.",
+        "Fímbrias e fatores de colonização (CFAs) promovem adesão ao epitélio intestinal.",
+        "O sistema de secreção tipo III (T3SS), presente principalmente em EPEC e EHEC, permite a injeção de proteínas efetoras nas células hospedeiras.",
+        "A intimina (gene eae) medeia adesão íntima aos enterócitos.",
+        "As toxinas LT e ST são produzidas pela ETEC, enquanto a toxina de Shiga (Stx1 e Stx2) e a hemolisina são produzidas por cepas de EHEC/STEC.",
+        "A formação de biofilme constitui importante fator de virulência das cepas EAEC.",
+        {
+          "tipo": "imagem",
+          "src": "assets/Gram_Positivo_Negativo.png"
+        },
       ],
 
       "Principais fatores de virulência": [
@@ -12971,24 +12366,12 @@ const DOENCAS = {
         "Imunossuprimidos."
       ],
 
-      "Ciclo de vida": [
-        "A bactéria é adquirida principalmente pela via fecal-oral.",
-        "Após a ingestão, alcança o intestino delgado ou o cólon, dependendo do patotipo.",
-        "As cepas aderem ao epitélio intestinal utilizando fímbrias, intimina ou outros fatores de adesão.",
-        "Cada patotipo desenvolve mecanismos próprios de patogenicidade: produção de enterotoxinas, lesão attaching and effacing, invasão celular, produção de toxina de Shiga ou formação de biofilmes.",
+      "Ciclo de vida e patogênese": [
+        "A bactéria é adquirida principalmente pela via fecal-oral por meio de água, alimentos contaminados ou contato interpessoal.",
+        "Após a ingestão, alcança o intestino delgado ou o cólon, dependendo do patotipo, aderindo ao epitélio intestinal por meio de fímbrias, intimina ou outros fatores de adesão.",
+        "Cada patotipo desenvolve mecanismos específicos de patogenicidade: ETEC produz as toxinas LT e ST, causando diarreia secretora; EPEC promove lesão attaching and effacing com destruição das microvilosidades; EHEC/STEC produz toxina de Shiga, responsável por colite hemorrágica e síndrome hemolítico-urêmica; EIEC invade enterócitos produzindo quadro semelhante à shigelose; EAEC forma biofilmes persistentes sobre o epitélio intestinal; e DAEC promove aderência difusa aos enterócitos.",
         "As bactérias multiplicam-se na superfície ou no interior das células intestinais, conforme o patotipo.",
         "São eliminadas nas fezes, permitindo transmissão para novos hospedeiros."
-      ],
-
-      "Patogênese": [
-        "A infecção inicia-se após ingestão da bactéria pela via fecal-oral.",
-        "A colonização do intestino ocorre por mecanismos específicos de adesão.",
-        "ETEC produz as toxinas LT e ST, estimulando secreção de água e eletrólitos e causando diarreia aquosa.",
-        "EPEC promove lesão attaching and effacing, destruindo microvilosidades sem invadir os enterócitos.",
-        "EHEC/STEC produz toxina de Shiga, causando colite hemorrágica e podendo desencadear síndrome hemolítico-urêmica.",
-        "EIEC invade enterócitos e produz quadro semelhante à shigelose.",
-        "EAEC forma biofilmes aderidos ao epitélio intestinal, favorecendo diarreia persistente.",
-        "DAEC promove aderência difusa aos enterócitos, principalmente em crianças pequenas."
       ],
 
       "Órgãos e células afetados": [
@@ -13009,61 +12392,30 @@ const DOENCAS = {
         "Diarreia persistente (EAEC)."
       ],
 
-      "Manifestações clínicas": [
+      "Manifestações clínicas e achados para suspeita diagnóstica": [
         "ETEC causa diarreia aquosa, náuseas, cólicas abdominais e constitui a principal causa de diarreia do viajante.",
         "EPEC provoca diarreia aquosa prolongada principalmente em lactentes, podendo causar desidratação importante.",
         "EHEC/STEC produz colite hemorrágica caracterizada por dor abdominal intensa e diarreia sanguinolenta, geralmente sem febre elevada.",
         "EIEC causa quadro semelhante à shigelose, com febre, tenesmo, dor abdominal e disenteria.",
-        "EAEC associa-se à diarreia persistente, principalmente em crianças e imunossuprimidos.",
-        "DAEC geralmente produz diarreia aquosa de intensidade variável em crianças pequenas.",
+        "EAEC associa-se à diarreia persistente, principalmente em crianças e imunossuprimidos, enquanto DAEC geralmente causa diarreia aquosa de intensidade variável em crianças pequenas.",
         "A síndrome hemolítico-urêmica pode surgir principalmente após infecção por EHEC/STEC.",
-        "A maioria das infecções permanece restrita ao trato gastrointestinal."
+        "A suspeita diagnóstica deve ser considerada diante de diarreia do viajante, diarreia aquosa em lactentes, colite hemorrágica, diarreia com sangue sem febre alta, consumo recente de carne bovina mal cozida, leite cru ou vegetais contaminados, surtos alimentares, detecção da toxina de Shiga ou PCR para fatores de virulência."
       ],
 
-      "Achados para suspeita diagnóstica": [
-        "Diarreia do viajante.",
-        "Diarreia aquosa em lactente.",
-        "Colite hemorrágica.",
-        "Diarreia com sangue sem febre alta.",
-        "Síndrome hemolítico-urêmica.",
-        "Consumo recente de carne bovina mal cozida, leite cru ou vegetais contaminados.",
-        "Surto de doença transmitida por alimentos.",
-        "Coprocultura positiva para Escherichia coli.",
-        "PCR para fatores de virulência.",
-        "Detecção da toxina de Shiga."
-      ],
-
-      "Diagnóstico": [
+      "Diagnóstico e alterações laboratoriais": [
         "O diagnóstico baseia-se na associação entre quadro clínico, epidemiologia e identificação do patotipo envolvido.",
-        "A coprocultura permite o isolamento da Escherichia coli.",
-        "A identificação do patotipo depende principalmente da pesquisa dos fatores de virulência por PCR.",
-        "Testes imunológicos podem detectar a toxina de Shiga nas cepas EHEC/STEC.",
-        "Painéis moleculares para enteropatógenos permitem diagnóstico rápido dos diferentes patotipos.",
-        "O diagnóstico definitivo depende da correlação entre apresentação clínica, epidemiologia e mecanismos de virulência identificados."
+        "A coprocultura permite o isolamento da Escherichia coli, enquanto a identificação do patotipo depende principalmente da pesquisa dos fatores de virulência por PCR.",
+        "Testes imunológicos podem detectar a toxina de Shiga nas cepas EHEC/STEC, e painéis moleculares para enteropatógenos permitem diagnóstico rápido dos diferentes patotipos.",
+        "Leucócitos fecais são mais frequentes nas formas invasivas, como EIEC, enquanto hemácias nas fezes são comuns na colite hemorrágica causada por EHEC/STEC.",
+        "Na síndrome hemolítico-urêmica podem ocorrer anemia hemolítica microangiopática, trombocitopenia e insuficiência renal aguda."
       ],
 
-      "Achados histológicos": [
-        "EPEC: destruição das microvilosidades com lesão attaching and effacing.",
+      "Achados histológicos e lâminas clássicas": [
+        "EPEC: lesão attaching and effacing com destruição das microvilosidades dos enterócitos.",
         "ETEC: alterações histológicas discretas da mucosa intestinal.",
         "EHEC/STEC: colite hemorrágica com necrose da mucosa.",
-        "EIEC: ulceração e intenso infiltrado inflamatório da mucosa colônica.",
+        "EIEC: ulceração da mucosa colônica com intenso infiltrado inflamatório.",
         "EAEC: biofilme aderido ao epitélio intestinal."
-      ],
-
-      "Lâminas clássicas": [
-        "Lesão attaching and effacing.",
-        "Colite hemorrágica.",
-        "Biofilme aderido ao epitélio intestinal.",
-        "Ulceração da mucosa colônica na EIEC."
-      ],
-
-      "Alterações laboratoriais": [
-        "Coprocultura positiva: isola Escherichia coli.",
-        "PCR para genes de virulência: identifica o patotipo responsável pela infecção.",
-        "Detecção da toxina de Shiga: confirma infecção por EHEC/STEC.",
-        "Leucócitos fecais: presentes principalmente nas formas invasivas, como EIEC.",
-        "Hemácias nas fezes: frequentes na colite hemorrágica causada por EHEC/STEC.",
-        "Na síndrome hemolítico-urêmica podem ocorrer anemia hemolítica microangiopática, trombocitopenia e insuficiência renal aguda."
       ],
 
       "Complicações": [
@@ -13075,17 +12427,6 @@ const DOENCAS = {
         "Bacteremia.",
         "Sepse.",
         "Óbito nas formas graves."
-      ],
-
-      "Resumo da resposta imune": [
-        {
-          "tipo": "imagem",
-          "src": "assets/Imuno_Bacteria_Extracelular.png"
-        },
-        {
-          "tipo": "observacao",
-          "texto": "Na EIEC predomina resposta semelhante à das bactérias intracelulares, com maior participação de Th1 e linfócitos T CD8+."
-        }
       ],
 
       "Imunologia detalhada": [
@@ -13111,40 +12452,23 @@ const DOENCAS = {
         "A elevada diversidade genética limita a proteção cruzada entre diferentes patotipos."
       ],
 
-      "Vigilância": [
-        "As infecções por Escherichia coli diarreiogênica fazem parte da vigilância das doenças transmitidas por alimentos e água.",
-        "A investigação epidemiológica identifica alimentos contaminados, fontes de infecção e surtos.",
-        "A caracterização molecular dos patotipos auxilia no monitoramento epidemiológico.",
-        "A vigilância da síndrome hemolítico-urêmica é importante para identificação precoce de surtos por EHEC/STEC."
-      ],
-
-      "Prevenção e controle": [
-        "Saneamento básico e água tratada reduzem significativamente a transmissão fecal-oral.",
-        "Higienização adequada das mãos e dos alimentos constitui importante medida preventiva.",
-        "Carnes bovinas devem ser completamente cozidas para prevenir infecção por EHEC/STEC.",
-        "Leite cru e derivados não pasteurizados devem ser evitados.",
-        "Vegetais consumidos crus devem ser cuidadosamente higienizados.",
+      "Vigilância, prevenção e controle": [
+        "As infecções por Escherichia coli diarreiogênica integram a vigilância das doenças transmitidas por alimentos e água.",
+        "A investigação epidemiológica identifica alimentos contaminados, fontes de infecção, surtos e cepas produtoras de toxina de Shiga, enquanto a caracterização molecular dos patotipos auxilia no monitoramento epidemiológico.",
+        "A vigilância da síndrome hemolítico-urêmica permite identificação precoce de surtos por EHEC/STEC.",
+        "Saneamento básico, água tratada, higienização adequada das mãos e dos alimentos, cozimento completo de carnes bovinas, evitar leite cru e higienização cuidadosa de vegetais crus constituem as principais medidas preventivas.",
         "Pacientes com diarreia devem evitar manipular alimentos durante o período sintomático.",
-        "A vigilância epidemiológica monitora surtos alimentares e cepas produtoras de toxina de Shiga.",
         "Não existe vacina disponível para prevenção das cepas diarreiogênicas de Escherichia coli."
       ],
 
-      "Tratamento": [
+      "Tratamento e resistência medicamentosa": [
         "A reposição hídrica oral ou intravenosa constitui a principal medida terapêutica.",
         "Antibióticos podem ser indicados em alguns patotipos, como ETEC e EIEC, conforme gravidade e condições clínicas.",
-        "Antibióticos devem ser evitados na infecção por EHEC/STEC devido ao aumento do risco de síndrome hemolítico-urêmica.",
-        "Antidiarreicos que reduzem o peristaltismo também devem ser evitados na EHEC/STEC.",
+        "Antibióticos e antidiarreicos que reduzem o peristaltismo devem ser evitados na infecção por EHEC/STEC devido ao aumento do risco de síndrome hemolítico-urêmica.",
         "Pacientes com síndrome hemolítico-urêmica necessitam suporte intensivo, podendo requerer diálise.",
-        "A escolha do antibiótico deve considerar o patotipo envolvido e o perfil local de resistência."
+        "A escolha do antibiótico deve considerar o patotipo envolvido, o perfil local de resistência e, sempre que possível, o antibiograma.",
+        "A resistência antimicrobiana ocorre principalmente por plasmídios, transposons, integrons e mutações cromossômicas, incluindo produção de β-lactamases de espectro estendido (ESBL) e aumento da resistência às fluoroquinolonas, aminoglicosídeos e sulfametoxazol-trimetoprim, com crescente ocorrência de cepas multirresistentes."
       ],
-
-      "Resistência medicamentosa": [
-        "A resistência ocorre principalmente por plasmídios, transposons, integrons e mutações cromossômicas.",
-        "A produção de β-lactamases de espectro estendido (ESBL) reduz a eficácia de diversos β-lactâmicos.",
-        "Também há aumento da resistência às fluoroquinolonas, aminoglicosídeos e sulfametoxazol-trimetoprim.",
-        "As cepas multirresistentes representam importante problema de saúde pública mundial.",
-        "O tratamento deve ser orientado pelo antibiograma sempre que possível."
-      ]
   },
   
   "diferenciais": [
@@ -13211,28 +12535,22 @@ const DOENCAS = {
   
     "resumo": {
       "Identificação": [
-        "A infecção pelo vírus Zika é uma arbovirose geralmente autolimitada e oligossintomática.",
-        "Apresenta grande importância em saúde pública devido à associação com síndrome congênita, microcefalia e complicações neurológicas.",
-        "Tornou-se emergência internacional após a epidemia ocorrida nas Américas, especialmente no Brasil, entre 2015 e 2016."
+        "Vírus Zika é uma arbovirose autolimitada e oligossintomática.",
+        "Associado com síndrome congênita, microcefalia e complicações neurológicas.",
       ],
 
       "Agente etiológico": [
         "Zikavírus (ZIKV).",
-        "Vírus pertencente à família Flaviviridae.",
-        "Gênero Flavivirus.",
-        "Vírus envelopado de RNA fita simples de polaridade positiva (+ssRNA)."
+        "Família: Flaviviridae.",
+        "Gênero: Flavivirus.",
       ],
 
       "Características microbiológicas": [
-        "Família Flaviviridae.",
-        "Gênero Flavivirus.",
         "Vírus envelopado.",
         "RNA fita simples de polaridade positiva.",
         "Capsídeo icosaédrico.",
-        "Diâmetro aproximado de 45 nm.",
         "Proteínas estruturais C, prM/M e glicoproteína E.",
         "Replicação citoplasmática.",
-        "Duas linhagens principais: africana e asiática, sendo esta predominante nas Américas."
       ],
 
       "Estruturas importantes": [
@@ -13272,24 +12590,14 @@ const DOENCAS = {
         "Áreas com elevada infestação pelo vetor apresentam maior risco de transmissão."
       ],
 
-      "Ciclo de vida": [
+      "Ciclo de vida e patogênese": [
         "A fêmea infectada do mosquito inocula o vírus durante o repasto sanguíneo.",
-        "O vírus infecta inicialmente fibroblastos, queratinócitos e células dendríticas da pele.",
-        "Após intensa replicação local, ocorre disseminação pela corrente sanguínea (viremia).",
-        "O vírus alcança linfonodos, tecidos periféricos e diversos órgãos.",
-        "Em gestantes, pode atravessar a barreira placentária e infectar o feto.",
-        "No sistema nervoso fetal, infecta células progenitoras neurais e compromete o desenvolvimento cerebral.",
+        "O vírus infecta inicialmente fibroblastos, queratinócitos e células dendríticas da pele, onde ocorre intensa replicação local.",
+        "A disseminação pela corrente sanguínea (viremia) permite a infecção de linfonodos, tecidos periféricos e diversos órgãos.",
+        "Em gestantes, o vírus atravessa a barreira placentária e infecta células progenitoras neurais do feto.",
+        "No sistema nervoso fetal, reduz a proliferação neuronal, aumenta a apoptose, compromete a neurogênese e pode causar microcefalia e outras manifestações da síndrome congênita do Zika.",
+        "Em alguns pacientes, a resposta imune desencadeada pela infecção pode induzir mecanismos autoimunes associados à síndrome de Guillain-Barré e outras complicações neurológicas.",
         "Durante novo repasto sanguíneo, o mosquito adquire o vírus de indivíduos virêmicos, reiniciando o ciclo de transmissão."
-      ],
-
-      "Patogênese": [
-        "A infecção inicia-se após a picada do mosquito infectado.",
-        "O vírus replica-se inicialmente em fibroblastos, queratinócitos e células dendríticas da pele.",
-        "A disseminação hematogênica permite infecção de linfonodos e diversos tecidos.",
-        "Em gestantes, o vírus atravessa a placenta e infecta células progenitoras neurais fetais.",
-        "A infecção provoca redução da proliferação neuronal, aumento da apoptose e prejuízo da neurogênese.",
-        "O neurotropismo fetal resulta em microcefalia e outras alterações da síndrome congênita do Zika.",
-        "Em alguns pacientes ocorre resposta autoimune desencadeando síndrome de Guillain-Barré e outras complicações neurológicas."
       ],
 
       "Órgãos e células afetados": [
@@ -13335,40 +12643,25 @@ const DOENCAS = {
         "Síndrome de Guillain-Barré após quadro viral compatível."
       ],
 
-      "Diagnóstico": [
+      "Diagnóstico e alterações laboratoriais": [
         "O diagnóstico baseia-se na associação entre quadro clínico, epidemiologia e métodos laboratoriais.",
-        "RT-PCR em sangue ou urina constitui o principal método durante a fase aguda da infecção.",
+        "RT-PCR em sangue ou urina constitui o principal método durante a fase aguda da infecção, permanecendo detectável por mais tempo na urina.",
         "RT-PCR em líquido amniótico pode ser realizado em situações específicas durante a gestação.",
-        "A sorologia IgM torna-se útil após o término da fase de viremia.",
-        "O teste de neutralização por redução de placas (PRNT) auxilia na diferenciação entre ZIKV e outros flavivírus.",
+        "A sorologia IgM torna-se útil após o término da fase de viremia e sugere infecção recente.",
+        "O teste de neutralização por redução de placas (PRNT) confirma a infecção e auxilia na diferenciação entre ZIKV e outros flavivírus.",
+        "Leucopenia discreta pode ocorrer durante a fase aguda, enquanto as plaquetas geralmente permanecem normais ou discretamente reduzidas.",
+        "Reações sorológicas cruzadas com dengue e outros flavivírus podem dificultar a interpretação dos exames.",
         "Ultrassonografia fetal seriada é indicada para acompanhamento de gestantes infectadas.",
         "Avaliação neurológica deve ser realizada quando houver suspeita de complicações do sistema nervoso."
       ],
 
-      "Achados histológicos": [
+      "Achados histológicos e lâminas clássicas": [
+        "Placenta com inflamação crônica e alterações degenerativas.",
         "Necrose e apoptose de células progenitoras neurais.",
-        "Inflamação placentária crônica.",
-        "Calcificações cerebrais fetais.",
-        "Redução da espessura cortical.",
-        "Gliose.",
-        "Alterações degenerativas da placenta."
-      ],
-
-      "Lâminas clássicas": [
-        "Placenta com inflamação crônica.",
         "Cérebro fetal com redução da espessura cortical.",
-        "Calcificações intracranianas.",
+        "Calcificações intracranianas (calcificações cerebrais fetais).",
+        "Gliose.",
         "Perda de células progenitoras neurais."
-      ],
-
-      "Alterações laboratoriais": [
-        "RT-PCR positivo: confirma infecção durante a fase inicial.",
-        "RT-PCR positivo na urina: permanece detectável por período mais prolongado que no sangue.",
-        "IgM positiva: sugere infecção recente.",
-        "PRNT positivo: confirma infecção e diferencia de outros flavivírus.",
-        "Leucopenia discreta: pode ocorrer durante a fase aguda.",
-        "Plaquetas geralmente permanecem normais ou discretamente reduzidas.",
-        "Reações sorológicas cruzadas com dengue e outros flavivírus podem dificultar a interpretação dos exames."
       ],
 
       "Complicações": [
@@ -13386,7 +12679,7 @@ const DOENCAS = {
       "Resumo da resposta imune": [
         {
           "tipo": "imagem",
-          "src": "assets/Imuno_Arbovirus.png"
+          "src": "assets/Imuno_RNA_viral_02.png"
         }
       ],
 
@@ -13414,41 +12707,28 @@ const DOENCAS = {
         "O neurotropismo permite persistência em tecidos relativamente protegidos da resposta imune."
       ],
 
-      "Vigilância": [
+      "Vigilância, prevenção e controle": [
         "A infecção pelo vírus Zika é doença de notificação compulsória em situações definidas pelas autoridades sanitárias.",
-        "A vigilância epidemiológica monitora circulação viral, surtos e distribuição do vetor.",
-        "Gestantes infectadas devem ser acompanhadas durante toda a gestação.",
+        "A vigilância epidemiológica monitora casos humanos, circulação viral e ocorrência de surtos.",
+        "A vigilância entomológica monitora os índices de infestação pelo Aedes.",
+        "O controle do Aedes aegypti, com eliminação de criadouros, constitui a principal medida preventiva.",
+        "O uso de repelentes, telas, roupas compridas e outras medidas de proteção individual reduz o risco de picadas.",
+        "Gestantes devem adotar proteção rigorosa contra mosquitos e, quando infectadas, ser acompanhadas durante toda a gestação.",
         "Recém-nascidos expostos intraútero necessitam acompanhamento clínico e do desenvolvimento neuropsicomotor.",
-        "A vigilância entomológica monitora índices de infestação pelo Aedes."
-      ],
-
-      "Prevenção e controle": [
-        "O controle do Aedes aegypti constitui a principal medida preventiva.",
-        "A eliminação de criadouros reduz a densidade do vetor.",
-        "Uso de repelentes, telas e roupas compridas diminui o risco de picadas.",
-        "Gestantes devem adotar proteção rigorosa contra mosquitos em áreas de transmissão.",
-        "O uso de preservativos é recomendado após infecção devido à possibilidade de transmissão sexual.",
-        "Triagem de doadores pode ser indicada conforme protocolos vigentes.",
-        "A vigilância epidemiológica monitora casos humanos e circulação viral.",
+        "O uso de preservativos é recomendado após a infecção devido à possibilidade de transmissão sexual.",
+        "A triagem de doadores pode ser indicada conforme os protocolos vigentes.",
         "Não existe vacina aprovada para uso rotineiro contra o ZIKV."
       ],
 
-      "Tratamento": [
-        "Não existe antiviral específico aprovado para infecção pelo ZIKV.",
-        "O tratamento é predominantemente de suporte.",
-        "Hidratação adequada representa uma das principais medidas terapêuticas.",
-        "Paracetamol é indicado para controle da febre e da dor.",
-        "Anti-histamínicos podem ser utilizados para alívio do prurido.",
+      "Tratamento e resistência medicamentosa": [
+        "Não existe antiviral específico aprovado para o tratamento da infecção pelo ZIKV.",
+        "O tratamento é predominantemente de suporte, com hidratação adequada, uso de paracetamol para controle da febre e da dor e anti-histamínicos para alívio do prurido.",
         "Ácido acetilsalicílico e anti-inflamatórios não esteroidais devem ser evitados até exclusão de dengue.",
-        "Pacientes com complicações neurológicas necessitam tratamento especializado e suporte multidisciplinar."
+        "Pacientes com complicações neurológicas necessitam tratamento especializado e suporte multidisciplinar.",
+        "Não existe resistência medicamentosa clinicamente relevante, pois não há antivirais específicos aprovados.",
+        "A elevada taxa de mutação característica dos vírus RNA representa um potencial desafio para o desenvolvimento futuro de antivirais.",
+        "Estudos com antivirais e anticorpos monoclonais ainda estão em desenvolvimento, mantendo a prevenção da infecção e o tratamento de suporte como as principais estratégias terapêuticas."
       ],
-
-      "Resistência medicamentosa": [
-        "Não existe resistência medicamentosa clinicamente relevante, pois não há antivirais específicos aprovados para o tratamento da infecção pelo ZIKV.",
-        "A elevada taxa de mutação característica dos vírus RNA representa potencial desafio para o desenvolvimento futuro de antivirais.",
-        "Estudos com antivirais e anticorpos monoclonais ainda estão em desenvolvimento.",
-        "A principal abordagem permanece baseada na prevenção da infecção e no tratamento de suporte."
-      ]
     },
   
     "diferenciais": [
@@ -13521,16 +12801,13 @@ const DOENCAS = {
 
       "Agente etiológico": [
         "Vírus Chikungunya (CHIKV).",
-        "Vírus pertencente à família Togaviridae.",
-        "Gênero Alphavirus.",
-        "Vírus envelopado de RNA fita simples de polaridade positiva (+ssRNA)."
+        "Família: Togaviridae.",
+        "Gênero: Alphavirus.",
       ],
 
       "Características microbiológicas": [
-        "Família Togaviridae.",
-        "Gênero Alphavirus.",
         "Vírus envelopado.",
-        "RNA fita simples de polaridade positiva.",
+        "RNA fita simples de polaridade positiva (+ssRNA).",
         "Capsídeo icosaédrico.",
         "Proteínas estruturais C, E1 e E2.",
         "Replicação citoplasmática.",
@@ -13542,7 +12819,6 @@ const DOENCAS = {
         "Glicoproteína E2, responsável pela ligação aos receptores celulares.",
         "Proteína C, que forma o nucleocapsídeo.",
         "Proteínas não estruturais nsP1, nsP2, nsP3 e nsP4, essenciais para replicação viral e modulação da resposta imune.",
-        "RNA genômico de polaridade positiva."
       ],
 
       "Principais fatores de virulência": [
@@ -13573,24 +12849,14 @@ const DOENCAS = {
         "Áreas com elevada infestação pelo vetor apresentam maior risco de transmissão."
       ],
 
-      "Ciclo de vida": [
+      "Ciclo de vida e patogênese": [
         "A fêmea infectada do mosquito inocula o vírus durante o repasto sanguíneo.",
-        "O vírus infecta inicialmente fibroblastos, queratinócitos e células dendríticas da pele.",
-        "Após intensa replicação local, ocorre disseminação hematogênica (viremia).",
-        "O vírus alcança músculos, tendões, ligamentos e articulações.",
+        "O vírus infecta inicialmente fibroblastos, queratinócitos e células dendríticas da pele, onde ocorre intensa replicação local.",
+        "A disseminação hematogênica (viremia) permite a infecção de músculos, tendões, ligamentos, articulações e outros tecidos.",
         "Fibroblastos, macrófagos, monócitos e células sinoviais tornam-se importantes sítios de replicação viral.",
-        "Em parte dos pacientes ocorre persistência de RNA viral e antígenos nas articulações, favorecendo inflamação prolongada.",
-        "Durante novo repasto sanguíneo, o mosquito adquire o vírus de indivíduos virêmicos, reiniciando o ciclo de transmissão."
-      ],
-
-      "Patogênese": [
-        "A infecção inicia-se após a picada do mosquito infectado.",
-        "O vírus replica-se inicialmente em fibroblastos e células dendríticas da pele.",
-        "A viremia permite disseminação para músculos, articulações e outros tecidos.",
-        "Fibroblastos, macrófagos e células sinoviais tornam-se importantes sítios de infecção.",
         "A intensa produção de citocinas inflamatórias desencadeia sinovite, edema periarticular e poliartralgia intensa.",
-        "Em parte dos pacientes ocorre persistência de antígenos virais e ativação contínua de macrófagos nas articulações.",
-        "A resposta inflamatória prolongada explica a artralgia e a artrite crônicas observadas após a fase aguda."
+        "Em parte dos pacientes ocorre persistência de RNA e antígenos virais nas articulações, com ativação contínua de macrófagos, favorecendo inflamação prolongada e explicando a artralgia e a artrite crônicas após a fase aguda.",
+        "Durante novo repasto sanguíneo, o mosquito adquire o vírus de indivíduos virêmicos, reiniciando o ciclo de transmissão."
       ],
 
       "Órgãos e células afetados": [
@@ -13636,41 +12902,24 @@ const DOENCAS = {
         "Sorologia IgM positiva."
       ],
 
-      "Diagnóstico": [
+      "Diagnóstico e alterações laboratoriais": [
         "O diagnóstico baseia-se na associação entre quadro clínico, epidemiologia e métodos laboratoriais.",
         "RT-PCR constitui o principal método diagnóstico durante a fase de viremia, na primeira semana de sintomas.",
-        "Sorologia IgM torna-se útil após o quinto dia de doença.",
-        "Sorologia IgG confirma infecção pregressa ou fase tardia.",
+        "A sorologia IgM torna-se útil após o quinto dia de doença e indica infecção recente.",
+        "A sorologia IgG evidencia infecção pregressa ou fase tardia.",
         "O isolamento viral permanece restrito a laboratórios especializados.",
+        "Leucopenia discreta e linfopenia podem ocorrer durante a fase aguda.",
+        "PCR e VHS elevados refletem a intensa inflamação articular.",
+        "Elevação discreta das transaminases pode acompanhar a infecção, enquanto as plaquetas geralmente permanecem normais ou discretamente reduzidas.",
         "O diagnóstico diferencial deve ser realizado principalmente com dengue, Zika e outras arboviroses.",
         "Pacientes com artrite persistente podem necessitar avaliação reumatológica complementar."
       ],
 
-      "Achados histológicos": [
-        "Sinovite crônica.",
-        "Infiltrado inflamatório linfomononuclear.",
-        "Edema da membrana sinovial.",
-        "Inflamação perivascular.",
-        "Persistência de macrófagos ativados na sinóvia.",
-        "Hiperplasia discreta da membrana sinovial."
-      ],
-
-      "Lâminas clássicas": [
-        "Sinóvia com infiltrado inflamatório crônico.",
-        "Edema da membrana sinovial.",
-        "Sinovite linfomononuclear.",
-        "Inflamação periarticular."
-      ],
-
-      "Alterações laboratoriais": [
-        "RT-PCR positivo: confirma infecção durante a fase aguda.",
-        "IgM positiva: indica infecção recente.",
-        "IgG positiva: evidencia infecção prévia ou fase tardia.",
-        "Leucopenia discreta: frequente durante a fase aguda.",
-        "Linfopenia: pode ocorrer nos primeiros dias da doença.",
-        "PCR e VHS elevados: refletem intensa inflamação articular.",
-        "Elevação discreta das transaminases: pode acompanhar a infecção.",
-        "Plaquetas geralmente permanecem normais ou discretamente reduzidas."
+      "Achados histológicos e lâminas clássicas": [
+        "Sinóvia com sinovite crônica e infiltrado inflamatório linfomononuclear.",
+        "Edema e hiperplasia discreta da membrana sinovial.",
+        "Inflamação perivascular e periarticular.",
+        "Persistência de macrófagos ativados na sinóvia."
       ],
 
       "Complicações": [
@@ -13689,7 +12938,7 @@ const DOENCAS = {
       "Resumo da resposta imune": [
         {
           "tipo": "imagem",
-          "src": "assets/Imuno_Arbovirus.png"
+          "src": "assets/Imuno_RNA_viral_02.png"
         }
       ],
 
@@ -13717,40 +12966,29 @@ const DOENCAS = {
         "A persistência da resposta inflamatória contribui mais para a doença crônica do que a replicação viral ativa."
       ],
 
-      "Vigilância": [
+      "Vigilância, prevenção e controle": [
         "A chikungunya é doença de notificação compulsória.",
-        "A vigilância epidemiológica monitora circulação viral, surtos e distribuição do vetor.",
+        "A vigilância epidemiológica monitora casos humanos, circulação viral e ocorrência de surtos.",
         "O monitoramento entomológico acompanha os índices de infestação por Aedes aegypti e Aedes albopictus.",
         "A investigação dos casos permite identificação precoce de surtos e adoção de medidas de controle.",
-        "Pacientes com manifestações crônicas podem necessitar acompanhamento prolongado."
-      ],
-
-      "Prevenção e controle": [
-        "O controle do Aedes aegypti e do Aedes albopictus constitui a principal medida preventiva.",
-        "A eliminação de criadouros reduz significativamente a população do vetor.",
-        "Uso de repelentes, telas e roupas compridas diminui o risco de picadas.",
+        "O controle do Aedes aegypti e do Aedes albopictus, com eliminação de criadouros, constitui a principal medida preventiva.",
+        "O uso de repelentes, telas, roupas compridas e outras medidas de proteção individual reduz o risco de picadas.",
         "Idosos e gestantes devem receber proteção especial durante surtos.",
         "Pacientes devem evitar novas picadas durante a fase de viremia para reduzir a transmissão ao vetor.",
-        "A vigilância epidemiológica monitora circulação viral e ocorrência de surtos.",
+        "Pacientes com manifestações crônicas podem necessitar acompanhamento prolongado.",
         "Existem vacinas aprovadas em alguns países para grupos específicos, porém ainda não fazem parte da vacinação rotineira no Brasil."
       ],
 
-      "Tratamento": [
-        "Não existe antiviral específico aprovado para chikungunya.",
-        "O tratamento é predominantemente de suporte.",
-        "Hidratação adequada e repouso são recomendados durante a fase aguda.",
-        "Paracetamol ou dipirona são utilizados para controle da febre e da dor.",
+      "Tratamento e resistência medicamentosa": [
+        "Não existe antiviral específico aprovado para o tratamento da chikungunya.",
+        "O tratamento é predominantemente de suporte, com hidratação adequada, repouso e uso de paracetamol ou dipirona para controle da febre e da dor.",
         "Anti-inflamatórios não esteroidais podem ser utilizados somente após exclusão de dengue.",
         "Pacientes com artrite persistente podem necessitar fisioterapia, corticosteroides ou drogas modificadoras do curso da doença, como metotrexato, sob acompanhamento especializado.",
-        "A reabilitação física é fundamental para recuperação funcional dos pacientes com comprometimento articular prolongado."
+        "A reabilitação física é fundamental para recuperação funcional dos pacientes com comprometimento articular prolongado.",
+        "Não existe resistência medicamentosa clinicamente relevante, pois não há antivirais específicos aprovados.",
+        "A elevada taxa de mutação dos vírus RNA representa um potencial desafio para o desenvolvimento futuro de antivirais.",
+        "Estudos com antivirais e anticorpos monoclonais ainda estão em desenvolvimento, mantendo o tratamento sintomático, o controle da inflamação articular e a reabilitação como as principais estratégias terapêuticas."
       ],
-
-      "Resistência medicamentosa": [
-        "Não existe resistência medicamentosa clinicamente relevante, pois não há antivirais específicos aprovados para tratamento da chikungunya.",
-        "A elevada taxa de mutação dos vírus RNA representa potencial desafio para o desenvolvimento futuro de antivirais.",
-        "Estudos com antivirais e anticorpos monoclonais ainda estão em desenvolvimento.",
-        "A principal estratégia terapêutica permanece baseada em tratamento sintomático, controle da inflamação articular e reabilitação."
-      ]
     },
   
     "diferenciais": [
@@ -13827,11 +13065,8 @@ const DOENCAS = {
       ],
 
       "Agente etiológico": [
-        "Família Peribunyaviridae.",
-        "Gênero Orthobunyavirus.",
-        "Vírus Oropouche (OROV).",
-        "Vírus RNA fita simples de polaridade negativa (ssRNA−).",
-        "Genoma segmentado em três segmentos (L, M e S)."
+        "Família: Peribunyaviridae.",
+        "Gênero: Orthobunyavirus.",
       ],
 
       "Características microbiológicas": [
@@ -13842,7 +13077,6 @@ const DOENCAS = {
         "Necessita da RNA polimerase viral para iniciar a transcrição.",
         "Possui glicoproteínas de envelope responsáveis pela entrada celular.",
         "O genoma segmentado permite rearranjos genéticos (reassortment) entre cepas.",
-        "Pertence ao grupo dos Orthobunyavirus."
       ],
 
       "Estruturas importantes": [
@@ -13880,24 +13114,15 @@ const DOENCAS = {
         "Grande parte da população permanece suscetível devido à ausência de vacina."
       ],
 
-      "Ciclo de vida": [
+      "Ciclo de vida e patogênese": [
         "O maruim infectado inocula o vírus durante o repasto sanguíneo.",
-        "O vírus infecta inicialmente fibroblastos, queratinócitos e células dendríticas da pele.",
-        "Ocorre intensa replicação citoplasmática nas células infectadas.",
-        "As partículas virais alcançam os linfonodos regionais e posteriormente a circulação sanguínea.",
-        "A viremia permite disseminação para músculos, articulações, fígado e outros tecidos.",
-        "Em alguns pacientes ocorre invasão do sistema nervoso central.",
-        "Outro vetor adquire o vírus ao alimentar-se de indivíduo virêmico, reiniciando o ciclo."
-      ],
-
-      "Patogênese": [
-        "A infecção inicia-se após a inoculação do vírus pelo vetor durante o repasto sanguíneo.",
-        "O vírus replica-se inicialmente nas células da pele e dissemina-se rapidamente pela corrente sanguínea.",
-        "A infecção de monócitos, macrófagos, fibroblastos e células endoteliais desencadeia intensa produção de citocinas inflamatórias.",
-        "A resposta inflamatória sistêmica é responsável pela febre alta, cefaleia, mialgia e artralgia.",
+        "O vírus infecta inicialmente fibroblastos, queratinócitos e células dendríticas da pele, onde ocorre intensa replicação citoplasmática.",
+        "As partículas virais alcançam os linfonodos regionais e posteriormente a circulação sanguínea (viremia).",
+        "A disseminação hematogênica permite a infecção de monócitos, macrófagos, fibroblastos, células endoteliais, músculos, articulações, fígado e outros tecidos.",
+        "A intensa produção de citocinas inflamatórias desencadeia resposta inflamatória sistêmica responsável pela febre alta, cefaleia, mialgia e artralgia.",
         "Em parte dos pacientes ocorre invasão do sistema nervoso central, produzindo meningite ou encefalite.",
-        "A recorrência dos sintomas provavelmente decorre da persistência da resposta inflamatória após redução da carga viral.",
-        "Grande parte da lesão tecidual resulta da resposta imunológica do hospedeiro mais do que do efeito citopático direto do vírus."
+        "A recorrência dos sintomas provavelmente decorre da persistência da resposta inflamatória após redução da carga viral, sendo grande parte da lesão tecidual causada pela resposta imunológica do hospedeiro mais do que pelo efeito citopático direto do vírus.",
+        "Durante novo repasto sanguíneo, outro maruim adquire o vírus de indivíduos virêmicos, reiniciando o ciclo de transmissão."
       ],
 
       "Órgãos e células afetados": [
@@ -13916,65 +13141,31 @@ const DOENCAS = {
         "Recorrência clínica da febre do Oropouche."
       ],
 
-      "Manifestações clínicas": [
+      "Manifestações clínicas e achados para suspeita diagnóstica": [
         "Após incubação de quatro a oito dias ocorre febre alta de início súbito.",
         "Cefaleia intensa, dor retro-orbitária, mialgia e artralgia constituem as manifestações mais frequentes.",
-        "Calafrios, prostração, náuseas, vômitos e tontura são comuns durante a fase aguda.",
-        "Fotofobia pode estar presente em parte dos pacientes.",
-        "Exantema maculopapular ocorre em uma parcela dos casos.",
+        "Calafrios, prostração, náuseas, vômitos, tontura e fotofobia são comuns durante a fase aguda.",
+        "Exantema maculopapular pode ocorrer em parte dos pacientes.",
         "Entre 30% e 60% dos pacientes apresentam recorrência dos sintomas uma a duas semanas após melhora inicial.",
-        "Casos graves podem evoluir com meningite, encefalite ou meningoencefalite.",
-        "A maioria das infecções apresenta evolução benigna e autolimitada."
+        "Casos graves podem evoluir com meningite, encefalite ou meningoencefalite, com líquor apresentando pleocitose linfocitária.",
+        "A suspeita diagnóstica deve ser considerada em pacientes com síndrome febril aguda procedentes de áreas com circulação do OROV, especialmente quando houver história de exposição a picadas de maruim (Culicoides paraensis).",
       ],
 
-      "Achados para suspeita diagnóstica": [
-        "Síndrome febril aguda em indivíduo procedente de área com circulação do OROV.",
-        "Febre alta de início súbito associada à cefaleia intensa, mialgia e artralgia.",
-        "Dor retro-orbitária e fotofobia.",
-        "Recorrência dos sintomas uma a duas semanas após melhora inicial.",
-        "Exantema maculopapular durante a fase aguda.",
-        "História de exposição a picadas de maruim (Culicoides paraensis).",
-        "Quadro semelhante a dengue, chikungunya ou Zika com testes negativos para essas arboviroses.",
-        "RT-PCR positivo para OROV.",
-        "Sorologia IgM positiva.",
-        "Líquor com pleocitose linfocitária nos casos de acometimento neurológico."
-      ],
-
-      "Diagnóstico": [
+      "Diagnóstico e alterações laboratoriais": [
         "O diagnóstico baseia-se na associação entre quadro clínico, epidemiologia e métodos laboratoriais.",
-        "A RT-PCR constitui o método de escolha durante a fase aguda por detectar o RNA viral no sangue ou em outros materiais clínicos.",
-        "A sorologia para IgM torna-se útil após os primeiros dias de doença.",
-        "A sorologia IgG auxilia na confirmação de infecção tardia ou pregressa.",
-        "O isolamento viral permanece restrito a laboratórios de referência.",
-        "Nos casos neurológicos, RT-PCR e sorologia podem ser realizados no líquor.",
-        "O diagnóstico diferencial deve ser realizado principalmente com dengue, chikungunya, Zika, Mayaro e outras arboviroses."
+        "A RT-PCR constitui o método de escolha durante a fase aguda por detectar o RNA viral no sangue ou em outros materiais clínicos, confirmando a infecção durante a viremia.",
+        "A sorologia IgM torna-se útil após os primeiros dias de doença e indica infecção recente, enquanto a IgG evidencia infecção tardia ou pregressa.",
+        "Leucopenia discreta e linfopenia podem ocorrer durante a fase aguda.",
+        "PCR discretamente elevada reflete a resposta inflamatória sistêmica, e as plaquetas geralmente permanecem normais ou discretamente reduzidas.",
+        "Nos casos de acometimento neurológico, RT-PCR e sorologia podem ser realizados no líquor, que frequentemente apresenta pleocitose linfocitária.",
       ],
 
-      "Achados histológicos": [
-        "Infiltrado inflamatório mononuclear perivascular.",
-        "Edema intersticial.",
-        "Congestão vascular.",
+      "Achados histológicos e lâminas clássicas": [
+        "Infiltrado inflamatório mononuclear perivascular em tecidos acometidos.",
+        "Edema intersticial e congestão vascular.",
         "Inflamação mononuclear em múltiplos tecidos.",
         "Meningite linfocitária nos casos com acometimento do sistema nervoso central.",
-        "Alterações histológicas geralmente inespecíficas, compatíveis com infecção viral."
-      ],
-
-      "Lâminas clássicas": [
-        "Tecido com infiltrado inflamatório mononuclear perivascular.",
-        "Edema intersticial.",
-        "Meningite linfocitária.",
-        "Inflamação mononuclear em tecidos acometidos."
-      ],
-
-      "Alterações laboratoriais": [
-        "RT-PCR positivo: confirma infecção durante a fase de viremia.",
-        "IgM positiva: indica infecção recente.",
-        "IgG positiva: evidencia infecção prévia ou fase tardia.",
-        "Leucopenia discreta: frequente durante a fase aguda.",
-        "Linfopenia: pode ocorrer nos primeiros dias da infecção.",
-        "PCR discretamente elevada: reflete resposta inflamatória sistêmica.",
-        "Plaquetas geralmente normais ou discretamente reduzidas.",
-        "Líquor com pleocitose linfocitária: observado nos casos de meningite ou encefalite."
+        "As alterações histológicas são geralmente inespecíficas, compatíveis com infecção viral."
       ],
 
       "Complicações": [
@@ -13991,7 +13182,7 @@ const DOENCAS = {
       "Resumo da resposta imune": [
         {
           "tipo": "imagem",
-          "src": "assets/Imuno_Arbovirus.png"
+          "src": "assets/Imuno_RNA_viral_02.png"
         }
       ],
 
@@ -14018,37 +13209,23 @@ const DOENCAS = {
         "A recorrência clínica parece estar relacionada principalmente à persistência da resposta inflamatória após a redução da carga viral."
       ],
 
-      "Vigilância": [
-        "A febre do Oropouche integra a vigilância das arboviroses emergentes.",
-        "A notificação dos casos permite identificar precocemente surtos e expansão geográfica da doença.",
-        "A vigilância epidemiológica monitora circulação viral, distribuição dos vetores e ocorrência de casos neurológicos.",
-        "A caracterização molecular das cepas circulantes auxilia no monitoramento epidemiológico e na identificação de rearranjos genéticos."
-      ],
-
-      "Prevenção e controle": [
-        "O controle dos vetores, principalmente do maruim (Culicoides paraensis), constitui a principal medida preventiva.",
-        "Uso de repelentes, roupas compridas, telas e mosquiteiros reduz o risco de infecção.",
-        "A redução dos criadouros e o manejo ambiental diminuem a densidade vetorial.",
-        "A proteção individual é recomendada durante atividades em áreas endêmicas.",
-        "A vigilância epidemiológica permite adoção precoce de medidas de controle durante surtos.",
+      "Vigilância, prevenção e controle": [
+        "A febre do Oropouche integra a vigilância das arboviroses emergentes, sendo a notificação dos casos fundamental para identificação precoce de surtos e expansão geográfica da doença.",
+        "A vigilância epidemiológica monitora a circulação viral, a distribuição dos vetores, a ocorrência de casos neurológicos e a caracterização molecular das cepas circulantes, auxiliando na identificação de rearranjos genéticos.",
+        "O controle dos vetores, principalmente do maruim (Culicoides paraensis), associado à redução dos criadouros e ao manejo ambiental, constitui a principal medida preventiva.",
+        "O uso de repelentes, roupas compridas, telas, mosquiteiros e outras medidas de proteção individual reduz o risco de infecção, especialmente em áreas endêmicas.",
         "Não existe vacina disponível para uso humano."
       ],
 
-      "Tratamento": [
-        "O tratamento é predominantemente de suporte.",
-        "Hidratação adequada, repouso e controle da febre constituem as principais medidas terapêuticas.",
-        "Paracetamol ou dipirona podem ser utilizados para controle da febre e da dor.",
-        "Não existem antivirais específicos aprovados para tratamento da febre do Oropouche.",
-        "Casos neurológicos necessitam internação, monitorização e tratamento de suporte conforme a complicação apresentada.",
-        "O acompanhamento clínico é recomendado devido à possibilidade de recorrência dos sintomas."
+      "Tratamento e resistência medicamentosa": [
+        "Não existem antivirais específicos aprovados para o tratamento da febre do Oropouche.",
+        "O tratamento é predominantemente de suporte, com hidratação adequada, repouso e uso de paracetamol ou dipirona para controle da febre e da dor.",
+        "Casos com acometimento neurológico necessitam internação, monitorização e tratamento de suporte conforme a complicação apresentada.",
+        "O acompanhamento clínico é recomendado devido à possibilidade de recorrência dos sintomas.",
+        "Não existe resistência medicamentosa clinicamente relevante, pois não há antivirais específicos aprovados.",
+        "A elevada variabilidade genética decorrente do genoma segmentado representa um potencial desafio para o desenvolvimento futuro de antivirais.",
+        "Estudos com antivirais específicos ainda estão em desenvolvimento, mantendo as medidas de suporte clínico como a principal estratégia terapêutica."
       ],
-
-      "Resistência medicamentosa": [
-        "Não existe resistência medicamentosa clinicamente relevante, pois não há antivirais específicos aprovados para o tratamento da febre do Oropouche.",
-        "A elevada variabilidade genética decorrente do genoma segmentado representa potencial desafio para o desenvolvimento futuro de antivirais.",
-        "Estudos envolvendo antivirais específicos ainda estão em desenvolvimento.",
-        "A principal abordagem terapêutica permanece baseada em medidas de suporte clínico."
-      ]
     },
   
     "diferenciais": [
@@ -14124,31 +13301,18 @@ const DOENCAS = {
         "A infecção por um dos quatro sorotipos confere imunidade permanente apenas contra o sorotipo infectante, sendo a infecção secundária por sorotipo diferente o principal fator de risco para dengue grave devido ao fenômeno de amplificação dependente de anticorpos (ADE)."
       ],
 
-      "Agente etiológico": [
+      "Agente etiológico, características microbiológicas e estruturas importantes": [
         "Família Flaviviridae, gênero Flavivirus.",
-        "Vírus da dengue (DENV).",
-        "Quatro sorotipos antigenicamente distintos: DENV-1, DENV-2, DENV-3 e DENV-4."
-      ],
-
-      "Características microbiológicas": [
-        "Vírus RNA fita simples de sentido positivo (ssRNA+).",
-        "Vírus envelopado.",
-        "Capsídeo icosaédrico.",
-        "Replicação exclusivamente citoplasmática.",
-        "RNA viral atua diretamente como mRNA após entrar na célula.",
-        "Família Flaviviridae.",
-        "Gênero Flavivirus.",
-        "Quatro sorotipos antigenicamente distintos.",
-        "Baixa estabilidade ambiental devido ao envelope lipídico.",
-        "Transmitido principalmente pelos mosquitos Aedes aegypti e Aedes albopictus."
-      ],
-
-      "Estruturas importantes": [
-        "Proteína C, responsável pela formação do capsídeo viral.",
-        "Proteína prM/M, importante para montagem e maturação das partículas virais.",
-        "Glicoproteína E, responsável pela ligação aos receptores celulares, fusão de membranas e principal alvo dos anticorpos neutralizantes.",
-        "Proteína NS1, secretada durante a infecção, envolvida na ativação do complemento, lesão endotelial e utilizada como marcador diagnóstico.",
-        "Proteínas não estruturais NS2A, NS2B, NS3, NS4A, NS4B e NS5, responsáveis pela replicação viral e modulação da resposta imune."
+        "Vírus da dengue (DENV), composto por quatro sorotipos antigenicamente distintos: DENV-1, DENV-2, DENV-3 e DENV-4.",
+        "Vírus RNA fita simples de sentido positivo (ssRNA+), envelopado, com capsídeo icosaédrico e replicação exclusivamente citoplasmática.",
+        "O RNA viral atua diretamente como mRNA após entrar na célula.",
+        "Apresenta baixa estabilidade ambiental devido ao envelope lipídico.",
+        "É transmitido principalmente pelos mosquitos Aedes aegypti e Aedes albopictus.",
+        "A proteína C é responsável pela formação do capsídeo viral.",
+        "A proteína prM/M participa da montagem e maturação das partículas virais.",
+        "A glicoproteína E medeia a ligação aos receptores celulares, a fusão de membranas e constitui o principal alvo dos anticorpos neutralizantes.",
+        "A proteína NS1 participa da lesão endotelial, da ativação do sistema complemento e é utilizada como importante marcador diagnóstico.",
+        "As proteínas não estruturais NS2A, NS2B, NS3, NS4A, NS4B e NS5 atuam na replicação viral e na modulação da resposta imune do hospedeiro."
       ],
 
       "Principais fatores de virulência": [
@@ -14180,27 +13344,16 @@ const DOENCAS = {
         "Alta densidade vetorial favorece epidemias."
       ],
 
-      "Ciclo de vida": [
+      "Ciclo de vida e patogênese": [
         "A fêmea infectada do Aedes inocula o vírus durante o repasto sanguíneo.",
-        "O vírus infecta inicialmente células dendríticas, monócitos e macrófagos presentes na pele.",
-        "Após intensa replicação local ocorre disseminação para linfonodos regionais.",
-        "Desenvolve-se viremia com disseminação sistêmica para diversos órgãos.",
-        "O vírus infecta principalmente monócitos, macrófagos, células dendríticas, hepatócitos e células endoteliais.",
-        "Novas partículas virais são produzidas no citoplasma e liberadas por exocitose.",
-        "Outro mosquito torna-se infectado ao alimentar-se de indivíduo virêmico.",
-        "No mosquito, o vírus replica-se inicialmente no intestino médio, dissemina-se pela hemolinfa e alcança as glândulas salivares, tornando o vetor capaz de transmitir a infecção."
-      ],
-
-      "Patogênese": [
-        "A infecção inicia-se após inoculação viral durante a picada do mosquito.",
-        "O vírus replica-se inicialmente em células dendríticas e monócitos da pele.",
-        "A viremia promove disseminação para tecidos ricos em células do sistema mononuclear fagocítico.",
-        "A infecção de monócitos, macrófagos e células dendríticas desencadeia intensa resposta inflamatória.",
-        "Citocinas pró-inflamatórias e mediadores vasoativos aumentam a permeabilidade vascular.",
-        "A proteína NS1 contribui diretamente para lesão endotelial e ativação do sistema complemento.",
-        "O extravasamento plasmático provoca hemoconcentração, hipotensão e choque nas formas graves.",
-        "A trombocitopenia, alterações da coagulação e lesão endotelial favorecem manifestações hemorrágicas.",
-        "Na infecção secundária por sorotipo diferente, o fenômeno ADE aumenta a entrada viral em células com receptores Fcγ, intensificando a replicação viral e a resposta inflamatória."
+        "O vírus infecta inicialmente células dendríticas, monócitos e macrófagos da pele, onde ocorre intensa replicação local.",
+        "Após a disseminação para os linfonodos regionais, desenvolve-se viremia com disseminação sistêmica para diversos órgãos.",
+        "O vírus infecta principalmente monócitos, macrófagos, células dendríticas, hepatócitos e células endoteliais, produzindo novas partículas virais no citoplasma que são liberadas por exocitose.",
+        "A intensa resposta inflamatória desencadeada pela infecção dessas células, associada à produção de citocinas pró-inflamatórias e mediadores vasoativos, aumenta a permeabilidade vascular.",
+        "A proteína NS1 contribui diretamente para a lesão endotelial e para a ativação do sistema complemento.",
+        "O extravasamento plasmático provoca hemoconcentração, hipotensão e choque nas formas graves, enquanto a trombocitopenia, as alterações da coagulação e a lesão endotelial favorecem manifestações hemorrágicas.",
+        "Na infecção secundária por sorotipo diferente, o fenômeno ADE aumenta a entrada viral em células que expressam receptores Fcγ, intensificando a replicação viral e a resposta inflamatória.",
+        "Durante novo repasto sanguíneo, outro mosquito adquire o vírus de indivíduos virêmicos; no vetor, o vírus replica-se inicialmente no intestino médio, dissemina-se pela hemolinfa e alcança as glândulas salivares, reiniciando o ciclo de transmissão."
       ],
 
       "Órgãos e células afetados": [
@@ -14222,66 +13375,38 @@ const DOENCAS = {
         "Insuficiência renal aguda."
       ],
 
-      "Manifestações clínicas": [
-        "Após período de incubação de quatro a dez dias, inicia-se febre alta de início súbito acompanhada de cefaleia intensa, dor retro-orbitária, mialgia, artralgia e prostração.",
-        "Exantema maculopapular, náuseas, vômitos e fadiga são manifestações frequentes durante a fase febril.",
-        "A dor muscular intensa caracteriza a chamada 'febre quebra-ossos'.",
+      "Manifestações clínicas e achados para suspeita diagnóstica": [
+        "Após período de incubação de quatro a dez dias, inicia-se febre alta de início súbito acompanhada de cefaleia intensa, dor retro-orbitária, mialgia, artralgia, prostração e fadiga.",
+        "Exantema maculopapular, náuseas e vômitos são manifestações frequentes durante a fase febril.",
+        "A intensa mialgia caracteriza a chamada 'febre quebra-ossos'.",
+        "A suspeita diagnóstica deve ser considerada em pacientes com síndrome febril aguda residentes ou procedentes de áreas com transmissão de dengue, especialmente quando houver história de exposição ao Aedes aegypti ou Aedes albopictus.",
         "A fase crítica ocorre geralmente entre o terceiro e o sétimo dia de doença, coincidindo com a queda da febre.",
-        "Nesse período podem surgir dor abdominal intensa, vômitos persistentes, hepatomegalia, sangramento de mucosas e sinais de extravasamento plasmático.",
+        "Nesse período podem surgir sinais de alarme, como dor abdominal intensa, vômitos persistentes, hepatomegalia, sangramento de mucosas, letargia e sinais de extravasamento plasmático.",
+        "Hemoconcentração associada à queda progressiva das plaquetas, leucopenia durante a fase febril, teste do laço positivo e detecção do antígeno NS1 nos primeiros dias da doença reforçam a suspeita diagnóstica.",
+        "Infecção prévia por dengue aumenta o risco de dengue grave por um sorotipo diferente.",
         "Nas formas graves desenvolvem-se hemoconcentração, choque hipovolêmico, hemorragias, insuficiência de múltiplos órgãos e óbito.",
         "A maioria dos pacientes evolui para recuperação completa durante a fase de convalescença, com reabsorção gradual do líquido extravasado."
       ],
 
-      "Achados para suspeita diagnóstica": [
-        "Febre alta de início súbito em indivíduo residente ou procedente de área com transmissão de dengue.",
-        "Dor retro-orbitária, mialgia intensa, artralgia e exantema.",
-        "Sinais de alarme, como dor abdominal intensa, vômitos persistentes, sangramento de mucosas, hepatomegalia e letargia.",
-        "Hemoconcentração associada à queda progressiva das plaquetas.",
-        "Leucopenia durante a fase febril.",
-        "Teste do laço positivo.",
-        "Detecção do antígeno NS1 nos primeiros dias da doença.",
-        "História de exposição ao Aedes aegypti ou Aedes albopictus.",
-        "Infecção prévia por dengue aumentando a suspeita de dengue grave.",
-        "Choque ou extravasamento plasmático durante a fase crítica."
-      ],
-
-      "Diagnóstico": [
+      "Diagnóstico e alterações laboratoriais": [
         "O diagnóstico baseia-se na associação entre quadro clínico, dados epidemiológicos e exames laboratoriais.",
-        "O teste para detecção do antígeno NS1 apresenta maior sensibilidade durante os primeiros cinco dias de sintomas.",
-        "A RT-PCR constitui o método de maior sensibilidade para confirmação durante a fase de viremia e permite identificar o sorotipo viral.",
-        "A sorologia IgM torna-se detectável geralmente após o quinto dia de doença.",
-        "A sorologia IgG auxilia na identificação de infecção prévia e na diferenciação entre infecção primária e secundária.",
+        "O teste para detecção do antígeno NS1 apresenta maior sensibilidade durante os primeiros cinco dias de sintomas, enquanto a RT-PCR constitui o método de maior sensibilidade para confirmação durante a fase de viremia e permite identificar o sorotipo viral.",
+        "A sorologia IgM torna-se detectável geralmente após o quinto dia de doença e indica infecção recente, enquanto a IgG auxilia na identificação de infecção prévia e na diferenciação entre infecção primária e secundária.",
         "Hemograma seriado com avaliação do hematócrito e da contagem de plaquetas é fundamental para estratificação da gravidade.",
+        "Leucopenia e linfopenia inicial são frequentes durante a fase febril.",
+        "Plaquetopenia decorre da redução da produção medular, destruição imunomediada e consumo periférico.",
+        "Hemoconcentração (hematócrito elevado) e hipoalbuminemia refletem o extravasamento plasmático e constituem importantes marcadores de gravidade.",
+        "Elevação de AST e ALT indica acometimento hepático.",
         "Os critérios clínicos da Organização Mundial da Saúde e do Ministério da Saúde orientam a classificação em dengue sem sinais de alarme, com sinais de alarme e dengue grave."
       ],
 
-      "Achados histológicos": [
-        "Edema perivascular decorrente do aumento da permeabilidade capilar.",
-        "Congestão vascular difusa.",
-        "Necrose hepatocelular focal.",
-        "Infiltrado inflamatório mononuclear discreto.",
-        "Hemorragias em diferentes tecidos.",
-        "Edema intersticial em múltiplos órgãos nas formas graves."
-      ],
-
-      "Lâminas clássicas": [
-        "Fígado com necrose hepatocelular focal e infiltrado mononuclear.",
-        "Congestão vascular e edema perivascular.",
-        "Hemorragias perivasculares.",
+      "Achados histológicos e lâminas clássicas": [
+        "Congestão vascular difusa e edema perivascular decorrente do aumento da permeabilidade capilar.",
+        "Fígado com necrose hepatocelular focal e infiltrado inflamatório mononuclear discreto.",
+        "Hemorragias perivasculares e em diferentes tecidos.",
         "Baço com hiperplasia do sistema mononuclear fagocítico.",
-        "Medula óssea com hipoplasia transitória."
-      ],
-
-      "Alterações laboratoriais": [
-        "Leucopenia: resulta da supressão transitória da medula óssea e do consumo periférico de leucócitos.",
-        "Linfopenia inicial: comum durante a fase febril.",
-        "Plaquetopenia: decorre da redução da produção medular, destruição imunomediada e consumo periférico.",
-        "Hemoconcentração (hematócrito elevado): indica extravasamento plasmático e constitui importante marcador de gravidade.",
-        "Elevação de AST e ALT: reflete acometimento hepático.",
-        "Hipoalbuminemia: consequência da perda plasmática nas formas graves.",
-        "NS1 positivo: evidencia circulação da proteína viral durante a fase inicial da doença.",
-        "RT-PCR positivo: confirma a presença do RNA viral.",
-        "IgM e IgG positivas: variam conforme a fase clínica e o tipo de infecção (primária ou secundária)."
+        "Medula óssea com hipoplasia transitória.",
+        "Edema intersticial em múltiplos órgãos nas formas graves."
       ],
 
       "Complicações": [
@@ -14300,7 +13425,7 @@ const DOENCAS = {
       "Resumo da resposta imune": [
         {
           "tipo": "imagem",
-          "src": "assets/Imuno_Virus_Citoplasmatico.png"
+          "src": "assets/Imuno_RNA_viral_02.png"
         }
       ],
 
@@ -14328,38 +13453,26 @@ const DOENCAS = {
         "Grande parte da lesão tecidual resulta da intensa resposta inflamatória do hospedeiro, e não apenas do efeito citopático viral."
       ],
 
-      "Vigilância": [
+      "Vigilância, prevenção e controle": [
         "A dengue é doença de notificação compulsória.",
-        "A vigilância epidemiológica monitora incidência, circulação dos sorotipos e ocorrência de surtos e epidemias.",
-        "A vigilância laboratorial acompanha os sorotipos circulantes e identifica o surgimento de novos genótipos.",
-        "A vigilância entomológica monitora os índices de infestação por Aedes e orienta medidas de controle vetorial.",
-        "O reconhecimento precoce dos sinais de alarme permite reduzir significativamente a mortalidade."
+        "A vigilância epidemiológica monitora a incidência, a circulação dos sorotipos e a ocorrência de surtos e epidemias.",
+        "A vigilância laboratorial acompanha os sorotipos circulantes e identifica o surgimento de novos genótipos, enquanto a vigilância entomológica monitora os índices de infestação por Aedes e orienta as medidas de controle vetorial.",
+        "O reconhecimento precoce dos sinais de alarme e a notificação dos casos contribuem para reduzir a mortalidade e controlar surtos.",
+        "A eliminação dos criadouros do Aedes aegypti e do Aedes albopictus constitui a principal medida preventiva.",
+        "O uso de repelentes, roupas compridas, telas, mosquiteiros e a educação da população para eliminação de recipientes com água parada reduzem o risco de transmissão.",
+        "Vacinas contra dengue estão disponíveis para grupos específicos conforme as recomendações nacionais."
       ],
 
-      "Prevenção e controle": [
-        "Eliminação dos criadouros do Aedes aegypti e do Aedes albopictus constitui a principal medida preventiva.",
-        "Uso de repelentes, roupas compridas, telas e mosquiteiros reduz o risco de infecção.",
-        "Educação da população para eliminação de recipientes com água parada diminui a densidade vetorial.",
-        "Notificação precoce dos casos auxilia no controle de surtos.",
-        "Vacinas contra dengue estão disponíveis para grupos específicos conforme recomendações nacionais.",
-        "A vigilância epidemiológica e entomológica permite direcionar medidas de controle e monitorar a circulação viral."
-      ],
-
-      "Tratamento": [
-        "Não existe antiviral específico aprovado para dengue.",
+      "Tratamento e resistência medicamentosa": [
+        "Não existe antiviral específico aprovado para o tratamento da dengue.",
         "A hidratação precoce e adequada constitui a principal medida terapêutica.",
-        "Paracetamol ou dipirona são indicados para controle da febre e da dor.",
-        "Ácido acetilsalicílico e anti-inflamatórios não esteroidais devem ser evitados devido ao aumento do risco de sangramento.",
-        "Monitorização seriada do hematócrito, plaquetas e sinais de alarme orienta a conduta clínica.",
+        "Paracetamol ou dipirona são indicados para controle da febre e da dor, enquanto ácido acetilsalicílico e anti-inflamatórios não esteroidais devem ser evitados devido ao aumento do risco de sangramento.",
+        "Monitorização seriada do hematócrito, da contagem de plaquetas e dos sinais de alarme orienta a conduta clínica.",
         "Reposição volêmica intravenosa imediata é indicada nos casos com extravasamento plasmático ou choque.",
-        "Hemoderivados devem ser utilizados apenas em situações específicas de hemorragia importante ou distúrbios graves da coagulação."
+        "Hemoderivados devem ser utilizados apenas em situações específicas de hemorragia importante ou distúrbios graves da coagulação.",
+        "Não existe resistência medicamentosa clinicamente relevante, pois não há antivirais específicos aprovados.",
+        "A elevada taxa de mutação dos vírus RNA favorece variabilidade genética entre cepas, porém sem impacto terapêutico direto na prática clínica atual, mantendo o diagnóstico precoce, a hidratação adequada, o controle vetorial e a vacinação dos grupos indicados como as principais estratégias para redução da morbimortalidade."
       ],
-
-      "Resistência medicamentosa": [
-        "Não existe resistência medicamentosa clinicamente relevante, pois não há antivirais específicos aprovados para o tratamento da dengue.",
-        "A elevada taxa de mutação dos vírus RNA favorece variabilidade genética entre cepas, porém isso não possui impacto terapêutico direto na prática clínica atual.",
-        "A principal estratégia para redução da morbimortalidade permanece baseada no diagnóstico precoce, hidratação adequada, controle vetorial e vacinação nos grupos indicados."
-      ]
     },
   
     "diferenciais": [
@@ -14430,31 +13543,15 @@ const DOENCAS = {
         "Apresenta dois ciclos epidemiológicos distintos: silvestre e urbano, sendo o ciclo silvestre o responsável pelos casos registrados atualmente no Brasil."
       ],
 
-      "Agente etiológico": [
-        "Vírus da febre amarela (Yellow Fever Virus - YFV).",
-        "Família Flaviviridae.",
-        "Gênero Flavivirus.",
-        "Vírus RNA fita simples de sentido positivo (ssRNA+).",
-        "Existe apenas um sorotipo conhecido."
-      ],
-
-      "Características microbiológicas": [
-        "Vírus RNA fita simples de sentido positivo (ssRNA+).",
-        "Vírus envelopado.",
-        "Capsídeo icosaédrico.",
-        "Família Flaviviridae.",
-        "Gênero Flavivirus.",
-        "Replicação exclusivamente citoplasmática.",
-        "Proteínas estruturais C, prM/M e glicoproteína E.",
-        "Único sorotipo, conferindo imunidade duradoura após infecção natural ou vacinação."
-      ],
-
-      "Estruturas importantes": [
-        "RNA fita simples de sentido positivo que funciona diretamente como mRNA após a entrada na célula.",
-        "Glicoproteína E, responsável pela ligação aos receptores celulares e fusão do envelope viral com a membrana da célula hospedeira.",
-        "Proteína prM/M, importante na maturação das partículas virais.",
-        "Proteína C, responsável pela formação do nucleocapsídeo.",
-        "Proteínas não estruturais (NS1, NS2A, NS2B, NS3, NS4A, NS4B e NS5), envolvidas na replicação viral e na modulação da resposta imune."
+      "Agente etiológico, características microbiológicas e estruturas importantes": [
+        "Vírus da febre amarela, Família Flaviviridae e Gênero Flavivirus.",
+        "Vírus RNA fita simples de sentido positivo (ssRNA+), envelopado, com capsídeo icosaédrico e replicação exclusivamente citoplasmática.",
+        "Existe apenas um sorotipo, conferindo imunidade duradoura após infecção natural ou vacinação.",
+        "O RNA viral funciona diretamente como mRNA após a entrada na célula.",
+        "A proteína C forma o nucleocapsídeo viral.",
+        "A proteína prM/M participa da montagem e maturação das partículas virais.",
+        "A glicoproteína E medeia a ligação aos receptores celulares, a fusão do envelope viral com a membrana da célula hospedeira e constitui o principal alvo dos anticorpos neutralizantes.",
+        "As proteínas não estruturais NS1, NS2A, NS2B, NS3, NS4A, NS4B e NS5 participam da replicação viral e da modulação da resposta imune."
       ],
 
       "Principais fatores de virulência": [
@@ -14483,24 +13580,15 @@ const DOENCAS = {
         "Baixa cobertura vacinal favorece o surgimento de surtos."
       ],
 
-      "Ciclo de vida": [
+      "Ciclo de vida e patogênese": [
         "O mosquito infectado inocula o vírus durante o repasto sanguíneo.",
-        "O vírus infecta inicialmente células dendríticas e macrófagos presentes na pele.",
-        "Após intensa replicação local, alcança os linfonodos regionais.",
-        "A seguir desenvolve-se viremia, permitindo disseminação sistêmica.",
-        "O vírus apresenta importante tropismo pelo fígado, infectando hepatócitos e células de Kupffer.",
-        "Também pode atingir rins, medula óssea, endotélio vascular, baço, coração e outros órgãos.",
-        "Novos mosquitos adquirem o vírus ao se alimentarem de indivíduos ou primatas virêmicos, reiniciando o ciclo de transmissão."
-      ],
-
-      "Patogênese": [
-        "A infecção inicia-se após a inoculação do vírus pela picada do mosquito infectado.",
-        "O vírus replica-se inicialmente em células dendríticas e macrófagos da pele.",
-        "Após atingir os linfonodos ocorre viremia, permitindo disseminação sistêmica.",
-        "O fígado constitui o principal órgão-alvo, ocorrendo intensa infecção de hepatócitos e células de Kupffer.",
-        "A necrose hepatocelular, principalmente na região médio-zonal dos lóbulos hepáticos, compromete a síntese de fatores de coagulação.",
-        "A resposta inflamatória sistêmica e a lesão endotelial favorecem aumento da permeabilidade vascular e hemorragias.",
-        "Nas formas graves desenvolvem-se insuficiência hepática, insuficiência renal, distúrbios da coagulação, choque e falência múltipla de órgãos."
+        "O vírus infecta inicialmente células dendríticas e macrófagos da pele, onde ocorre intensa replicação local.",
+        "Após alcançar os linfonodos regionais, desenvolve-se viremia com disseminação sistêmica.",
+        "O vírus apresenta importante tropismo por hepatócitos e células de Kupffer, podendo também infectar rins, medula óssea, baço, endotélio vascular, coração e outros órgãos.",
+        "A necrose hepatocelular, principalmente na região médio-zonal dos lóbulos hepáticos, compromete a síntese dos fatores de coagulação.",
+        "A resposta inflamatória sistêmica e a lesão endotelial favorecem aumento da permeabilidade vascular, hemorragias e distúrbios da coagulação.",
+        "Nas formas graves desenvolvem-se insuficiência hepática, insuficiência renal, choque e falência múltipla de órgãos.",
+        "Durante novo repasto sanguíneo, mosquitos adquirem o vírus ao se alimentarem de indivíduos ou primatas virêmicos, reiniciando o ciclo de transmissão."
       ],
 
       "Órgãos e células afetados": [
@@ -14523,65 +13611,33 @@ const DOENCAS = {
         "Falência múltipla de órgãos."
       ],
 
-      "Manifestações clínicas": [
-        "O período de incubação varia geralmente entre três e seis dias.",
-        "A fase inicial caracteriza-se por febre alta, cefaleia intensa, mialgia, calafrios, náuseas e vômitos.",
+      "Manifestações clínicas e achados para suspeita diagnóstica": [
+        "Após incubação de três a seis dias, inicia-se febre alta acompanhada de cefaleia intensa, mialgia, calafrios, náuseas e vômitos.",
         "Após breve período de melhora clínica, parte dos pacientes evolui para a fase tóxica.",
         "A fase tóxica caracteriza-se por icterícia, dor abdominal, oligúria, insuficiência hepática e insuficiência renal.",
         "Hemorragias digestivas, gengivorragia, epistaxe e hematêmese ('vômito negro') podem ocorrer nas formas graves.",
-        "Pode haver alteração do nível de consciência decorrente de encefalopatia hepática.",
         "O sinal de Faget (bradicardia relativa associada à febre) constitui achado clínico clássico.",
-        "Os casos graves apresentam elevada letalidade quando evoluem com choque e falência múltipla de órgãos."
+        "A suspeita diagnóstica deve ser considerada em indivíduos provenientes de áreas endêmicas ou com exposição recente à mata, especialmente quando não vacinados ou diante de epizootias em primatas não humanos.",
+        "Os casos graves evoluem com choque, encefalopatia hepática, falência múltipla de órgãos e elevada letalidade."
       ],
 
-      "Achados para suspeita diagnóstica": [
-        "Febre alta de início súbito em indivíduo procedente de área endêmica ou com exposição recente à mata.",
-        "Icterícia associada à síndrome febril aguda.",
-        "Sinal de Faget (bradicardia relativa associada à febre).",
-        "Hemorragias espontâneas ou hematêmese ('vômito negro').",
-        "Insuficiência hepática e renal de evolução rápida.",
-        "Ausência de vacinação contra febre amarela.",
-        "História de epizootias ou morte de primatas não humanos na região.",
-        "RT-PCR ou IgM positivos para febre amarela."
-      ],
-
-      "Diagnóstico": [
+      "Diagnóstico e alterações laboratoriais": [
         "O diagnóstico baseia-se na associação entre quadro clínico, história epidemiológica e exames laboratoriais específicos.",
         "A RT-PCR constitui o principal método durante a fase de viremia, geralmente até o quinto dia de doença.",
-        "A sorologia para IgM torna-se positiva após os primeiros dias de infecção.",
-        "O PRNT (teste de neutralização por redução de placas) pode ser utilizado para confirmação em situações especiais.",
+        "A sorologia IgM torna-se positiva após os primeiros dias de infecção, enquanto o PRNT pode ser utilizado para confirmação em situações especiais.",
         "A imuno-histoquímica e a RT-PCR em tecidos auxiliam no diagnóstico dos casos fatais.",
-        "Devem ser realizados exames laboratoriais para avaliação da função hepática, renal e da coagulação.",
+        "Devem ser realizados exames para avaliação da função hepática, renal e da coagulação.",
+        "Leucopenia com linfopenia, plaquetopenia, elevação acentuada de AST e ALT (geralmente com AST superior à ALT), hiperbilirrubinemia direta, alargamento do TP e TTPa, elevação da creatinina e ureia, além de proteinúria e albuminúria, são alterações laboratoriais frequentes.",
         "O diagnóstico diferencial inclui dengue grave, leptospirose, hepatites virais e malária."
       ],
 
-      "Achados histológicos": [
-        "Necrose hepatocelular predominantemente médio-zonal.",
-        "Corpos apoptóticos de Councilman.",
-        "Esteatose microvesicular.",
+      "Achados histológicos e lâminas clássicas": [
+        "Fígado com necrose hepatocelular predominantemente médio-zonal.",
+        "Corpos apoptóticos de Councilman (hepatócitos apoptóticos).",
+        "Esteatose microvesicular hepática.",
         "Congestão e hemorragia hepática.",
         "Necrose tubular aguda nos rins.",
-        "Os achados refletem intensa lesão viral e inflamatória, principalmente no fígado."
-      ],
-
-      "Lâminas clássicas": [
-        "Fígado com necrose médio-zonal dos hepatócitos.",
-        "Corpos de Councilman (hepatócitos apoptóticos).",
-        "Esteatose microvesicular hepática.",
-        "Necrose tubular aguda renal.",
-        "Congestão e hemorragias em múltiplos órgãos."
-      ],
-
-      "Alterações laboratoriais": [
-        "RT-PCR positiva para YFV durante a fase inicial da doença.",
-        "IgM positiva após os primeiros dias de infecção.",
-        "Leucopenia com linfopenia nas fases iniciais.",
-        "Plaquetopenia.",
-        "Elevação acentuada de AST e ALT, geralmente com AST superior à ALT.",
-        "Hiperbilirrubinemia predominando à custa da bilirrubina direta.",
-        "Alargamento do TP e TTPa, refletindo coagulopatia.",
-        "Elevação da creatinina e ureia indicando lesão renal.",
-        "Proteinúria e albuminúria podem estar presentes."
+        "Congestão e hemorragias em múltiplos órgãos nas formas graves."
       ],
 
       "Complicações": [
@@ -14625,38 +13681,24 @@ const DOENCAS = {
         "Apesar da elevada taxa de mutação dos vírus RNA, o YFV possui apenas um sorotipo, permitindo imunidade duradoura após infecção ou vacinação."
       ],
 
-      "Vigilância": [
+      "Vigilância, prevenção e controle": [
         "A febre amarela é doença de notificação compulsória imediata.",
-        "A vigilância epidemiológica monitora casos humanos e epizootias em primatas não humanos.",
-        "A investigação de epizootias permite identificar precocemente áreas com circulação viral.",
-        "A vigilância entomológica acompanha a distribuição dos vetores silvestres e do Aedes aegypti.",
-        "O monitoramento da cobertura vacinal é fundamental para prevenir surtos e evitar a reurbanização da doença."
-      ],
-
-      "Prevenção e controle": [
-        "A vacinação com a cepa atenuada 17D constitui a principal medida preventiva.",
-        "A vacinação deve ser realizada em residentes e viajantes para áreas com recomendação.",
+        "A vigilância epidemiológica monitora casos humanos e epizootias em primatas não humanos, permitindo identificar precocemente áreas com circulação viral.",
+        "A vigilância entomológica acompanha a distribuição dos vetores silvestres e do Aedes aegypti, enquanto o monitoramento da cobertura vacinal é fundamental para prevenir surtos e evitar a reurbanização da doença.",
+        "A vacinação com a cepa atenuada 17D constitui a principal medida preventiva e é recomendada para residentes e viajantes de áreas com indicação.",
         "O uso de repelentes, roupas compridas, mosquiteiros e telas reduz a exposição às picadas de mosquitos.",
-        "O controle do Aedes aegypti é essencial para impedir a reintrodução do ciclo urbano.",
-        "A vigilância de epizootias e a notificação imediata permitem resposta rápida aos surtos.",
-        "A educação da população sobre vacinação e proteção individual reduz a transmissão da doença."
+        "O controle do Aedes aegypti, a vigilância de epizootias, a notificação imediata dos casos e a educação da população sobre vacinação e proteção individual complementam as medidas de controle."
       ],
 
-      "Tratamento": [
-        "Não existe antiviral específico aprovado para febre amarela.",
-        "O tratamento baseia-se em suporte clínico intensivo.",
-        "Reposição volêmica e correção dos distúrbios hidroeletrolíticos são fundamentais.",
+      "Tratamento e resistência medicamentosa": [
+        "Não existe antiviral específico aprovado para o tratamento da febre amarela.",
+        "O tratamento baseia-se em suporte clínico intensivo, com reposição volêmica e correção dos distúrbios hidroeletrolíticos.",
         "Insuficiência hepática, insuficiência renal e coagulopatias devem receber tratamento específico conforme a gravidade.",
         "Hemodiálise pode ser necessária nos casos de insuficiência renal aguda.",
-        "Suporte ventilatório, hemodinâmico e terapia intensiva são indicados nas formas graves.",
-        "Transplante hepático pode ser considerado em casos extremamente selecionados."
+        "Suporte ventilatório, hemodinâmico e terapia intensiva são indicados nas formas graves, e o transplante hepático pode ser considerado em casos extremamente selecionados.",
+        "Não existe resistência medicamentosa clinicamente relevante, pois não há antivirais específicos aprovados.",
+        "A vacinação e o suporte clínico adequado permanecem as principais estratégias para redução da morbimortalidade."
       ],
-
-      "Resistência medicamentosa": [
-        "Não existe resistência medicamentosa de relevância clínica, pois não há antivirais específicos aprovados para o tratamento da febre amarela.",
-        "A principal estratégia para redução da morbimortalidade permanece baseada na vacinação e no suporte clínico adequado.",
-        "O uso inadequado de antibióticos não apresenta benefício e contribui apenas para a seleção de resistência bacteriana."
-      ]
     },
   
     "diferenciais": [
